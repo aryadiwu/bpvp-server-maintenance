@@ -1,0 +1,4 @@
+# Auto-Memory Summarizer Script
+# Run this cron job to summarize memory/YYYY-MM-DD.md into MEMORY.md
+# Frequency: Every night at 00:05
+5 0 * * * /usr/bin/node /root/.openclaw/workspace/scripts/summarize-memory.js
