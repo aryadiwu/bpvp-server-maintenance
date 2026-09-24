@@ -1,0 +1,11 @@
+[Unit]
+Description=Glances Monitoring Web Server
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/glances -w -B 127.0.0.1
+Restart=always
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

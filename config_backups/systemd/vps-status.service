@@ -1,0 +1,11 @@
+[Unit]
+Description=VPS Status Web & API
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /var/www/vps-status/server.js
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

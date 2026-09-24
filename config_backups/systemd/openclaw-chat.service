@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenClaw Chat Web UI (Node.js port 18790)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/.openclaw/workspace/openclaw-chat
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+
+[Install]

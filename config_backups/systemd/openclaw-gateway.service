@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenClaw Gateway Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /usr/lib/node_modules/openclaw/dist/index.js gateway --port 18789
+Restart=always
+User=root
+Environment=HOME=/root
+
+[Install]
+WantedBy=multi-user.target

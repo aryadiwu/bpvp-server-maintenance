@@ -1,0 +1,9 @@
+NAMES                                   IMAGE                                PORTS
+9router                                 decolua/9router:latest               0.0.0.0:20128->20128/tcp, [::]:20128->20128/tcp
+n8n-direct                              docker.n8n.io/n8nio/n8n:latest       0.0.0.0:5678->5678/tcp, [::]:5678->5678/tcp
+coolify-sentinel                        coollabsio/sentinel:1.0.1            
+task-runners-fhxvbddaua6u7qvwu68dziub   n8nio/runners:2.10.2                 5680/tcp
+coolify                                 coollabsio/coolify:latest            8000/tcp, 8443/tcp, 9000/tcp, 0.0.0.0:8000->8080/tcp, [::]:8000->8080/tcp
+coolify-db                              postgres:15-alpine                   5432/tcp
+coolify-redis                           redis:7-alpine                       6379/tcp
+coolify-realtime                        coollabsio/coolify-realtime:1.0.17   0.0.0.0:6001-6002->6001-6002/tcp, [::]:6001-6002->6001-6002/tcp

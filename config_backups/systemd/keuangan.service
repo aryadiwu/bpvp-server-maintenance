@@ -1,0 +1,14 @@
+[Unit]
+Description=Keuangan Arry - Pencatatan Keuangan (Node.js port 18800)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/.openclaw/workspace/keuangan-app
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+Environment=PORT=18800
+
+[Install]

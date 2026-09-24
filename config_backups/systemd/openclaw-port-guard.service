@@ -1,0 +1,12 @@
+[Unit]
+Description=Blokir port 20128 (9router) dari internet - OpenClaw port guard
+After=docker.service network.target
+WantedBy=multi-user.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/openclaw-port-guard.sh
+
+[Install]
+WantedBy=multi-user.target
