@@ -38,6 +38,11 @@ if command -v rclone >/dev/null 2>&1 && rclone listremotes 2>/dev/null | grep -q
   rclone copy "$DEST" "vpsbackup:vps-backups/$STAMP" --quiet
 fi
 
+# 6b. Sync sanitized configs & app source to GitHub (non-fatal)
+if [ -x /root/.openclaw/workspace/bpvp-server-maintenance/scripts/sync-configs-to-git.sh ]; then
+  /root/.openclaw/workspace/bpvp-server-maintenance/scripts/sync-configs-to-git.sh >> /var/log/lsp-backup-daily.log 2>&1 || true
+fi
+
 # 7. Retain last 14 days locally
 find /opt/backups/daily -maxdepth 1 -mindepth 1 -type d -mtime +14 -exec rm -rf {} +
 echo "[$(date -Is)] Full Backup OK -> $DEST ($(du -sh "$DEST" | cut -f1))" >> /var/log/lsp-backup-daily.log
