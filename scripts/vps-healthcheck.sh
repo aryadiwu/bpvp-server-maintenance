@@ -14,7 +14,7 @@ for c in rocky-portal-web-1 rocky-portal-db-1 rocky-lsp-wordpress-1 rocky-lsp-db
 done
 
 # 2. Check systemd services
-for s in nginx docker fail2ban openclaw-gateway openclaw-chat checklist-app keuangan keuangan-linda lms; do
+for s in nginx docker fail2ban openclaw-gateway openclaw-chat checklist-app keuangan keuangan-linda; do
   if ! systemctl is-active --quiet "$s"; then
     ISSUES+=("service $s inactive")
   fi

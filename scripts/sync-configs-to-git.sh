@@ -17,7 +17,7 @@ done
 
 # 2. Systemd app & infra units (sanitized against accidental env secrets)
 for u in openclaw-gateway.service openclaw-chat.service checklist-app.service \
-         keuangan.service keuangan-linda.service lms.service vps-status.service \
+         keuangan.service keuangan-linda.service vps-status.service \
          fail2ban.service; do
   if systemctl cat "$u" >/dev/null 2>&1; then
     systemctl cat "$u" | sed -E 's/([A-Z0-9_]*(TOKEN|SECRET|KEY|PASS|PASSWORD)[A-Z0-9_]*)=.*/\1=***REDACTED***/Ig' \
