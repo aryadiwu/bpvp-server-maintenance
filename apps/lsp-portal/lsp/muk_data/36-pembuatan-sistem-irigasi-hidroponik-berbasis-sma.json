@@ -1,0 +1,156 @@
+{
+ "skema": "Pembuatan Sistem Irigasi Hidroponik Berbasis Smart Farming",
+ "sumber": "Google Drive MUK _ Skema Pembuatan Sistem Irigasi Hidroponik Berbasis Smartfarming.zip",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Automatic Irrigation System",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "A.01HOR00.001.2",
+    "judul": "Menerapkan Prosedur Keselamatan dan Kesehatan Kerja (K3)",
+    "standar": "Nomor 19 Tahun 2024"
+   },
+   {
+    "kode": "A.01HOR00.032.2",
+    "judul": "Menyiapkan Instalasi Hidroponik",
+    "standar": "Nomor 19 Tahun 2024"
+   },
+   {
+    "kode": "A.01HOR00.010.1",
+    "judul": "Membuat Larutan Nutrisi Tanaman Hidroponik",
+    "standar": "Nomor 19 Tahun 2024"
+   },
+   {
+    "kode": "C.26EPP00.035.1",
+    "judul": "Membuat Embedded System Programming Mikrokontroler Dasar",
+    "standar": "Nomor 211 Tahun 2019"
+   }
+  ],
+  "dasar": [
+   "Copy sertifikat pelatihan berbasis kompetensi Pembuatan Sistem Irigasi Hidroponik Berbasis Smartfarming atau surat keterangan lulus pelatihan berbasis kompetensi Pembuatan Sistem Irigasi Hidroponik Berbasis Smartfarming yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Copy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Pembuatan Sistem Irigasi Hidroponik Berbasis Smartfarming yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pembuatan Sistem Irigasi Hidroponik Berbasis Smartfarming",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "A.01HOR00.001.2",
+    "judul": "Menerapkan Prosedur Keselamatan dan Kesehatan Kerja (K3)",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perlengkapan K3",
+      "kuk": [
+       "Alat Pelindung Diri (APD) diidentifikasi sesuai lingkup pekerjaan dan standar",
+       "Perlengkapan kerja dipilih sesuai standar"
+      ]
+     },
+     {
+      "judul": "Menerapkan cara kerja aman dan sehat",
+      "kuk": [
+       "Alat Pelindung Diri (APD) digunakan sesuai kebutuhan dan spesifikasi",
+       "Cara kerja aman dan sehat dilaksanakan sesuai instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.032.2",
+    "judul": "Menyiapkan Instalasi Hidroponik",
+    "elemen": [
+     {
+      "judul": "Menangani penyiapan instalasi hidroponik",
+      "kuk": [
+       "Instalasi hidroponik diidentifikasi sesuai dengan lokasi, sistem, dan komoditas",
+       "Instalasi hidroponik ditetapkan sesuai hasil identifikasi",
+       "Desain instalasi hidroponik dibuat sesuai kebutuhan",
+       "Alat dan bahan disiapkan sesuai kebutuhan",
+       "Sarana dan prasarana pendukung sistem hidroponik disiapkan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Merakit Instalasi Hidroponik",
+      "kuk": [
+       "Instalasi hidroponik disiapkan sesuai desain",
+       "Instalasi pompa irigasi dipasang sesuai desain",
+       "Instalasi listrik dipasang sesuai desain",
+       "Uji coba instalasi hidroponik dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.010.1",
+    "judul": "Membuat Larutan Nutrisi Tanaman Hidroponik",
+    "elemen": [
+     {
+      "judul": "Menyiapkan Bahan dan Alat",
+      "kuk": [
+       "Bahan dan alat diidentifikasi sesuai kebutuhan",
+       "Bahan nutrisi dan alat disiapkan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Mencampur Larutan Nutrisi Tanaman Hidroponik",
+      "kuk": [
+       "Pengukuran bahan nutrisi dilakukan sesuai kebutuhan",
+       "Hasil pengukuran bahan nutrisi dilarutkan dalam air sesuai prosedur",
+       "Bahan nutrisi dicampur sesuai kebutuhan",
+       "Pengukuran kandungan nutrisi dan pH larutan di bak penampungan dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.26EPP00.035.1",
+    "judul": "Membuat Embedded System Programming Mikrokontroler Dasar",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi peralatan pemrograman mikrokontroler dasar",
+      "kuk": [
+       "Jenis mikrokontroler ditentukan sesuai dengan bahasa pemrograman yang digunakan",
+       "Tipe software integrated development environment diidentifikasi sesuai dengan jenis mikrokontroler yang digunakan"
+      ]
+     },
+     {
+      "judul": "Mempersiapkan peralatan pemrograman mikrokontroler dasar",
+      "kuk": [
+       "Perangkat mikrokontroler diperiksa kelayakan fungsinya",
+       "Perangkat catu daya mikrokontroler dipersiapkan sesuai spesifikasi",
+       "Software integrated development environment dipersiapkan pada komputer atau laptop yang digunakan"
+      ]
+     },
+     {
+      "judul": "Memasang instalasi perangkat I/O dengan mikrokontroler",
+      "kuk": [
+       "PerangkatI/O diidentifikasi sesuai gambar kerja",
+       "PerangkatI/O dipasang pada mikrokontroler sesuai gambar kerja"
+      ]
+     },
+     {
+      "judul": "Membuat program mikrokontroler",
+      "kuk": [
+       "Program dibuat sesuai dengan perintah yang diberikan",
+       "Program ditulis berdasarkan bahasa pemrograman yang sesuai, guidelines dan best practice",
+       "Error pada program dipastikan tidak ditemukan setelah proses compile"
+      ]
+     },
+     {
+      "judul": "Melakukan uji coba program mikrokontroler",
+      "kuk": [
+       "Proses debuggingdilakukan pada program yang telah dibuat",
+       "Hasil pemrograman diperiksa sesuai dengan perintah yang diberikan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

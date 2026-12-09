@@ -1,0 +1,535 @@
+{
+ "skema": "Kepemanduan Wisata",
+ "sumber": "Google Drive 2025/LSP BPVP BELITUNG 2025/MUK Versi 2023/Kepemanduan Wisata/MUK Kepemanduan Wisata.pdf",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "KEPEMANDUAN WISATA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.79JPR21.001.2",
+    "judul": "Menyusun Rencana Pemanduan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan Kesiapan Informasi Pemanduan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.003.2",
+    "judul": "Melaksanakan Tugas Penjemputan dan Pengantaran Wisatawan",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.004.2",
+    "judul": "Mengkomunikasikan Informasi dan Interpretasi Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.005.2",
+    "judul": "Memimpin Pemanduan dalam Perjalanan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.006.2",
+    "judul": "Mengelola Wisata yang Diperpanjang Waktunya",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.008.2",
+    "judul": "Melakukan Kerja Sama secara Efektif dalam Pemanduan Wisata dengan Kolega dan Wisatawan",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.009.2",
+    "judul": "Membuat Laporan Pemanduan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.012.2",
+    "judul": "Melakukan Pemanduan Wisata dalam Bahasa Inggris Tingkat Dasar",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.016.2",
+    "judul": "Mengelola Perjalanan Wisata Satu Hari",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.017.2",
+    "judul": "Mengelola Situasi Konflik dalam Pemanduan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.018.2",
+    "judul": "Mengikuti Prosedur Keselamatan, Kesehatan, dan Keamanan dalam Perjalanan Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.026.2",
+    "judul": "Memberdayakan Media Sosial untuk Mempromosikan Jasa Pramuwisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.028.1",
+    "judul": "Mengelola Aktivitas Wisata Minat Khusus",
+    "standar": "SKKNI"
+   }
+  ],
+  "dasar": [
+   "Foto Copy sertifikat pelatihan Kepemanduan Wisata atau surat keterangan lulus pelatihan berbasis kompetensi Kepemanduan Wisata yang dikeluarkan oleh BLK dan BLK Binaannya atau",
+   "Foto Copy sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang Kepemanduan Wisata berbasis kompetensi yang dikeluarkan oleh BLK dan BLK Binaannya"
+  ],
+  "administratif": [
+   "Foto Copy KTP",
+   "Pas Foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "KEPEMANDUAN WISATA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.79JPR21.001.2",
+    "judul": "Menyusun Rencana Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi Keunggulan Berdasarkan Jenis Destinasi Wisata",
+      "kuk": [
+       "Menganalisis atraksi wisata untuk menentukan informasi destinasi wisata yang sesuai dengan kebutuhan wisatawan",
+       "Memilih aksesibilitas sesuai dengan jenis wisata yang ditawarkan",
+       "Menentukan sarana dan prasarana sesuai dengan kebutuhan jenis wisata"
+      ]
+     },
+     {
+      "judul": "Mengorganisasikan jenis wisata pada perencanaan pemanduan",
+      "kuk": [
+       "Megidentifikasi profil destinasi wisata untuk menentukan keunggulan destinasi dalam pemanduan wisata",
+       "Membuat waktu kunjungan secara akurat termasuk potensi perubahan dalam perjalanan dan tujuan kunjungan",
+       "Membuat rencana pemanduan sesuai dengan tujuan perjalanan wisata"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi Profil Wisatawan",
+      "kuk": [
+       "Menganalisis latar belakang wisatawan untuk penentuan jenis informasi pemanduan yang sesuai dengan tujuan wisata",
+       "Menentukan profil wisatawan untuk kebutuhan pelaksanaan pemanduan wisata"
+      ]
+     },
+     {
+      "judul": "Menyiapkan Perangkat Perjalanan",
+      "kuk": [
+       "Mengidentifikasi perangkat perjalanan berdasarkan kebutuhan wisatawan",
+       "Memastikan fungsi perangkat perjalanan wisata sesuai dengan ketentuan",
+       "Menyiapkan perangkat perjalanan untuk digunakan sebagai materi pemanduan"
+      ]
+     },
+     {
+      "judul": "Membuat Rencana Pemanduan Wisata",
+      "kuk": [
+       "Menganalisis kebutuhan khusus wisatawan untuk keselarasan pada rencana perjalanan",
+       "Menyiapkan potensi kebutuhan permintaan khusus wisatawan untuk memberikan pelayanan yang memuaskan wisatawan",
+       "Membuat rincian perjalanan wisata berdasarkan tujuan wisata dan profil wisatawan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan Kesiapan Informasi Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Menyusun Informasi Umum Destinasi Wisata",
+      "kuk": [
+       "Mengidentifikasi informasi umum berdasarkan karakteristik wisata",
+       "Menyusun informasi umum sesuai dengan karakter wisatawan",
+       "Mendokumentasikan berbagai jenis informasi umum yang tersusun sesuai dengan paket wisata"
+      ]
+     },
+     {
+      "judul": "Menyusun Informasi Lokal Destinasi Wisata",
+      "kuk": [
+       "Menentukan informasi lokal sesuai dengan tujuan wisata",
+       "Merancang informasi praktis wisata lokal untuk pilihan destinasi wisata",
+       "Menyusun informasi wisata lokal berdasarkan profil wisatawan dalam berbagai paket wisata yang menarik",
+       "Mendokumentasikan informasi lokal terkait berbagai jenis wisata untuk informasi yang berkualitas"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.003.2",
+    "judul": "Melaksanakan Tugas Penjemputan dan Pengantaran Wisatawan",
+    "elemen": [
+     {
+      "judul": "Melaksanakan Penjemputan Wisatawan sesuai dengan Fasilitas dan Destinasi Rencana Wisata",
+      "kuk": [
+       "Menggunakan daftar penumpang untuk memeriksa ketidakdatangan wisatawan secara akurat dan jaminan pelayanan",
+       "Memeriksa jenis dokumen wisatawan untuk menjamin keabsahan kedatangan wisatawan",
+       "Mengkonfirmasi transportasi untuk penjemputan sesuai dengan kebutuhan wisatawan",
+       "Menginformasikan fasilitas di tempat kedatangan kepada wisatawan sesuai dengan kondisi area yang telah disiapkan berdasarkan prosedur",
+       "Melakukan penanganan bagasi sesuai dengan jenis barang bawaan dan prinsip keselamatan kerja"
+      ]
+     },
+     {
+      "judul": "Menyampaikan Informasi pada saat Kedatangan",
+      "kuk": [
+       "Menyampaikan informasi umum dan pihak terkait dalam pejemputan kepada wisatawan untuk memastikan penjamin pelayanan yang aman",
+       "Menyampaikan informasi praktis dalam penjemputan selaras dengan perjalanan wisata setempat yang berlaku",
+       "Menginformasikan prosedur check in akomodasi kepada wisatawan untuk kebutuhan pelayanan",
+       "Melakukan kerja sama dengan staf akomodasi untuk menghindarkan potensi kesalahan perjalanan wisatawan akomodasi"
+      ]
+     },
+     {
+      "judul": "Mengantarkan Wisatawan dari Akomodasi ke tempat Keberangkatan",
+      "kuk": [
+       "Memeriksa dokumen keberangkatan sesuai dengan data wisatawan dan tujuan perjalanan",
+       "Mengkonfirmasi penggunaan transportasi untuk pengantaran sesuai dengan kebutuhan jenis transportasi dan destinasi wisatawan",
+       "Melaksanakan keberangkatan wisatawan termasuk bagasi wisatawan dari tempat akomodasi sesuai dengan karakter perjalanan wisatawan"
+      ]
+     },
+     {
+      "judul": "Menyampaikan Informasi pada saat Keberangkatan",
+      "kuk": [
+       "Menyampaikan prosedur check out dari tempat akomodasi untuk memastikan kenyamanan dan kualitas pelayanan kepada wisatawan",
+       "Menyampaikan proses keberangkatan dan informasi destinasi lain di Indonesia sesuai dengan minat wisatawan dan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.004.2",
+    "judul": "Mengkomunikasikan Informasi dan Interpretasi Wisata",
+    "elemen": [
+     {
+      "judul": "Menyajikan Informasi terkait dengan Berbagai Destinasi Wisata",
+      "kuk": [
+       "Menyampaikan informasi yang mutakhir, akurat dan relevan dengan materi kedalaman dan keluasan informasi sesuai dengan paket wisata yang tersusun",
+       "Menyampaikan teknik presentasi informasi materi wisata disampaikan secara atarktif dan edukatif untuk memudahkan pemahamam wisatawan",
+       "Menggunakan peralatan dan perlengkapan untuk presentasi materi wisata secara tepat sesuai dengan karakteristik materi wisata dan profil wisatawan"
+      ]
+     },
+     {
+      "judul": "Melakukan Interpretasi dalam Pemanduan Wisata",
+      "kuk": [
+       "Mengalokasikan waktu persiapan dan materi interpretasi sesuai dengan target pemanduan di atraksi wisata",
+       "Mengkondisikan pemahaman wisatawan dan kepekaannya terhadap sosial budaya dan lingkungan untuk keselarasan aktivitas interpretasi",
+       "Menyajikan materi interpretasi yang atarktif dan edukatif sesuai dengan tujuan wisata",
+       "Melakukan interpretasi dengan mengungkapkan makna pesan moral dan kesan akhir yang positif kepada wisastawan"
+      ]
+     },
+     {
+      "judul": "Melakukan Interaksi dengan Wisatawan untuk Memastikan Pemahaman Materi Informasi dan Interpretasi",
+      "kuk": [
+       "Mengatur partisipasi wisatawan selama proses presentasi sesuai dengan kenyamanan wisatawan",
+       "Menjawab pertanyaan wisatawan dengan benar dan profesional sesuai dengan kebutuhan informasi",
+       "Merangkum materi penutup presentasi sesuai dengan kebutuhan informasi dan interpretasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.005.2",
+    "judul": "Memimpin Pemanduan dalam Perjalanan Wisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi Rute Paerjalanan untuk Pemanduan yang Bertanggung jawab",
+      "kuk": [
+       "Mengidentifikasi rute pemanduan dan kegiatan wisata sesuai dengan tujuan dan kondisi pemanduan",
+       "Menjelaskan peraturan dan adat istiadat kegiatan pemanduan sesuai dengan norma yang berlaku setempat",
+       "Menjelaskan petunjuka kerja memimpin pemanduan wisata yang efektif sesuai tujuan kegiatan"
+      ]
+     },
+     {
+      "judul": "Mengoordinasikan Pergerakan dan Aktivitas Wisatawan dalam Pemanduan Wisata",
+      "kuk": [
+       "Mengarahkan peserta rombongan sesuai pergerakan kegiatan yang telah ditentukan",
+       "Menerapkan kepatuhan pada jadwal perjalanan dengan pertimbangan waktu selama kegiatan",
+       "Memberikan saran dan informasi terkait perjalanan kepada wisatawan",
+       "Mengawasi pergerkan dan kegiatan rombongan wisatawan sesuai dengan program pemanduan",
+       "Memodifikasi kegiatan yang direncanakan untuk pemenuhan kebutuhan khusus wisata sesuai aktivitas wisatawan"
+      ]
+     },
+     {
+      "judul": "Memfasilitasi Interaksi Sesama Wisatawan selama Pemanduan Wisata",
+      "kuk": [
+       "Melakuakan pengenalan anggota grup perjalanan wisata satu sama lain sesuai dengan prosedur",
+       "Menginformasikan penjelasan aturan umum yang berlaku selama perjalanan agar dapat diterapkan sesuai dengan ketentuan",
+       "Menginformasikan tujuan dan peluang berinteraksi yang didapatkan dengan berpartisipasi dalam pemanduan sesuai dengan ketentuan",
+       "Melakukan teknik untuk membangun dan mempertahankan kerja sama kelompok dalam perjalanan",
+       "Melakukan penyeimbangan kebutuhan kelompok dan kebutuhan individu sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.006.2",
+    "judul": "Mengelola Wisata yang Diperpanjang Waktunya",
+    "elemen": [
+     {
+      "judul": "Mengorganisasikan Perubahan Perjalanan Wisata",
+      "kuk": [
+       "Menyusun rincian penyelenggaraan termasuk pengaturan ulang perjalanan disusun sesuai dengan kesepakatan pihak terkait",
+       "Melakukan penyesuaian anggaran termasuk perimbangan perubahan perpanjangan waktu perjalanan",
+       "Mendokumentasikan kegiatan perubahan perpanjangan waktu wisata sesuai dengan kondisi yang berpotensi adanya perubahan"
+      ]
+     },
+     {
+      "judul": "Melakukan Komunikan dengan Kolega",
+      "kuk": [
+       "Melakukan komunikasi dengan kolega untuk memenuhi kebutuhan perjalanan",
+       "Mendokumentasikan hasil komunikasi dengan kolega tekait kebutuhan perjalanan untuk pemeliharaan kualitas pelayanan wisata dan pramuwisata"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.008.2",
+    "judul": "Melakukan Kerja Sama secara Efektif dalam Pemanduan Wisata dengan Kolega dan Wisatawan",
+    "elemen": [
+     {
+      "judul": "Melakukan Komunikasi di Tempat Kaerja",
+      "kuk": [
+       "Melukakan komunikasi dengan kolega kerja dan wisatawan secara terbuka profesional, dan ramah",
+       "Menggunakan bahasa dan nada suara dengan tepat untuk membangun kenyamanan interaksi",
+       "Mengidentifikasi pengaruh bahasa tubuh berkaitan dengan etika dan prosedur dalam komunikasi",
+       "Menunjukkan kepekaan akan perbedaan kebudayaan dan sosial dalam perilaku yang sesuai dengan standar kerja pemanduan",
+       "Melakukan efektivitas komunikasi dua arah dengan mendengarkan dan bertanya secara"
+      ]
+     },
+     {
+      "judul": "Menyediakan Bantuan kepada Wisatawan sebagai Wujud Kerja Sama dan Tanggung Jawab Pramuwisata",
+      "kuk": [
+       "Mengidentifikasi kebutuhan dan harapan wisatawan termasuk kebutuhan khusus untuk memberikan produk serta layanan yang tepat",
+       "Melakukan komunikasi dengan wisatawan secara ramah dan sopan",
+       "Memenuhi semua kebutuhan dan permintaan yang layak dari wisatawan untuk peningkatan kualitas layanan dalam waktu yang tepat"
+      ]
+     },
+     {
+      "judul": "Memelihara Standar Kinerja Pramuwisata",
+      "kuk": [
+       "Menerapkan standar kinerja yang berlaku bagi pramuwisata dengan mempertimbangankan karakter tempat kerja dan pengaruh dari jenis wisatawan yang berbeda-beda",
+       "Menerapkan standar kinerja pramuwisata yang berlaku dengan mempertimbangkan persyaratan kinerja presentasi kinerja presentasi khusus untuk fungsi pekerjaan khusus"
+      ]
+     },
+     {
+      "judul": "Melakukan Pekerjaan dalam Satu Tim",
+      "kuk": [
+       "Melakukan kinerja tim secara bersama- sama berdasarkan kepercayaan dukungan, rasa hormat, dan perbedaan kebudayaan antar anggota tim dalam kegiatan sehari- hari untuk mencapai tujuan tim",
+       "Melaksanakan tugas-tugas individu sesuai dengan prioritas dan dalam tenggang waktu yang ada"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.009.2",
+    "judul": "Membuat Laporan Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Membuat Laporan Kegiatan",
+      "kuk": [
+       "Menyusun laporan kegiatan wisata oleh pramuwisata secara akurat dan bertanguung jawab sesuai dengan pelaksana wisata",
+       "Mendokumentasikan umpan balik untuk layanan kepramuwisataan"
+      ]
+     },
+     {
+      "judul": "Membuat Laporan Keuangan",
+      "kuk": [
+       "Merancang laporan keungan kegiatan wisata sesuai dengan program kegiatan kewisataan",
+       "Mendokumentasikan laporan keuangan kegiatan sesuai pemberlakukan sistem setempat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.012.2",
+    "judul": "Melakukan Pemanduan Wisata dalam Bahasa Inggris Tingkat Dasar",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi Kosakata dalam Kalimat Informasi Wisata",
+      "kuk": [
+       "Memilih kosakata yang tepat sesuai dengan makna kalimat informasi dalam bahasa Inggris",
+       "Menggunakan pengertian kosakata bahasa Inggris untuk menyampaikan kalimat yang mudah dipahami",
+       "Menggunakan tingkat penggunaan kosakata penyusunan kalimat bahasa Inggris sesuai dengan kualitas informasi",
+       "Membuat susunan kalimat dalam bahasa Inggris sesuai dengan tujuan informasi wisata"
+      ]
+     },
+     {
+      "judul": "Mengunakan Kalimat Bahasa Inggris dalam Komunikasi Pemanduan Wisata",
+      "kuk": [
+       "Melakukan pengucapan kalimat pembuka dalam memandu wisata sesuai dengan tata bahasa dan bahasa tubuh yang tepat serta legalitas profil pramuwisata",
+       "Menyampaikan informasi destinasi wisata dan jadwal perjalanan untuk pemanduan wisata dengan ungkapan bahasa Inggris yang sesuai dengan ketentuan",
+       "Melakukan penjelasan informasi penting lainnya dan peratiran perjalanan dengan menggunakan bahasa Inggris sesuai dengan ketentuan untuk memudahkan dalam pemahaman dan kenyamanan wisatawan"
+      ]
+     },
+     {
+      "judul": "Memberikan Komentar dalam Bahasa Inggris selama Perjalanan Wisata",
+      "kuk": [
+       "Merespon pertanyaan dan rasa ingin tahun wisatawan dengan menggunakan kalimat yang sopan dan jelas sesuai dengan ketentuan untuk menarik perhatian wisatawan",
+       "Menyampaikan penjelasan informasi terkait pemanduan serta point of interest sepanjang perjalanan wisata secata tepat dan dengan bahasa tubuh, intonasi serta artikulasi yang sesuai dengan ketentuan bahasa Inggris",
+       "Menyampaikan informasi wisata dengan maksud tidak menggurui wisatawan"
+      ]
+     },
+     {
+      "judul": "Mengakhiri Program Pemanduan Wisata dengan Penyampaian Informasi dalam Bahasa Inggris",
+      "kuk": [
+       "Membuat review pemanduan wisata sesuai dengan tujuan perjalanan wisata pada akhir pemanduan",
+       "Mendokumentasikan feedback wisatawan dengan menggunakan bahasa Inggris sederhana untuk menghindari konflik dengan wisatawan",
+       "Mempromosikan atraksi wisata lain dengan penggunaan bahasa Inggris praktis untuk wisatawan",
+       "Menyampaikan ucapan terima kasih kepada wisatawan sesuai dengan tatanan bahasa Inggris yang resmi dengan ungkapan cerita dan kesan positif"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.016.2",
+    "judul": "Mengelola Perjalanan Wisata Satu Hari",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan Wisata",
+      "kuk": [
+       "Menafsirkan singkat dari penyelenggara wisata menurut jenis pemanduan",
+       "Mempertimbangkan penjelasan masalah spesifik yang perlu guna meyakinkan kebutuhan konsumen dan yang dapat dipenuhi dilakukan untuk menjaga hubungan baik dengan kolega dan wisatawan",
+       "Mengidentifikasi risiko yang mungkin terjadi untuk sebuah wisata sesuai rencana pemanduan",
+       "Memperoleh sumber-sumber yang spesifik untuk wisata guna memastikan kesahihannya",
+       "Melakukan penyimpanan peralatan dan persediaan untuk wisata sesuai dengan petunjuk"
+      ]
+     },
+     {
+      "judul": "Melaksanakan Wisata",
+      "kuk": [
+       "Memberikan penjelasan singkat mengenai wisata kepada wisatawan termasuk jadwal perjalanan, bantuan dan informasi wisata",
+       "Mengkonfirmasi kolega-kolega industri saat wisata berlangsung termasuk respons hal-hal baru yang mungkin muncul",
+       "Melakukan penanganan kejadian yang tidak terduga dan keadaan darurat sesuai dengan ketentuan",
+       "Melakakuakn wisata yang telah dijadwalkan sampai selesai sesuia dengan program pemanduan"
+      ]
+     },
+     {
+      "judul": "Melengkapi Aktivitas Setelah Wisata",
+      "kuk": [
+       "Melengkapi dokumentasi dan laporan wisata mencakup keuangan, kupon, dan tagihan- tagihan lainnya",
+       "Menerima umpan balik dari wisatawan ke manajemen diteruskan untuk peningkatan kualitas pelayanan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.017.2",
+    "judul": "Mengelola Situasi Konflik dalam Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi Situasis Konflik",
+      "kuk": [
+       "Mengidentifikasi potensi konflik",
+       "Mengidentifikasi situasi yang mungkin dapat mengancam keamanan pribadi konsumen atau kolega dengan cepat tanpa harus menimbulkan keberpihakan"
+      ]
+     },
+     {
+      "judul": "Mengatasi Situasi Konflik dalam Pelaksanaan",
+      "kuk": [
+       "Memecahkan konflik yang terjadi sebatas tanggung jawab masing-masing",
+       "Mewujudkan keberterimaan terhadap pandangan orang lain dengan perlakuan yang hormat",
+       "Menggunakan keterampilan berkomunikasi secara efektif untuk membantu penanganan konflik yang terjadi",
+       "Menggunakan teknik pemecahan konflik untuk mendapatkan solusi"
+      ]
+     },
+     {
+      "judul": "Menanggapi Keluhan Konsumen",
+      "kuk": [
+       "Melakukan penangnan keluhan secara sensitif, sopan, bijaksana dan bertanggung jawab",
+       "Melakukan penjelasan keadaan dan rinci untuk kesepakatan bersama dengan wisatawan",
+       "Mengambil tindakan yang tepat untuk mengatasai keluhan demi kepuasan konsumen",
+       "Mengalihkan keluhan menjadi pujian dengan pelayanan berkualitas tinggi kepada wisatawan",
+       "Melengkapi setiap dokumentasi dengan akurat dan dalam batas tertentu"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.018.2",
+    "judul": "Mengikuti Prosedur Kesehatan, Keselamatan dan Keamanan di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Memberikan Informasi tentang Prosedur Keselamatan dan Kesehatan melalui Komunikasi yang sesuai di Tempat Kerja",
+      "kuk": [
+       "Menjelaskan informasi keselamatan, kesehatan dan keamanan pemanduan wisata sesuai kebutuhan pemanduan wisata",
+       "Mengakses sumber informasi keselamatan, kesehatan, dan keamanan kerja untuk penerpan dalam pemanduan wisata"
+      ]
+     },
+     {
+      "judul": "Menerapkan Prinsip Keselamatan, Kesehatan dan Kaemanan untuk Mengendalikan Bahaya dan Risiko Kerja Pramuwisata",
+      "kuk": [
+       "Mengidentifikasi bahaya dan risiko di tempat kerja secara cepat untuk penanganan lanjut",
+       "Melakukan pengendalian risiko, keselamatan, kesehatan dan keamanan sesuai ketentuan keselamatan kerja pramuwisata",
+       "Merancang kebutuhan pelatihan keselamatan, kesehatan, dan keamanan untuk peningkatan layanan kerja pramuwisata"
+      ]
+     },
+     {
+      "judul": "Memberikan Catatan Keselamatan dan Kesehatan di Tempat Kerja Pramuwisata",
+      "kuk": [
+       "Melengkapi riwayat catatan kesehatan yang terekam secara akurat sesuai dengan persyaratan keselamatan, kesehatan dan keamanan",
+       "Mengumpulkan informasi data rekam kerja untuk kelangsungan kualitas layanan keselamatan, kesehatan, dan keamanan di lingkungan pemanduan wisata"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.026.2",
+    "judul": "Memberdayakan Media Sosial untuk Mempromosikan Jasa Pramuwisata",
+    "elemen": [
+     {
+      "judul": "Menyiapkan hal-hal yang Dibutuhkan untuk Menggunakan Media Sosial",
+      "kuk": [
+       "Meninjau persyaratan, kebijakan serta prosedur media sosial organisasi berdasarkan tujuan dan manfaatnya",
+       "Menganalisis penelitan terhadap berbagai platform media digital serta perbandingan jumlah akun, fungsi, dan jangkauan pengunjung dilakukan berdasarkan segmen pasar",
+       "Mendapatkan informasi dan konten dari sumber internal ataupun eksternal mengenai platform media sosial melalui berbagai sumber terkait dengan target pengunjung, nilai-nilai budaya, merek dan persyaratan media sosial dalam pemanduan",
+       "Membuat kalender media sosial untuk menyelaraskan kegiatan pemanduan 2. Elemen Maenggunakan Media Sosial untuk Meningkatkan Keterlibatan Pelanggan •",
+       "Menggunakan peluang-peluang untuk mendapatkan konten dari pengguna media sosial sesuai dengan kebutuhan wisata",
+       "Memberikan respon atas informasi yang relevan kepada pelanggan pada waktu yang tepat untuk mengarahkan mereka",
+       "Menentukan potensi kehancuran merek untuk jenis tindakan, pencegahan secepat mungkin",
+       "Menindaklanjuti keluhan dan masalah pelanggan berdasarkan kebijakan dan prosedur media sosial"
+      ]
+     },
+     {
+      "judul": "Mempromosikan Produk dan Pelayananan",
+      "kuk": [
+       "Membuat konten untuk promosi produk dan pelayanan di media sosial berdasarkan peluang yang ada untuk pelayanan presentasi",
+       "Memberdayakan media sosial untuk mempromosikan penawaran khusus dan promosi lainnya sebagaimana diperlukan"
+      ]
+     },
+     {
+      "judul": "Meninjau Paenggunaan Media Sosial",
+      "kuk": [
+       "Mengidentifikasi aktivitas media sosial dengan perangkat monitoring yang tepat",
+       "Merancang peluang dalam meningkatkan kepuasan pelanggan untuk diteruskan ke pelanggan",
+       "Membuat laporan efektivitas penggunaan media sosial dan rutinitas pembaharuan tampilan gaya media sosial dibuat kepada personel yang relevan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.028.1",
+    "judul": "Mengelola Aaktivitas Wisata Minat Khusus",
+    "elemen": [
+     {
+      "judul": "Mengkondisikan wisatawan tentang program minat khusu yang dipilih",
+      "kuk": [
+       "Melakukan kerja sama dengan pramuwisata lokal sesuai dengan peraturan dan norma daerah setempat",
+       "Menjelaskan kesiapan perlengkapan wisata, kondisi faktual tentang cuaca, dan medan destinasi kepada wisatawan sebagai informasi prakegiatan",
+       "Mengantisipasi berbagai jenis hewan dan tumbuhan berbahaya agar tidak membahayakan semua personel dalam kegiatan wisata"
+      ]
+     },
+     {
+      "judul": "Memastikan kegiatan wisata minat khusus berjalan sesuai prosedur",
+      "kuk": [
+       "Menentukan rute dan waktu kunjungan sesuai dengan buku panduan perjalanan",
+       "Memproses perubahan kegiatan yang terjadi berdasarkan kesepakan sesuai prosedur Nama Asesi: Tanggal: Tanda Tangan Asesi: Ditinjau oleh Asesor: Nama Asesor: Rekomendasi: Asesmen dapat dilanjutkan/ tidak dapat dilanjutkan Tanda Tangan dan Tanggal:"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

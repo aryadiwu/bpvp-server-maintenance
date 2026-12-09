@@ -1,0 +1,55 @@
+{% extends "base.html" %}{% block title %}FR.APL.02<script>
+function barisK(sel){var tr=sel.closest("tr")||sel.closest(".border");var k=tr&&tr.querySelector("input[type=radio][value='1']");return k&&k.checked}
+function tandai(){document.querySelectorAll("select.bukti").forEach(function(s){s.classList.toggle("border-danger",barisK(s)&&!s.value)})}
+function terapkanBukti(){var v=document.getElementById("bukti-semua").value;if(!v)return;
+ document.querySelectorAll("select.bukti").forEach(function(s){if(barisK(s)&&!s.value)s.value=v});tandai()}
+document.addEventListener("change",tandai);tandai();
+</script>
+{% endblock %}{% block content %}
+<div class="card p-4"><h4>FR.APL.02 · Asesmen Mandiri</h4>
+<p class="sub mb-2">Skema <b>{{ p.jadwal.skema }}</b> · {{ p.jadwal.mulai|date:"d F Y" }} · <a href="{% url 'asesi_apl01' p.pk %}">ubah APL-01</a></p>
+{% if p.status == "perbaikan" and p.catatan_admin %}<div class="alert alert-warning">Catatan LSP: {{ p.catatan_admin }}</div>{% endif %}
+<div class="alert alert-light border small mb-3"><b>PANDUAN ASESMEN MANDIRI</b><br>Instruksi:<ul class="mb-0">
+ <li>Baca setiap pertanyaan di kolom sebelah kiri.</li>
+ <li>Beri tanda centang pada kotak <b>K</b> jika Anda yakin dapat melakukan tugas yang dijelaskan{% if form.per_elemen %} (elemen dan kriteria unjuk kerjanya){% endif %}, atau <b>BK</b> bila belum.</li>
+ <li>Pada kolom <b>Bukti yang relevan</b>, pilih berkas yang sudah Anda unggah (menu Dokumen) sebagai bukti. <b>Setiap penilaian K wajib disertai bukti.</b></li></ul></div>
+<form method="post" enctype="multipart/form-data">{% csrf_token %}
+<div class="border rounded p-3 mb-3"><b>Bukti: sertifikat / surat keterangan lulus pelatihan</b> <span class="text-danger">*</span>
+ {% if sertifikat %}<div class="small mt-1">Terunggah: {% for d in sertifikat %}<a href="{% url 'berkas' d.pk %}" target="_blank">{{ d.nama_asli }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}
+  — unggah lagi bila ingin menambah.</div>{% else %}<div class="small text-danger mt-1">Wajib diunggah sebelum mengajukan.</div>{% endif %}
+ <div class="mt-2">{{ form.sertifikat }}</div>{% for e in form.sertifikat.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+ <div class="d-flex flex-wrap gap-2 align-items-center mt-3 small"><span>Bukti untuk semua elemen K yang belum dipilih:</span>
+  <select id="bukti-semua" class="form-select form-select-sm" style="max-width:340px">{% for v, l in form.pilihan_dok %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+  <button type="button" class="btn btn-sm btn-outline-secondary" onclick="terapkanBukti()">Terapkan</button></div>
+</div>
+{% if form.per_elemen %}
+ {% for u, rows, kf, bf in form.units %}<div class="border rounded mb-3"><div class="bg-light p-2 small"><b>Unit Kompetensi {{ forloop.counter }}</b> · {{ u.kode }}<br><b>{{ u.judul }}</b></div>
+ <div class="table-responsive"><table class="table table-sm mb-0 align-top"><tr><th>Dapatkah Saya?</th><th style="width:110px">K / BK</th><th style="width:28%">Bukti yang relevan</th></tr>
+ {% for e, f, b in rows %}<tr><td class="small"><b>{{ forloop.counter }}. Elemen: {{ e.judul }}</b>
+   {% if e.daftar_kuk %}<div class="text-muted mt-1">Kriteria Unjuk Kerja:</div><ol class="mb-0 ps-3" style="list-style:none">{% for k in e.daftar_kuk %}<li>{{ forloop.parentloop.counter }}.{{ forloop.counter }} {{ k }}</li>{% endfor %}</ol>{% endif %}
+   {% for x in f.errors %}<div class="text-danger">{{ x }}</div>{% endfor %}</td>
+  <td>{% for r in f %}<label class="me-2">{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</td><td>{{ b }}{% for x in b.errors %}<div class="text-danger small">{{ x }}</div>{% endfor %}</td></tr>{% endfor %}
+ {% if kf %}<tr><td class="small">Saya mampu melaksanakan unit kompetensi ini.<div class="text-muted">(Rincian elemen unit ini belum dimuat LSP — nilai per unit.)</div>
+   {% for x in kf.errors %}<div class="text-danger">Pilih K atau BK.</div>{% endfor %}</td>
+  <td>{% for r in kf %}<label class="me-2">{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</td><td>{{ bf }}{% for x in bf.errors %}<div class="text-danger small">{{ x }}</div>{% endfor %}</td></tr>{% endif %}
+ </table></div></div>{% endfor %}
+{% else %}
+ {% for f in form %}{% if f.name|slice:":2" == "k_" %}<div class="border rounded p-3 mb-2"><div class="fw-semibold">{{ f.label }}</div>
+  <div class="d-flex gap-3 my-1">{% for r in f %}<label>{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</div>
+  {% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+ {% elif f.name|slice:":2" == "b_" %}<div class="small mt-1">Bukti yang relevan:</div>{{ f }}{% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endif %}{% endfor %}
+{% endif %}
+<div class="form-check mt-3">{{ form.pernyataan }} <label class="form-check-label" for="{{ form.pernyataan.id_for_label }}">{{ form.pernyataan.label }}
+ <span class="sub">(berlaku sebagai tanda tangan pemohon pada FR.APL.01 & FR.APL.02; waktu pengajuan dicatat)</span></label></div>
+<div class="d-flex gap-2 mt-3"><button class="btn btn-outline-secondary" name="simpan">Simpan draf</button>
+<button class="btn btn-lsp" name="ajukan">Lanjut: konfirmasi dengan HP (pindai QR)</button></div>
+<p class="sub small mt-2 mb-0">Setelah ini muncul kode QR. Pindai dengan kamera HP Anda, periksa ulang ringkasan data, lalu tekan <b>Konfirmasi</b> di HP.</p>
+</form></div>
+<script>
+function barisK(sel){var tr=sel.closest("tr")||sel.closest(".border");var k=tr&&tr.querySelector("input[type=radio][value='1']");return k&&k.checked}
+function tandai(){document.querySelectorAll("select.bukti").forEach(function(s){s.classList.toggle("border-danger",barisK(s)&&!s.value)})}
+function terapkanBukti(){var v=document.getElementById("bukti-semua").value;if(!v)return;
+ document.querySelectorAll("select.bukti").forEach(function(s){if(barisK(s)&&!s.value)s.value=v});tandai()}
+document.addEventListener("change",tandai);tandai();
+</script>
+{% endblock %}

@@ -1,3 +1,4 @@
+# /etc/systemd/system/openclaw-gateway.service
 [Unit]
 Description=OpenClaw Gateway Service
 After=network.target

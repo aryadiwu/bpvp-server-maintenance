@@ -1,0 +1,45 @@
+{% extends "base.html" %}{% block title %}FR.AK.03 Umpan Balik — {{ p.asesi.nama_lengkap }}{% endblock %}{% block content %}
+{% include "lsp/_pendaftaran_nav.html" %}
+<div class="card p-3">
+ <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+  <div>
+   <h5 class="m-0">FR.AK.03 — Umpan Balik dan Catatan Asesmen</h5>
+   <div class="sub small">Diisi oleh Asesi mengenai pelaksanaan asesmen. Tidak memengaruhi keputusan kompetensi.</div>
+  </div>
+  {% if p.ak03_diisi %}<span class="badge bg-success">Sudah diisi ({{ p.ak03_diisi|date:"d M Y H:i" }})</span>{% endif %}
+ </div>
+ {% if form %}
+  <form method="post">{% csrf_token %}
+   <div class="table-responsive"><table class="table table-sm align-middle">
+    <thead><tr><th>#</th><th>Komponen Umpan Balik</th><th style="width:140px">Hasil</th><th style="width:240px">Catatan</th></tr></thead>
+    <tbody>
+     {% for kode, teks, f_h, f_c in form.komponen %}
+     <tr>
+      <td>{{ forloop.counter }}</td>
+      <td>{{ teks }}</td>
+      <td>{% for r in f_h %}<label class="me-2">{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</td>
+      <td>{{ f_c }}</td>
+     </tr>
+     {% endfor %}
+    </tbody>
+   </table></div>
+   <div class="mb-3"><label class="form-label fw-semibold">{{ form.catatan.label }}</label>{{ form.catatan }}</div>
+   <button class="btn btn-lsp">Simpan Umpan Balik (FR.AK.03)</button>
+  </form>
+ {% else %}
+  <table class="table table-sm align-middle">
+   <thead><tr><th>#</th><th>Komponen</th><th>Hasil</th><th>Catatan</th></tr></thead>
+   <tbody>
+    {% for kode, teks in ak03_komponen %}
+    <tr>
+     <td>{{ forloop.counter }}</td><td>{{ teks }}</td>
+     <td>{% for k, v in ak03_jawaban.items %}{% if k == kode %}{{ v.hasil|upper }}{% endif %}{% endfor %}</td>
+     <td>{% for k, v in ak03_jawaban.items %}{% if k == kode %}{{ v.catatan }}{% endif %}{% endfor %}</td>
+    </tr>
+    {% endfor %}
+   </tbody>
+  </table>
+  <p class="mb-0"><b>Catatan lainnya:</b> {{ p.ak03_catatan|default:"—" }}</p>
+ {% endif %}
+</div>
+{% endblock %}

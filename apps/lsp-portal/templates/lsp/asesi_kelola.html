@@ -1,0 +1,39 @@
+{% extends "base.html" %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <div>
+  <h4 class="mb-0">Master Data Asesi</h4>
+  <p class="sub mb-0">Total {{ total }} profil asesi terdaftar di Portal Sertifikasi.</p>
+ </div>
+ <a class="btn btn-sm btn-lsp" href="{% url 'asesi_buat_admin' %}">+ Tambah Asesi Baru</a>
+</div>
+
+<div class="card p-3">
+ <form class="d-flex gap-2 mb-3" method="get">
+  <input class="form-control form-control-sm" type="search" name="q" value="{{ q }}" placeholder="Cari nama, NIK, nomor HP, email, atau username...">
+  <button class="btn btn-sm btn-lsp">Cari</button>
+  {% if q %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'asesi_kelola' %}">Reset</a>{% endif %}
+ </form>
+
+ <div class="table-responsive">
+  <table class="table table-sm align-middle mb-0">
+   <tr><th>Nama Asesi</th><th>NIK</th><th>Akun Login</th><th>Telepon</th><th>Dokumen</th><th>Pendaftaran</th><th class="text-end">Aksi</th></tr>
+   {% for a in daftar %}
+   <tr>
+    <td><b>{{ a.nama_lengkap }}</b><div class="small sub">{{ a.tempat_lahir }}, {{ a.tanggal_lahir|date:"d M Y" }}</div></td>
+    <td><code>{{ a.nik }}</code></td>
+    <td class="small">{{ a.user.username }}{% if a.user.email and a.user.email != a.user.username %}<br><span class="sub">{{ a.user.email }}</span>{% endif %}</td>
+    <td class="small">{{ a.telepon }}</td>
+    <td><span class="badge bg-light text-dark border">{{ a.n_dok }} berkas</span></td>
+    <td><span class="badge bg-light text-dark border">{{ a.n_daftar }} ajuan</span></td>
+    <td class="text-end text-nowrap">
+     <a class="btn btn-sm btn-outline-primary" href="{% url 'admin_asesi_ubah' a.pk %}">Ubah</a>
+     <form method="post" action="{% url 'asesi_hapus_admin' a.pk %}" class="d-inline" onsubmit="return confirm('Yakin hapus data asesi {{ a.nama_lengkap|escapejs }}?')">
+      {% csrf_token %}<button class="btn btn-sm btn-outline-danger">Hapus</button>
+     </form>
+    </td>
+   </tr>
+   {% empty %}<tr><td colspan="7" class="sub">Tidak ada data asesi.</td></tr>{% endfor %}
+  </table>
+ </div>
+</div>
+{% endblock %}

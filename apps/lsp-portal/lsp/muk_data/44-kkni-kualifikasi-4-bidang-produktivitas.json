@@ -1,0 +1,247 @@
+{
+ "skema": "KKNI Kualifikasi 4 Bidang Produktivitas",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/30. KKNI KUALIFIKASI 4 BIDANG PRODUKTIVITAS",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Kualifikasi 4 Bidang Produktivitas",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70PRO00.001.3",
+    "judul": "Menjelaskan Konsep-Konsep dan Mindset (Pola Pikir) Produktivitas",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   },
+   {
+    "kode": "M.70PRO00.002.3",
+    "judul": "Merencanakan Program Peningkatan Produktivitas",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   },
+   {
+    "kode": "M.70PRO00.003.3",
+    "judul": "Melakukan Pengukuran Produktivitas",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   },
+   {
+    "kode": "M.70PRO00.005.3",
+    "judul": "Menerapkan Alat, Teknik dan Metode Peningkatan Produktivitas",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   },
+   {
+    "kode": "M.70PRO00.006.3",
+    "judul": "Mengimplementasikan Rencana Peningkatan Produktivitas",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   },
+   {
+    "kode": "N.78SPS02.061.1",
+    "judul": "Melakukan Komunikasi di Tempat Kerja",
+    "standar": "SKKNI No. 286 Tahun 2025 SKKNI No. 333 Tahun 2020"
+   }
+  ],
+  "dasar": [
+   "Copy / Salinan sertifikat pelatihan berbasis kompetensi Kualifikasi 4 Bidang Produktivitas atau surat keterangan lulus pelatihan berbasis kompetensi Kualifikasi 4 Bidang Produktivitas yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Copy / Salinan sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Kualifikasi 4 Bidang Produktivitas yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Kualifikasi 4 Bidang Produktivitas",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70PRO00.001.3",
+    "judul": "Menjelaskan Konsep-Konsep dan Mindset (Pola Pikir) Produktivitas",
+    "elemen": [
+     {
+      "judul": "Menjelaskan konsep produktivitas",
+      "kuk": [
+       "Definisi produktivitas dijelaskan sesuai dengan literatur dan ketentuan yang berlaku",
+       "Tujuan Peningkatan Produktivitas dijelaskan sesuai konteks dan strategi organisasi",
+       "Faktor-faktor yang mempengaruhi produktivitas diuraikan secara sistematis",
+       "Pengertian continuous improvement (peningkatan berkelanjutan) dijelaskan sesuai standar manajemen mutu dan produktivitas serta dapat memberikan contoh penerapannya"
+      ]
+     },
+     {
+      "judul": "Menjelaskan mindset (pola pikir) produktivitas",
+      "kuk": [
+       "Mindset (pola pikir) produktivitas didefinisikan sesuai dengan prinsip-prinsip budaya kerja organisasi",
+       "Peran mindset (pola pikir) dalam Peningkatan Produktivitas diuraikan disertai dengan contoh kasus atau studi kasus yang relevan",
+       "Strategi pembentukan dan pengembangan mindset (pola pikir) positif untuk produktivitas yang dapat diterapkan, dirumuskan sesuai kebutuhan organisasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.002.3",
+    "judul": "Merencanakan Program Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data dan informasi peningkatan Produktivitas",
+      "kuk": [
+       "Data dan informasi terkait dengan rencana program peningkatan Produktivitas diidentifikasi",
+       "Data dan informasi rencana program peningkatan Produktivitas yang diperlukan dikumpulkan menggunakan metode yang tepat"
+      ]
+     },
+     {
+      "judul": "Menganalisis data dan informasi peningkatan Produktivitas",
+      "kuk": [
+       "Data dan informasi diolah secara komprehensif dengan menggunakan metode yang tepat",
+       "Kekuatan, kelemahan, peluang, dan tantangan diidentifikasi secara tepat beserta rekomendasi penanggulangan dan pemanfaatannya",
+       "Laporan hasil analisis data dan informasi disusun sesuai dengan format yang berlaku di organisasi"
+      ]
+     },
+     {
+      "judul": "Menyusun rencana program peningkatan Produktivitas",
+      "kuk": [
+       "Rencana program peningkatan Produktivitas disusun secara komprehensif berdasarkan hasil analisis data dan informasi dan dengan mempertimbangkan ketersediaan sumber daya, dan prioritas",
+       "Organisasi dan sumber daya untuk pelaksanaan rencana program peningkatan Produktivitas disiapkan secara tepat dan lengkap, termasuk jadwal pelaksanaannya",
+       "Indikator keberhasilan rencana program ditetapkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.003.3",
+    "judul": "Melakukan Pengukuran Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data dan informasi produktivitas",
+      "kuk": [
+       "Sumber data dan informasi produktivitas mikro dan makro dikumpulkan sesuai dengan kebutuhan organisasi",
+       "Sumber data dan informasi diidentifikasi secara akurat dan relevansinya dengan pengukuran produktivitas mikro dan makro",
+       "Data dan informasi yang dikumpulkan diverifikasi untuk memastikan keakuratan dan kelengkapannya"
+      ]
+     },
+     {
+      "judul": "Menetapkan metode pengukuran produktivitas",
+      "kuk": [
+       "Jenis-jenis metode pengukuran Produktivitas mikro (misalnya, produktivitas tenaga kerja) dan makro (misalnya, Total Factor Productivity pada sektor industri) diidentifikasi sesuai kebutuhan",
+       "Rasio atau indikator produktivitas ditetapkan sesuai dengan metode yang dipilih untuk setiap skala pengukuran"
+      ]
+     },
+     {
+      "judul": "Mengukur produktivitas",
+      "kuk": [
+       "Data terkait pengukuran Produktivitas mikro dan makro diolah sesuai dengan metode yang telah ditetapkan",
+       "Hasil pengukuran dianalisis dan diinterpretasi, serta mengidentifikasi faktor-faktor yang mempengaruhinya pada tingkat mikro dan makro",
+       "Rasio-rasio Produktivitas diukur sesuai kebutuhan",
+       "Laporan hasil pengukuran disusun dan disampaikan kepada pihak terkait sesuai dengan prosedur yang berlaku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.005.3",
+    "judul": "Menerapkan Penerapan Alat, Teknik, dan Metode Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Merencanakan penerapan alat, teknik dan metode Peningkatan Produktivitas",
+      "kuk": [
+       "Tujuan dan sasaran penerapan alat, teknik, dan metode Peningkatan Produktivitas ditetapkan sesuai dengan kebutuhan organisasi",
+       "Rencana penerapan alat, teknik, dan metode peningkatan Produktivitas disusun dengan mempertimbangkan sumber daya yang tersedia dan target yang ingin dicapai",
+       "Alat, teknik, dan metode yang akan diterapkan dipilih berdasarkan kesesuaian dengan kondisi dan kebutuhan organisasi"
+      ]
+     },
+     {
+      "judul": "Melaksanakan penerapan alat, teknik dan metode Peningkatan Produktivitas",
+      "kuk": [
+       "Alat, teknik, dan metode yang akan diterapkan pada masing-masing fokus area disiapkan secara lengkap",
+       "Indikator keberhasilan penerapan alat, teknik, dan metode Peningkatan Produktivitas ditetapkan",
+       "Penerapan alat, teknik, dan metode Peningkatan Produktivitas dilakukan sesuai dengan prosedur dan standar yang telah ditetapkan"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi Hasil Penerapan alat, Teknik, dan metode Peningkatan Produktivitas",
+      "kuk": [
+       "Hasil penerapan alat, teknik, dan metode peningkatan Produktivitas dievaluasi berdasarkan indikator kinerja yang telah ditetapkan",
+       "Rekomendasi perbaikan yang diperlukan disusun secara tepat berdasarkan hasil evaluasi",
+       "Hasil penerapan alat, teknik, dan metode Peningkatan Produktivitas"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.006.3",
+    "judul": "Mengimplementasikan Rencana Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Menetapkan sasaran implementasi rencana peningkatan Produktivitas",
+      "kuk": [
+       "Sasaran implementasi Peningkatan Produktivitas ditetapkan berdasarkan analisis data dan kebutuhan organisasi",
+       "Sasaran peningkatan Produktivitas disusun secara Specific, Measurable, Achievable, Relevant, Time-bound (SMART)"
+      ]
+     },
+     {
+      "judul": "Melaksanakan rencana peningkatan Produktivitas",
+      "kuk": [
+       "Langkah-langkah implementasi dirancang secara sistematis",
+       "Indikator keberhasilan capaian rencana Peningkatan Produktivitas ditetapkan sesuai dengan sasaran Peningkatan Produktivitas",
+       "Rencana implementasi Peningkatan Produktivitas dilaksanakan sesuai sasaran Peningkatan Produktivitas"
+      ]
+     },
+     {
+      "judul": "Menyusun pengendalian implementasi rencana peningkatan Produktivitas",
+      "kuk": [
+       "Sasaran pengendalian ditetapkan sesuai dengan rencana implementasi Peningkatan Produktivitas",
+       "Metode pengendalian ditetapkan sesuai dengan prosedur",
+       "Rencana pelaksanaan pengendalian disusun dengan indikator keberhasilan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.78SPS02.061.1",
+    "judul": "Melakukan Komunikasi di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Mengkomunikasikan tentang nilai-nilai perusahaan/ tempat pelaksanaan pelatihan",
+      "kuk": [
+       "Nilai-nilai perusahaan yang dianut serta peraturan perusahaan diidentifikasi sesuai jenjang pelatihan dan tanggung jawabnya",
+       "Nilai-nilai dan peraturan dikomunikasikan secara terus menerus dan bertahap untuk dijadikan budaya",
+       "Cara untuk berkomunikasi dengan atasan dan bawahan bila ada kondisi abnormal ditentukan sesuai situasi dan kondisi"
+      ]
+     },
+     {
+      "judul": "Mengkomunikasikan informasi tentang",
+      "kuk": [
+       "tugas, proses, peristiwa atau kejadian",
+       "Teknik komunikasi yang akan digunakan misalnya telepon, secara langsung, laporan tertulis, sketsa-sketsa dan sebagainya dipilih secara tepat",
+       "Pengoperasian ganda yang melibatkan beberapa topik/ area dikomunikasikan pada pihak terkait",
+       "Simak aktif dilakukan tanpa menginterupsi pembicara yang sedang berbicara",
+       "Sumber-sumber informasi yang benar dikenali",
+       "Informasi dipilih dan diurutkan dengan tepat, dan dilaporkan secara lisan dan tertulis bila perlu"
+      ]
+     },
+     {
+      "judul": "Melakukan partisipasi dalam diskusi kelompok untuk mencapai hasil kerja yang tepat",
+      "kuk": [
+       "Tanggapan-tanggapan didiskusikan dengan orang – orang dalam kelompok",
+       "Kontribusi yang membangun dibuat berkenaan dengan proses produksi terkait",
+       "Cita-cita dan tujuan dikomunikasikan dengan anggota kelompok"
+      ]
+     },
+     {
+      "judul": "Menyampaikan pandangan kelompok terhadap orang lain",
+      "kuk": [
+       "Pandangan, pendapat orang lain dimengerti dan digambarkan dengan akurat",
+       "Orang yang sedang menyampaikan pendapatnya didengar dengan baik"
+      ]
+     },
+     {
+      "judul": "Memberi tanggapan terhadap keluhan pelanggan",
+      "kuk": [
+       "Keluhan-keluhan ditangani secara bijaksana, sopan dan ramah",
+       "Tanggung jawab diambil untuk memecahkan masalah keluhan tersebut",
+       "Sifat dan rincian keluhan dibuktikan dan disetujui oleh pelanggan",
+       "Tindakan yang tepat diambil untuk memecahkan keluhan demi kepuasan pelanggan",
+       "Teknik-teknik digunakan untuk mengubah keluhan menjadi kesempatan untuk mendemonstrasikan pelayanan yang berkualitas tinggi"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{% extends "lsp/_cetak_base.html" %}{% block title %}FR.APL.01{% endblock %}{% block isi %}
+<h1>FR.APL.01. PERMOHONAN SERTIFIKASI KOMPETENSI</h1>
+<h2>Bagian 1 : Rincian Data Pemohon Sertifikasi</h2>
+<p style="margin:0 0 4px">Pada bagian ini, cantumkan data pribadi, data pendidikan formal serta data pekerjaan anda pada saat ini.</p>
+<h3>a. Data Pribadi</h3>
+<table class="plain"><tr><td class="w-l">Nama lengkap</td><td class="w-t">:</td><td>{{ a.nama_lengkap }}</td></tr>
+<tr><td>No. KTP/NIK/Paspor</td><td>:</td><td>{{ nik }}</td></tr>
+<tr><td>Tempat / tgl. Lahir</td><td>:</td><td>{{ a.tempat_lahir }}, {{ a.tanggal_lahir|date:"d F Y" }}</td></tr>
+<tr><td>Jenis kelamin</td><td>:</td><td>{% if a.jenis_kelamin == "L" %}Laki-laki / <span class="coret">Wanita</span>{% else %}<span class="coret">Laki-laki</span> / Wanita{% endif %} *)</td></tr>
+<tr><td>Kebangsaan</td><td>:</td><td>{{ a.kebangsaan }}</td></tr>
+<tr><td>Alamat rumah</td><td>:</td><td>{{ a.alamat }}<br>Kode pos : {{ a.kode_pos }}</td></tr>
+<tr><td>No. Telepon/E-mail</td><td>:</td><td>Rumah : {{ a.telp_rumah }} &nbsp; Kantor : {{ a.telp_kantor }}<br>HP : {{ a.telepon }} &nbsp; E-mail : {{ a.user.email }}</td></tr>
+<tr><td>Kualifikasi Pendidikan</td><td>:</td><td>{{ a.pendidikan }}</td></tr></table>
+<p style="margin:0;font-size:9pt">*Coret yang tidak perlu</p>
+<h3>b. Data Pekerjaan Sekarang</h3>
+<table class="plain"><tr><td class="w-l">Nama Institusi / Perusahaan</td><td class="w-t">:</td><td>{{ a.institusi }}</td></tr>
+<tr><td>Jabatan</td><td>:</td><td>{{ a.jabatan }}</td></tr>
+<tr><td>Alamat Kantor</td><td>:</td><td>{{ a.alamat_kantor }}<br>Kode pos : {{ a.kode_pos_kantor }}</td></tr>
+<tr><td>No. Telp/Fax/E-mail</td><td>:</td><td>Telp : {{ a.telp_instansi }} &nbsp; Fax : {{ a.fax_instansi }}<br>E-mail : {{ a.email_instansi }}</td></tr></table>
+<h2>Bagian 2 : Data Sertifikasi</h2>
+<p style="margin:0 0 4px">Tuliskan Judul dan Nomor Skema Sertifikasi yang anda ajukan berikut Daftar Unit Kompetensi sesuai kemasan pada skema sertifikasi untuk mendapatkan pengakuan sesuai dengan latar belakang pendidikan, pelatihan serta pengalaman kerja yang anda miliki.</p>
+<table><tr><td rowspan="2" style="width:30%">Skema Sertifikasi (KKNI/Okupasi/Klaster)</td><td style="width:12%">Judul</td><td>: {{ sk.nama }}</td></tr>
+<tr><td>Nomor</td><td>: {{ sk.nomor }}</td></tr>
+<tr><td colspan="2">Tujuan Asesmen</td><td>{% for v, l in p.TUJUAN %}<span class="box">{% if p.tujuan == v %}☑{% else %}☐{% endif %}</span> {{ l }}<br>{% endfor %}</td></tr></table>
+<p style="margin:6px 0 2px"><b>Daftar Unit Kompetensi sesuai kemasan:</b></p>
+<table><tr><th style="width:6%">No.</th><th style="width:22%">Kode Unit</th><th>Judul Unit</th><th style="width:26%">Standar Kompetensi Kerja</th></tr>
+{% for u in sk.unit.all %}<tr><td class="c">{{ forloop.counter }}</td><td>{{ u.kode }}</td><td>{{ u.judul }}</td><td>{{ u.standar }}</td></tr>{% endfor %}</table>
+<h2>Bagian 3 : Bukti Kelengkapan Pemohon</h2>
+{% regroup syarat by persyaratan.jenis as grup %}
+{% for g in grup %}<h3>{% if g.grouper == "dasar" %}3.1 Bukti Persyaratan Dasar Pemohon{% else %}3.2 Bukti Administratif{% endif %}</h3>
+<table><tr><th rowspan="2" style="width:6%">No.</th><th rowspan="2">{% if g.grouper == "dasar" %}Bukti Persyaratan Dasar{% else %}Bukti Administratif{% endif %}</th><th colspan="2" class="c">Ada</th><th rowspan="2" class="c" style="width:11%">Tidak Ada</th></tr>
+<tr><th class="c" style="width:12%">Memenuhi Syarat</th><th class="c" style="width:12%">Tidak Memenuhi Syarat</th></tr>
+{% for x in g.list %}<tr><td class="c">{{ forloop.counter }}.</td><td>{{ x.persyaratan.teks }}{% if x.dokumen %}<div class="ttd">Dokumen: {{ x.dokumen.get_jenis_display }} ({{ x.dokumen.nama_asli }})</div>{% elif x.ada %}<div class="ttd">Dinyatakan ada oleh pemohon</div>{% endif %}</td>
+<td class="c box">{% if x.hasil == "memenuhi" %}☑{% else %}☐{% endif %}</td><td class="c box">{% if x.hasil == "tidak_memenuhi" %}☑{% else %}☐{% endif %}</td><td class="c box">{% if x.hasil == "tidak_ada" %}☑{% else %}☐{% endif %}</td></tr>{% endfor %}</table>
+{% empty %}<p>(Persyaratan skema belum dimuat.)</p>{% endfor %}
+<table style="margin-top:10px"><tr><td rowspan="3" style="width:50%"><b>Rekomendasi (diisi oleh LSP):</b><br>Berdasarkan ketentuan persyaratan dasar, maka pemohon:<br>
+<b>{% if p.rekomendasi_lsp == "diterima" %}Diterima/ <span class="coret">Tidak diterima</span>{% elif p.rekomendasi_lsp == "tidak_diterima" %}<span class="coret">Diterima</span>/ Tidak diterima{% else %}Diterima/ Tidak diterima{% endif %} *)</b> sebagai peserta sertifikasi<br><span style="font-size:8.5pt">* coret yang tidak sesuai</span></td>
+<td colspan="2"><b>Pemohon/ Kandidat :</b></td></tr>
+<tr><td style="width:18%">Nama</td><td>{{ a.nama_lengkap }}</td></tr>
+<tr><td>Tanda tangan/ Tanggal</td><td class="ttd">{% if p.ttd_asesi %}{% if p.ttd_perangkat %}Dikonfirmasi lewat pindai QR (HP){% else %}Ditandatangani elektronik{% endif %}<br>{{ p.ttd_asesi|date:"d F Y H:i" }} WIB{% endif %}</td></tr>
+<tr><td rowspan="4"><b>Catatan :</b><br>{{ p.catatan_admin|linebreaksbr }}</td><td colspan="2"><b>Admin LSP :</b></td></tr>
+<tr><td>Nama</td><td>{{ admin_nama }}</td></tr>
+<tr><td>No. Reg</td><td>{{ petugas_noreg }}</td></tr>
+<tr><td>Tanda tangan/ Tanggal</td><td class="ttd">{% if p.tgl_apl01 %}Diverifikasi elektronik<br>{{ p.tgl_apl01|date:"d F Y H:i" }} WIB{% endif %}</td></tr></table>
+{% endblock %}

@@ -1,0 +1,231 @@
+{
+ "skema": "Pengoperasian Mesin Bubut",
+ "sumber": "APL-01: DOKUMEN MUK/Pengoperasian Mesin Bubut/Pengoperasian Mesin Bubut/MUK PENGOPERASIAN MESIN BUBUT__x/MUK PENGOPERASIAN MESIN BUBUT/APL 01 Permoh; DOKUMEN MUK/Pengoperasian Mesin Bubut/Pengoperasian Mesin Bubut/MUK PENGOPERASIAN MESIN BUBUT__x/MUK",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "PENGOPERASIAN MESIN BUBUT",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.28LOG20.003.2",
+    "judul": "Menerapkan Pronsip-prinsip K3 di tempat kerja",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   },
+   {
+    "kode": "C.28LOG15.002.2",
+    "judul": "Menerapkan Prosedur-Prosedur Mutu",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   },
+   {
+    "kode": "C.28LOG09.002.2",
+    "judul": "Membaca gambar teknik",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   },
+   {
+    "kode": "C.28LOG12.008.2",
+    "judul": "Mengukur dengan menggunakan alat ukur",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   },
+   {
+    "kode": "C.28LOG18.001.2",
+    "judul": "Menggunakan Perkakas Tangan",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   },
+   {
+    "kode": "C.28LOG07.005.2",
+    "judul": "Membubut Dasar",
+    "standar": "SKKNI NO. 109 TAHUN 2018"
+   }
+  ],
+  "dasar": [
+   "Fotocopi sertifikat pelatihan Pengoperasian Mesin Bubut atau surat keterangan lulus berbasis kompetensi yang dikeluarkan oleh BLK dan BLK Binaannya, atau",
+   "Fotocopi sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang Pengoperasian Mesin Bubut berbasis kompetensi yang dikeluarkan oleh BLK dan BLK Binaannya"
+  ],
+  "administratif": [
+   "Fotocopy Kartu Tanda Penduduk (KTP) atau Kartu Keluarga (KK)",
+   "Pas foto 3 X 4 = 3 lbr (latar belakang merah)"
+  ]
+ },
+ "apl02": {
+  "judul": "Pengoperasian Mesin Bubut",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.28LOG20.003.2",
+    "judul": "Menerapkan prinsip-prinsip K3 di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Mengikuti praktek-praktek kerja yg aman",
+      "kuk": [
+       "Kerja dilaksanakan dengan aman sesuai dengan prosedur operasi standar",
+       "Kegiatan rumah tangga perusahaan dilakukan sesuai prosedur operasi standar",
+       "Tanggung jawab dan tugas-tugas karyawan didemonstrasikan dalam kegiatan sehari-hari",
+       "Perlengkapan pelindung diri dan alat-alat keselamatan digunakan sesuai prosedur operasi standar",
+       "Perlengkapan pelindung diri dan alat-alat keselamatan disimpan sesuai prosedur operasi standar",
+       "Tanda-tanda / symbol diikuti sesuai instruksi",
+       "Pedoman dan kesehatan kerja dilaksanakan sesuai prosedur operasi standar",
+       "Perlengkapan darurat diidentifikasi"
+      ]
+     },
+     {
+      "judul": "Melaporkan bahaya-bahaya di tempat kerja",
+      "kuk": [
+       "Bahaya-bahaya di tempat kerja selama waktu kerja dikenali",
+       "Bahaya-bahaya di tempat kerja dilaporakan kepada orang yang tepat sesuai prosedur operasi standar"
+      ]
+     },
+     {
+      "judul": "Mengikuti prosedur keadaan darurat",
+      "kuk": [
+       "Cara-cara menghubungi personil yang tepat dan layanan darurat jika terjadi kecelakaan didemonstrasikan",
+       "Prosedur kondisi darurat dan evakuasi (pengungsian) dimengerti"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG15.002.2",
+    "judul": "Menerapkan prosedur-prosedur mutu",
+    "elemen": [
+     {
+      "judul": "Melaksanakan tanggung jawab pada kualitas pekerjaan sendiri",
+      "kuk": [
+       "Konsep dukungan produk atau pelayanan untuk memenuhi persyaratan pelanggan (Internal dan eksternal) dilakukan",
+       "Tanggung jawab dilaksanakan pada kualitas pekerjaan sendiri"
+      ]
+     },
+     {
+      "judul": "Menerapkan standar prosedur kualitas di tempat kerja pada pekerjaan sendiri",
+      "kuk": [
+       "Prosedur system kualitas diikuti",
+       "Kesesuaian dengan spesifikasi dipastikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG09.002.2",
+    "judul": "Membaca gambar teknik",
+    "elemen": [
+     {
+      "judul": "Memilih gambar teknik",
+      "kuk": [
+       "Gambar divalidasi terhadap persyaratan atau peralatan",
+       "Versi gambar divalidasi"
+      ]
+     },
+     {
+      "judul": "Menginterprestasikan gambar teknik",
+      "kuk": [
+       "Komponen rakitan atau object gambar dikenali",
+       "Dimensidiidentifikasisecaratepatuntuk memenuhi kebutuhan pekerjaan Instruksi-instruksi diikuti",
+       "Persyaratan material diidentifikasi",
+       "Simbol-simbol dalam gambar dikenali"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG12.008.2",
+    "judul": "Mengukur dengan menggunakan alat ukur",
+    "elemen": [
+     {
+      "judul": "Menggunakan bermacam-macam alat pengukur untuk mengukur / menentukan dimensi atau variable",
+      "kuk": [
+       "Alat atau perlengkapan diseleksi agar mencapai hasil sesuai spesifikasi",
+       "Teknik pengukuran yang tepat digunakan",
+       "Pengukuran secara akurat terhadap instrument yang berukuran paling baik dilakukan"
+      ]
+     },
+     {
+      "judul": "Memelihara alat-alat pengukur",
+      "kuk": [
+       "Perawatan rutin dan penyimpanan alat yang menjadi tanggung jawab spesifikasi pemilik manufaktur atau prosedur operasi standar dilakukan",
+       "Penyetelan rutin terhadap alat-alat dilakukan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG18.001.2",
+    "judul": "Menggunakan perkakas tangan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perkakas tangan",
+      "kuk": [
+       "Perkakas tangan dipilih sesuai persyaratan pekerjaan / tugas",
+       "Perkakas tangan yang rusak diidentifikasi untuk diperbaiki sesuai prosdur yang ditentukan sebelum, selama dan setelah penggunaan",
+       "Perkakas tangan ditata ke tempat kerja untuk digunakan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan pekerjaan dengan perkakas tangan",
+      "kuk": [
+       "Perkakas tangan digunakan untuk memproduksi sesuai spesifikasi pekerjaan yang dapat mencakup pembentukan (membuat bentuk tertentu), membuat ukuran atau pun penyelesaian akhir",
+       "Perkakas tangan digunakan untuk pekerjaan servis/pemeliharaan dan perbaikan sesuai dengan spesifikasi pekerjaan",
+       "Persyaratan kualitas produk/hasil kerja dipastikan sesuai dengan spesifikasi"
+      ]
+     },
+     {
+      "judul": "Memelihara perkakas tangan",
+      "kuk": [
+       "Pemeliharaan rutin perkakas tangan dilakukan sesuai prosedur operasi standar, prinsip-prinsip dan teknik di tempat kerja",
+       "Perkakas tangan disimpan sesuai prosedur operasi standar dan rekomendasi manufacturing"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG07.005.2",
+    "judul": "Membubut dasar",
+    "elemen": [
+     {
+      "judul": "Menentukan persyaratan pekerjaan",
+      "kuk": [
+       "Instruksikerjadiinterpretasi,termasuk penggunaan APD",
+       "Gambar kerja diinterpretasi untuk menentukan persyaratan kerja"
+      ]
+     },
+     {
+      "judul": "Menentukan Langkah pekerjaan",
+      "kuk": [
+       "Langkahproseskerjaditentukanuntuk mendapatkan hasil dan waktu yang efektif",
+       "Material yang telah dipilih ditentukan datumnya sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Memasang alat potong dan perlengkapannya",
+      "kuk": [
+       "Alat potong (cutting tool) yang sesuai dan layak pakai dipilih",
+       "Alat potong dengan perlengkapannya dipasang Dengan benar"
+      ]
+     },
+     {
+      "judul": "Melaksanakan proses pembubutan",
+      "kuk": [
+       "Referensi pemesinan diikuti untuk mencapai ketelitian ukuran",
+       "Parameter pemesinan disetel untuk optimalisasi proses pemesinan",
+       "Pencekaman material dilakukan dengan benar agar tidak menimbulkan kerusakan dengan memperhatikan prosedur K3",
+       "Proses pengerjaan dilaksanakan dengan memperhatikan prosedur K3"
+      ]
+     },
+     {
+      "judul": "Mengukur benda kerja",
+      "kuk": [
+       "Peralatan ukur yang sesuai dipilih",
+       "Bendakerjadiukuruntukmemastikan kesesuaiannya terhadap spesifikasi"
+      ]
+     },
+     {
+      "judul": "Membersihkan mesin",
+      "kuk": [
+       "Elemenpengeklemandanperlengkapannya dilepas sesuaiprosedur kerja",
+       "Mesin dan lingkungan sekitarnya dibersihkan dari chip/sisa potongan, termasuk dilumasi"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

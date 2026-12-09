@@ -1,0 +1,106 @@
+{
+ "skema": "Pembuatan Desain Vektor",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/26. Pembuatan Desain Vektor",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pembuatan Desain Vektor",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.74DKV13.010.3",
+    "judul": "Mengoperasikan Perangkat Lunak Desain",
+    "standar": "SKKNI No 126 Tahun 2023"
+   },
+   {
+    "kode": "M.74DKV13.012.2",
+    "judul": "Menciptakan Karya Desain",
+    "standar": "SKKNI No 126 Tahun 2023"
+   }
+  ],
+  "dasar": [
+   "Memiliki sertifikat pelatihan Desainer Grafis berbasis kompetensi atau Surat keterangan lulus pelatihan yang diterbitkan oleh BPVP/ Binaannya atau",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Desain Grafis berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya.",
+   "Photo Copy Ijazah 2 lembar"
+  ],
+  "administratif": [
+   "Photo Copy KTP 2 lembar",
+   "Pas Photo Terbaru 3x4 Background Merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "PEMBUATAN DESAIN VEKTOR",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.74DKV13.010.3",
+    "judul": "MENGOPERASIKAN PERANGKAT LUNAK DESAIN",
+    "elemen": [
+     {
+      "judul": "Memilih jenis perangkat lunak desain yang tepat",
+      "kuk": [
+       "Jenis-jenis perangkat lunak yang lazim digunakan dalam proses mendesain dikategorikan berdasarkan kegunaannya masing-masing",
+       "Keunggulan, kekurangan dan manfaat dari tiap jenis perangkat lunak yang digunakan didemonstrasikan secara komprehensif melalui contoh karya",
+       "Perangkat lunak yang paling sesuai ditentukan berdasarkan kebutuhan proyek"
+      ]
+     },
+     {
+      "judul": "Memperagakan potensi perangkat lunak desain secara efektif dan efisien",
+      "kuk": [
+       "Proses pembuatan dokumen karya dioperasionalkan secara urut mulai dari membuat, memberi nama dan merekam dokumen sesuai arahan",
+       "Pembuatan karya digital berdasarkan sketsa karya dirancang mempergunakan perangkat lunak sesuai arahan",
+       "Fitur-fitur dalam perangkat lunak didemonstrasikan sesuai kebutuhan pembuatan karya",
+       "Hasil karya dari perangkat lunak dipastikan sesuai dengan kualitas yang optimal untuk layar atau cetakan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.74DKV13.012.2",
+    "judul": "MENCIPTAKAN KARYA DESAIN",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi design brief dan konsep desain",
+      "kuk": [
+       "Informasi dalam design brief ditelaah sebagai landasan dalam mengarahkan konsep desain",
+       "Konsep desain ditelaah sebagai dasar dari pengembangan karya desain",
+       "Pendekatan visual ditetapkan dari hasil penilaian mengenai Design Brief dan konsep desain",
+       "Karakter/mood visual dikembangkan berdasarkan visual kunci"
+      ]
+     },
+     {
+      "judul": "Membuat sketsa karya desain",
+      "kuk": [
+       "Sketsa kasar/ thumbnail dikembangkan dalam alternatif karakter/mood visual dan arahan konsep desain",
+       "Sketsa komprehensif diwujudkan berdasarkan hasil penilaian terhadap sketsa kasar yang sesuai konsep desain"
+      ]
+     },
+     {
+      "judul": "Merancang karya desain komprehensif",
+      "kuk": [
+       "Media perwujudan karya ditentukan sesuai Design Brief dan pesan yang ingin disampaikan",
+       "Elemen visual dibuat sesuai kebutuhan sketsa komprehensif untuk membentuk karya desain yang komprehensif",
+       "Karya desain komprehensif dikembangkan dalam beberapa alternatif sesuai dengan prinsip desain, prinsip komposisi visual dan arahan konsep desain",
+       "Alternatif karya desain komprehensif dirumuskan menjadi beberapa alternatif yang lebih fokus untuk diwjudkan dalam purwarupa/ dummy"
+      ]
+     },
+     {
+      "judul": "Menciptakan purwapura/ dummy karya desain",
+      "kuk": [
+       "Material untuk purwarupa/ dummy ditentukan sesuai kebutuhan karya desain komprehensif",
+       "Teknik pembuatan purwarupa ditentukan sesuai kebutuhan karya desain komprehensif",
+       "Purwarupa/ dummy dirancang sesuai dengan arahan karya desain komprehensif"
+      ]
+     },
+     {
+      "judul": "Menentukan karya desain akhir",
+      "kuk": [
+       "Alternatif purwarupa/ dummy desain komprehensif dinilai kesesuainnya dengan konsep desain",
+       "Wujud karya desain akhir ditetapkan berdasarkan hasil penilaian kesesuaian dengan konsep drama"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

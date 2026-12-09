@@ -1,50 +1,17 @@
-# BPVP Server Maintenance & Automation Suite 🛠️
+# BPVP Server Maintenance & Automation Suite
 
-Repositori ini berisi sekumpulan skrip otomatisasi pemeliharaan server, backup otomatis, notifikasi email SMTP, serta manajemen konfigurasi VPS untuk **BPVP Belitung**.
+Repositori konfigurasi, skrip pemeliharaan otomatis, dan salinan kode aplikasi non-rahasia untuk VPS BPVP Belitung (`161.118.217.118`).
 
----
+> **Catatan Keamanan:** File `.env`, kata sandi, private key SSL, serta dump database/berkas pribadi (`.sql.gz`, `.tar.gz`) **tidak pernah** disimpan di repositori ini. Backup data penuh terenkapsulasi tersimpan secara lokal di `/opt/backups/daily/` (retensi 14 hari) dan dapat disinkronkan via `rclone`.
 
-## 📌 Fitur Utama
+## Struktur
 
-1. **Backup Automatis (`scripts/backup-services.sh`)**
-   - Menghentikan sementara service SQLite (LMS, Keuangan, OpenClaw Chat) untuk konsistensi data.
-   - Mengamankan file layanan `systemd` dan konfigurasi Nginx reverse proxy.
-   - Mengompresi direktori penting menjadi berkas `.tar.gz` yang aman untuk migrasi/recovery.
-
-2. **Notifikasi Email SMTP (`scripts/send_email.py`)**
-   - Skrip Python untuk pengiriman notifikasi email aman via Gmail SMTP tanpa ketergantungan OAuth.
-
-3. **Manajemen Cron & Heartbeat (`config/crontab.sample`)**
-   - Pengaturan tugas terjadual untuk pemeliharaan memori harian dan perapihan sistem.
-
----
-
-## 🚀 Panduan Penggunaan
-
-### 1. Jalankan Backup Manual / Terjadwal
-```bash
-chmod +x scripts/backup-services.sh
-sudo ./scripts/backup-services.sh
-```
-
-### 2. Pengiriman Email Notifikasi via Skrip Python
-```bash
-python3 scripts/send_email.py "penerima@example.com" "Subjek Email" "Isi pesan notifikasi"
-```
-
----
-
-## 📂 Struktur Repositori
-
-```text
-.
-├── README.md
-├── scripts/
-│   ├── backup-services.sh    # Skrip backup utama VPS
-│   └── send_email.py         # Skrip pengiriman email SMTP
-└── config/
-    └── crontab.sample        # Contoh jadwal Cron Job
-```
-
----
-*Dikelola oleh Arry Trie Adhytia & Arrau (AI Assistant).*
+- `config_backups/nginx/` — Konfigurasi virtual host Nginx aktif (`/etc/nginx/sites-enabled/`)
+- `config_backups/systemd/` — Unit service `systemd` (`openclaw-gateway`, `openclaw-chat`, `checklist-app`, `keuangan`, `keuangan-linda`, `lms`, `fail2ban`, dll.)
+- `config_backups/fail2ban/` & `iptables/` — Aturan proteksi SSH & firewall `INPUT`/`DOCKER-USER`
+- `config_backups/cron/` & `compose/` — Jadwal cron harian, healthcheck, dan file `docker-compose.yml`
+- `scripts/lsp-backup-daily.sh` — Backup harian terpadu seluruh DB & volume VPS (`/opt/backups/daily/`)
+- `scripts/vps-healthcheck.sh` — Monitor kesehatan container, service `systemd`, dan disk tiap 15 menit
+- `scripts/sync-configs-to-git.sh` — Sinkronisasi otomatis konfigurasi & source code aman ke GitHub (dengan pemindaian rahasia sebelum commit)
+- `apps/lsp-wordpress/` — `mu-plugins` dan dokumen PDF publik Website LSP P2 BPVP Belitung
+- `apps/lsp-portal/` — Source code Portal Sertifikasi Django (tanpa `.env`/data privat)

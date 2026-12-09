@@ -1,0 +1,29 @@
+# Portal Sertifikasi LSP (Django + PostgreSQL). Rahasia di .env (chmod 600). Hanya terbuka ke nginx host.
+name: rocky-portal
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: portal
+      POSTGRES_USER: portal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes: [db:/var/lib/postgresql/data]
+  web:
+    build: .
+    image: rocky/portal-lsp
+    restart: unless-stopped
+    depends_on: [db]
+    env_file: .env
+    environment:
+      POSTGRES_DB: portal
+      POSTGRES_USER: portal
+      POSTGRES_HOST: db
+      PORTAL_PRIVATE_ROOT: /data/privat
+      DJANGO_DEBUG: "0"
+      DJANGO_ALLOWED_HOSTS: portal.lsp.bpvpbelitung.my.id
+    volumes: [privat:/data/privat]
+    ports: ["127.0.0.1:18830:8000"]
+volumes:
+  db:
+  privat:

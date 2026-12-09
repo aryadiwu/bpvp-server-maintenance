@@ -1,0 +1,260 @@
+{
+ "skema": "Pemasangan Instalasi Listrik Bangunan Sederhana",
+ "sumber": "APL-01: DOKUMEN MUK/PEMASANGAN INSTALASI LISTRIK BANGUNAN SEDERHANA/MUK PEMASANGAN INSTALASI LISTRIK  BANGUNAN SEDERHANA UCOK BELIYUWAN__x/MUK PEMAS; DOKUMEN MUK/PEMASANGAN INSTALASI LISTRIK BANGUNAN SEDERHANA/MUK PEMASANGAN INSTALASI LISTRIK  BANGUN",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pemasangan Instalasi Listrik Bangunan Sederhana",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.28LOG20.003.2",
+    "judul": "Menerapkan Prinsip-Prinsip K3 di Tempat Kerja",
+    "standar": "SKKNI 109 - 2018"
+   },
+   {
+    "kode": "C.28LOG12.002.2",
+    "judul": "Mengukur Listrik/Elektronik",
+    "standar": "SKKNI 109 - 2018"
+   },
+   {
+    "kode": "D.35.142.03.030.1",
+    "judul": "Melaksanakan Pembangunan dan Pemasangan Rangkaian Penangkal/Penangkap Petir",
+    "standar": "SKKNI 304 - 2019"
+   },
+   {
+    "kode": "D.35.142.00.002.1",
+    "judul": "Melaksanakan Pemasangan Komponen dan Sirkit Alat Pengukur dan Pembatas Untuk Instalasi Pemanfaatan Tenaga Listrik",
+    "standar": "SKKNI 304 - 2019"
+   },
+   {
+    "kode": "D.35.144.00.002.1",
+    "judul": "Melaksanakan Pengoperasian Komponen dan Sirkuit Alat Pengukur dan Pembatas untuk Instalasi Pemanfaatan Tenaga Listrik",
+    "standar": "SKKNI 304 - 2019"
+   },
+   {
+    "kode": "D.35.142.03.028.1",
+    "judul": "Melaksanakan Pembangunan dan Pemasangan Komponen dan Sirkuit Instalasi Pemanfaatan Tenaga Listrik Tegangan Rendah",
+    "standar": "SKKNI 304 - 2019"
+   },
+   {
+    "kode": "D.35.144.03.028.1",
+    "judul": "Melaksanakan Pengoperasian Komponen dan Sirkit Instalasi Pemanfaatan Tenaga Listrik Tegangan Rendah",
+    "standar": "SKKNI 304 - 2019"
+   }
+  ],
+  "dasar": [
+   "sertifikat pelatihan Pemasangan Instalasi Listrik Bangunan Sederhana berbasis kompetensi atau Surat Keterangan Lulus Pelatihan yang diterbitkan oleh BPVP / BLK Binaanya"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pemasangan Instalasi Listrik Bangunan Sederhana",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.28LOG20.003.2",
+    "judul": "Menerapkan prinsip-prinsip K3 di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Mengikuti praktek-praktek kerja yg aman",
+      "kuk": [
+       "Kerja dilaksanakan dengan aman sesuai dengan prosedur operasi standar",
+       "Kegiatan rumah tangga perusahaan dilakukan sesuai prosedur operasi standar",
+       "Tanggung jawab dan tugas-tugas karyawan didemonstrasikan dalam kegiatan sehari-hari",
+       "Perlengkapan pelindung diri dan alat-alat keselamatan digunakan sesuai prosedur operasi standar",
+       "Perlengkapan pelindung diri dan alat-alat keselamatan disimpan sesuai prosedur operasi standar",
+       "Tanda-tanda / symbol diikuti sesuai instruksi",
+       "Pedoman dan kesehatan kerja dilaksanakan sesuai prosedur operasi standar",
+       "Perlengkapan darurat diidentifikasi"
+      ]
+     },
+     {
+      "judul": "Melaporkan bahaya-bahaya di tempat kerja",
+      "kuk": [
+       "Bahaya-bahaya di tempat kerja selama waktu kerja dikenali",
+       "Bahaya-bahaya di tempat kerja dilaporakan kepada orang yang tepat sesuai prosedur operasi standar"
+      ]
+     },
+     {
+      "judul": "Mengikuti prosedur keadaan darurat",
+      "kuk": [
+       "Cara-cara menghubungi personil yang tepat dan layanan darurat jika terjadi kecelakaan didemonstrasikan",
+       "Prosedur kondisi darurat dan evakuasi (pengungsian) dimengerti"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.28LOG12.002.2",
+    "judul": "Mengukur listrik/elektronik",
+    "elemen": [
+     {
+      "judul": "Menggunakan peralatan pengukur listrik untuk mengukur variabel",
+      "kuk": [
+       "Peralatan dan setting yang tepat dipilih untuk memperoleh hasil pengukuran sesuai spesifikasi",
+       "Rangkaian listrik yang tepat dihubungkan untuk memperoleh hasil pengukuran sesuai spesifikasi"
+      ]
+     },
+     {
+      "judul": "Memelihara peralatan pengukur listrik",
+      "kuk": [
+       "Perawatan rutin dilakukan sesuai prosedur operasi standar",
+       "Penyimpanan dilakukan sesuai prosedur operasi standar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "D.35.142.03.030.1",
+    "judul": "Melaksanakan pembangunan dan pemasangan rangkaian penangkal/penangkap petir",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pelaksanaan",
+      "kuk": [
+       "Perintah kerja dipahami",
+       "Prosedur/SOP pelaksanaan pembangunan dan pemasangan sesuai perintah kerja dipahami",
+       "Gambar pengawatan/pengkabelan, gambar instalasi, denah bangunan dan dokumen terkait instalasi dipahami",
+       "ChecklistPerlengkapan dan peralatan pembangunan dan pemasangan instalasi dibuat sesuai dengan Prosedur/SOP",
+       "Pemeriksaan kesiapan operasi pada perlengkapan dan peralatan pembangunan dan pemasangan dilakukan",
+       "Form checklist hasil pembangunan dan pemasangan instalasi disiapkan sesuai Prosedur/SOP",
+       "Komunikasi dan koordinasi proses pelaksanaan kerja dengan pihak lain yang terlibat dilaksanakan sesuai dengan Prosedur/SOP"
+      ]
+     },
+     {
+      "judul": "Melaksanakan persiapan pembangunan dan pemasangan",
+      "kuk": [
+       "Identifikasi tipe penangkal petir sesuai desain dilakukan",
+       "Identifikasi peralatan penangkal petir (tipe, ukuran atau jenisnya) sesuai desain dilakukan",
+       "Identifikasi kawat penghantar pembumian sesuai desain dilakukan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "D.35.142.00.002.1",
+    "judul": "Melaksanakan pemasangan komponen dan sirkit alat pengukur dan pembatas untuk instalasi pemanfaatan tenaga listrik",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pelaksanaan",
+      "kuk": [
+       "Perintah kerja, dipahami",
+       "Prosedur/SOP pelaksanaan sesuai perintah kerja, dipahami",
+       "Gambar denah lokasi dan dokumen terkait, dipahami",
+       "Gambar pengawatan/pengkabelan peralatan pengukur dan pembatas dipahami",
+       "Bahan reverensi terkait dengan pemasangan Komponen dan sirkit instalasi sesuai dengan standar disiapkan",
+       "Perlengkapan dan peralatan pembangunan dan pemasangan disiapkan",
+       "Form checklist hasil pembangunan dan pemasangan Komponen dan sirkit instalasi disiapkan sesuai Prosedur/SOP",
+       "Komunikasi dan koordinasi proses pelaksanaan kerja dengan pihak lain yang terlibat dilaksanakan sesuai dengan Prosedur/SOP"
+      ]
+     },
+     {
+      "judul": "Melaksanakan persiapan pemasangan",
+      "kuk": [
+       "Identifikasi lokasi pemasangan alat pengukur dan pembatas arus sesuai kebutuhan dan standar pemasangan dilakukan",
+       "Identifikasi sumber energi untuk peralatan pengukur dan pembatas dilakukan",
+       "Identifikasi spesifikasi fisik komponen alat pengukur dan pembatas dilakukan",
+       "Pengecekan kesesuaian spesifikasi peralatan di dokumen dengan kondisi fisik peralatan dilakukan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan pemasangan",
+      "kuk": [
+       "Komponen peralatan dipasang sesuai dengan standar/petunjuk pemasangan",
+       "Uji coba hasil pemasangan peralatan pengukur dan pembatas dilakukan sesuai dengan Prosedur/SOP",
+       "Ketidaksesuaian hasil pemasangan dilaporkan"
+      ]
+     },
+     {
+      "judul": "Mengisi laporan hasil pembangunan dan pemasangan",
+      "kuk": [
+       "Pengisian form checklist pembangunan dan pemasangan dilakukan",
+       "Form laporan hasil pembangunan dan pemasangan komponen dan sirkit instalasi ditandatangani"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "D.35.144.00.002.1",
+    "judul": "Melaksanakan pengoperasian komponen dan sirkit alat pengukur dan pembatas untuk instalasi pemanfaatan tenaga listrik",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pelaksanaan",
+      "kuk": [
+       "Perintah kerja, dipahami",
+       "Prosedur/SOP pelaksanaan sesuai perintah kerja, dipahami",
+       "Gambar denah lokasi dan dokumen terkait, dipahami",
+       "Gambar pengawatan/pengkabelan peralatan pengukur dan pembatas dipahami",
+       "Bahan reverensi terkait dengan pengoperasian Komponen dan sirkit instalasi sesuai dengan standar disiapkan",
+       "Perlengkapan dan peralatan pengoperasian disiapkan",
+       "Form checklist hasil pengoperasian Komponen dan sirkit instalasi disiapkan sesuai Prosedur/SOP",
+       "Komunikasi dan koordinasi proses pelaksanaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "D.35.142.03.028.1",
+    "judul": "Melaksanakan pembangunan dan pemasangan komponen dan sirkit instalasi pemanfaatan tenaga listrik tegangan rendah",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pelaksanaan",
+      "kuk": [
+       "Perintah kerja dipahami",
+       "Prosedur/SOP pelaksanaan pembangunan dan pemasangan sesuai perintah kerja dipahami",
+       "Gambar pengawatan/pengkabelan, gambar instalasi, denah bangunan dan dokumen terkait instalasi dipahami",
+       "Checklist Perlengkapan dan peralatan pembangunan dan pemasangan instalasi dibuat sesuai dengan Prosedur/SOP",
+       "Pemeriksaan kesiapan operasi pada Perlengkapan dan peralatan pembangunan dan pemasangan dilakukan",
+       "Form checklist hasil pembangunan dan pemasangan instalasi disiapkan sesuai Prosedur/SOP",
+       "Komunikasi dan koordinasi proses pelaksanaan kerja dengan pihak lain yang terlibat sesuai dengan Prosedur/SOP"
+      ]
+     },
+     {
+      "judul": "Melaksanakan persiapan pembangunan dan pemasangan",
+      "kuk": [
+       "Identifikasi jumlah kebutuhan material PHB utama dan PHB percabangan dan material sirkit akhir sesuai desain dilakukan",
+       "Identifikasi kebutuhan komponen sakelar, kotak kontak, kabel sesuai desain dilakukan",
+       "Identifikasi kebutuhan peralatan proteksi dan peralatan pembatas arus sesuai desain dilakukan",
+       "Identifikasi kebutuhan sistem pembumian sesuai desain dilakukan",
+       "Pengecekan fisik kelengkapan komponen instalasi dilakukan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan pembangunan dan pemasangan",
+      "kuk": [
+       "Pembangunan dan pemasangan komponen instalasi dilakukan sesuai dengan standar pemasangan",
+       "Pengujian short circuit dengan pengukuran tahanan isolasi antar fasa, netral, dan grounding dilakukan",
+       "Permasalahan pada proses pembangunan dan pemasangan dilaporkan"
+      ]
+     },
+     {
+      "judul": "Mengisi laporan hasil pembangunan dan pemasangan",
+      "kuk": [
+       "Pengisian form hasil pembangunan dan pemasangan dilakukan",
+       "Form laporan hasil pembangunan dan pemasangan Komponen dan sirkit instalasi ditandatangani"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "D.35.144.03.028.1",
+    "judul": "Melaksanakan pengoperasian komponen dan sirkit instalasi pemanfaatan tenaga listrik tegangan rendah",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pelaksanaan",
+      "kuk": [
+       "Perintah kerja dipahami",
+       "Prosedur/SOP pelaksanaan pengoperasian sesuai perintah kerja dipahami",
+       "Gambar pengawatan/pengkabelan, gambar instalasi, denah bangunan dan dokumen terkait instalasi dipahami",
+       "Checklist Perlengkapan dan peralatan pengoperasian instalasi dibuat sesuai dengan Prosedur/SOP",
+       "Pemeriksaan kesiapan operasi pada"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

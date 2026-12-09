@@ -1,0 +1,600 @@
+{
+ "skema": "Mengolah Makanan Komersial",
+ "sumber": "Google Drive MUK PRL Pengolahan Makanan Komersial.rar",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pengolahan Makanan Komersial",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.041.3",
+    "judul": "Menggunakan Metode Dasar Memasak",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.043.3",
+    "judul": "Mengidentifikasi dan Menyiapkan Berbagai Jenis Daging",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.045.3",
+    "judul": "Menyiapkan Hidangan Pembuka dan Salad",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.046.3",
+    "judul": "Menyiapkan Sandwich",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.047.3",
+    "judul": "Menyiapkan Berbagai Macam Kaldu dan Saus",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.048.3",
+    "judul": "Menyiapkan Berbagai Macam Sup",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.049.3",
+    "judul": "Menyiapkan Hidangan Sayuran, Hidangan yang Terbuat dari Tepung dan Hidangan Mengandung Telur",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.052.3",
+    "judul": "Menyiapkan dan Memasak Hidangan Laut",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.078.3",
+    "judul": "Menyiapkan dan Membuat Hidangan Penutup",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.086.3",
+    "judul": "Mengangkut dan Menyimpan Makanan dengan Cara yang Aman",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.158.3",
+    "judul": "Menerima dan Menyimpan Barang",
+    "standar": "SKKNI Nomor 125 Tahun 2024"
+   }
+  ],
+  "dasar": [
+   "Copy sertifikat pelatihan berbasis kompetensi Pengolahan Makanan Pada Usaha Catering atau surat keterangan lulus pelatihan berbasis kompetensi Pengolahan Makanan Pada Usaha Catering yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Copy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Pengolahan Makanan Pada Usaha Catering yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pengolahan Makanan Komersial",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.040.3",
+    "judul": "Membersihkan Area dan Peralatan Dapur",
+    "elemen": [
+     {
+      "judul": "Membersihkan dan menyanitasi peralatan dapur",
+      "kuk": [
+       "Bahan kimia yang digunakan untuk pembersihan dan sanitasi peralatan dapur ditentukan dengan benar sesuai kebutuhan",
+       "Peralatan dibersihkan dan disanitasi sesuai dengan prosedur tanpa menyebabkan kerusakan",
+       "Peralatan disusun dan dibongkar dengan cara yang aman sesuai prosedur",
+       "Peralatan disimpan pada posisi dan area yang tepat secara benar dan aman"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan menyanitasi area dapur",
+      "kuk": [
+       "Jadwal pembersihan dan sanitasi ditentukan dan diikuti",
+       "Bahan kimia dan perlengkapannya digunakan untuk membersihkan dan menyanitasi dinding, lantai, rak dan permukaan lain secara benar dan aman",
+       "Dinding, lantai, rak, dan permukaan kerja dibersihkan dan disanitasi tanpa menimbulkan kerusakan sesuai dengan peraturan kesehatan perusahaan",
+       "Prosedur pertolongan pertama digunakan dan diikuti saat terjadi peristiwa kecelakaan yang disebabkan oleh zat kimia"
+      ]
+     },
+     {
+      "judul": "Menangani limbah dan linen",
+      "kuk": [
+       "Limbah disortir dan dibuang sesuai dengan peraturan kesehatan dan praktik perusahaan",
+       "Linen disortir dan dipindahkan secara aman sesuai dengan peraturan perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengadakan pelatihan",
+      "kuk": [
+       "Program dan jadwal pelatihan diadakan dan diikuti untuk meningkatkan pengetahuan dan keterampilan terkait kesehatan dan keselamatan kerja di dapur",
+       "Hasil evaluasi pelaksanaan pelatihan dilaporkan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.041.3",
+    "judul": "Menggunakan Metode Dasar Memasak",
+    "elemen": [
+     {
+      "judul": "Memilih dan menggunakan perlengkapan memasak",
+      "kuk": [
+       "Perlengkapan yang tepat ditentukan secara benar untuk metode memasak tertentu",
+       "Perlengkapan masak dipilih dan digunakan sesuai keperluan masakan tertentu"
+      ]
+     },
+     {
+      "judul": "Menerapkan metode dasar memasak",
+      "kuk": [
+       "Istilah dasar dalam memasak diperbarui dan dikembangkan sesuai dengan kebutuhan",
+       "Metode dasar memasak disiapkan dan dipilih sesuai standar resep perusahaan",
+       "Metode dasar memasak yang telah dipilih didemonstrasikan dan digunakan sesuai standar resep perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil pelaksanaan kegiatan",
+      "kuk": [
+       "Hasil pelaksanaan kegiatan dasar memasak dievaluasi",
+       "Hasil evaluasi kegiatan dasar memasak dilaporkan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.043.3",
+    "judul": "Mengidentifikasi dan Menyiapkan Berbagai Jenis Daging",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi daging",
+      "kuk": [
+       "Potongan primer, sekunder, dan porsi berbagai jenis daging diidentifikasi sesuai dengan standar potongan daging",
+       "Sisa potongan daging digunakan untuk mengurangi limbah, pemborosan, dan menjaga mutu",
+       "Potongan dan produk daging dengan biaya rendah dipilih dan digunakan sesuai dengan ketentuan perusahaan"
+      ]
+     },
+     {
+      "judul": "Memilih pemasok dan membeli daging",
+      "kuk": [
+       "Pemasok terbaik dipilih dengan mempertimbangkan mutu dan harga sesuai dengan ketentuan dan kemampuan perusahaan",
+       "Pemborosan diminimalkan melalui pembelian dan teknik penyimpanan yang tepat"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan menyajikan potongan daging",
+      "kuk": [
+       "Potongan daging disiapkan sesuai dengan porsi yang tepat dan kebutuhan menu",
+       "Berbagai macam potongan daging primer, sekunder, dan daging porsi disajikan sesuai dengan spesifikasi standar resep",
+       "Bumbu perendam yang tepat disiapkan dan digunakan sesuai dengan berbagai potongan daging"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi dan menyiapkan isi organ perut dan daging mewah",
+      "kuk": [
+       "Beragam jenis organ perut yang dapat dimakan dan daging mewah atau variasi daging lainnya diidentifikasi dan disiapkan sesuai dengan standar resep",
+       "Isi organ perut dan daging mewah atau variasi daging lainnya disimpan di chiller atau freezer sesuai standar Hazard Analyses and Critical Control Point (HACCP)"
+      ]
+     },
+     {
+      "judul": "Menyimpan dan menuakan daging",
+      "kuk": [
+       "Daging segar dan daging cryovac disimpan secara benar sesuai dengan standar kesehatan. 5.2",
+       "Daging segar dan daging cryovac dituakan atau dimatangkan untuk menjaga mutu dan kesegaran. 5.3",
+       "Daging beku disegarkan secara benar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.045.3",
+    "judul": "Menyiapkan Hidangan Pembuka dan Salad",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan menyajikan salad dan dressing",
+      "kuk": [
+       "Bahan untuk salad dan dressing dipilih secara benar sesuai dengan standar resep perusahaan",
+       "Pilihan salad disiapkan menggunakan bahanbahan segar dan bahan musiman sesuai dengan standar perusahaan",
+       "Saus dan dressing yang cocok disiapkan sebagai campuran dan penyerta salad",
+       "Salad dihias dan disajikan dengan benar, rapi, dan menarik untuk mendapatkan kepuasan tamu"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan menyajikan hidangan pembuka panas dan dingin",
+      "kuk": [
+       "Hidangan pembuka dibuat dengan mengggunakan bahan yang tepat sesuai dengan standar resep perusahaan",
+       "Bahan-bahan dipilih sesuai standar resep yang berlaku di perusahaan",
+       "Peralatan yang tepat dipilih untuk membantu dalam membuat hidangan pembuka",
+       "Hidangan pembuka dihias dan disajikan dengan benar, rapi, dan menarik untuk mendapatkan kepuasan tamu"
+      ]
+     },
+     {
+      "judul": "Menerapkan perencanaan dan persiapan alur kerja",
+      "kuk": [
+       "Hidangan pembuka dan salad disiapkan dan disajikan sesuai dengan prosedur",
+       "Ukuran, warna, dan bentuk peralatan makan dipilih sesuai dengan standar resep perusahaan",
+       "Hidangan pembuka dipanaskan dengan serangkaian cara yang sehat dan pantas untuk memelihara mutu dan kesegaran"
+      ]
+     },
+     {
+      "judul": "Menyimpan salad dan hidangan pembuka",
+      "kuk": [
+       "Salad disimpan secara benar untuk menjaga kesegaran dan mutunya",
+       "Hidangan pembuka dingin disimpan dalam chiller untuk menjaga kesegaran dan mutunya",
+       "Hidangan pembuka panas disimpan secara benar untuk penyajian ala minute"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil pelaksanaan kegiatan",
+      "kuk": [
+       "Hasil pelaksanaan kegiatan penyiapan hidangan pembuka dan salad dievaluasi. 5.2 Hasil evaluasi pelaksanaan kegiatan penyiapan hidangan pembuka dan salad dilaporkan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.046.3",
+    "judul": "Menyiapkan Sandwich",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan menyajikan berbagai macam sandwich",
+      "kuk": [
+       "Bahan-bahan dasar dipilih dari berbagai jenis roti",
+       "Bahan isian dipilih dan dikombinasikan sehingga sesuai dan serasi dengan jenis sandwich",
+       "Sandwich disajikan dengan menggunakan teknik pemolesan, pelapisan, penentuan porsi, pembentukan, dan pemotongan sesuai dengan jenis sandwich",
+       "Perlengkapan untuk pembakaran dan pemanasan dipilih secara tepat dan digunakan dengan benar",
+       "Sandwich dihias dan disajikan dengan saus dan hidangan pengiring untuk menarik perhatian tamu"
+      ]
+     },
+     {
+      "judul": "Menerapkan perencanaan dan persiapan alur kerja",
+      "kuk": [
+       "Sandwich disiapkan dan disajikan sesuai dengan prosedur",
+       "Ukuran, warna, dan bentuk peralatan makan dipilih sesuai dengan persyaratan perusahaan"
+      ]
+     },
+     {
+      "judul": "Menyimpan sandwich",
+      "kuk": [
+       "Sandwich disimpan secara benar untuk menjaga kesegaran dan mutu",
+       "Sisa saus disimpan di bawah temperatur dan kondisi yang tepat untuk menjaga kualitas dan meminimalkan pemborosan",
+       "Kebersihan dasar dan persyaratan keamanan makanan diikuti dan diterapkan pada semua pekerjaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.047.3",
+    "judul": "Menyiapkan Berbagai Macam Kaldu dan Saus",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan membuat kaldu",
+      "kuk": [
+       "Kombinasi rempah-rempah dan bumbu dipilih dan disiapkan sesuai standar resep",
+       "Kaldu dibuat dengan menggunakan rempah-rempah dan bumbu yang telah dipilih"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan membuat saus",
+      "kuk": [
+       "Bahan saus panas dan dingin dipilih dan disiapkan sesuai standar resep",
+       "Prosedur dan teknik pembuatan saus yang tepat ditentukan untuk pencapaian konsistensi mutu dan rasa",
+       "Saus dasar dan turunan saus dibuat sesuai dengan standar resep dan kesukaan tamu",
+       "Beragam pengental saus digunakan secara tepat"
+      ]
+     },
+     {
+      "judul": "Menyimpan kaldu dan saus",
+      "kuk": [
+       "Kaldu disimpan dengan benar sesuai prosedur perusahaan",
+       "Saus disimpan dengan benar untuk menjaga standar konsistensi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.048.3",
+    "judul": "Menyiapkan Berbagai Macam Sup",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi jenis dan bahan sup",
+      "kuk": [
+       "Berbagai jenis sup diidentifikasi dan digolongkan menurut penampilannya",
+       "Bahan sup dan kaldu diidentifikasi dan dipilih sesuai jenis sup",
+       "Pengental sup diidentifikasi dan dipilih sesuai jenis sup",
+       "Teknik dan metode pembuatan sup diidentifikasi dan dipilih sesuai jenis sup"
+      ]
+     },
+     {
+      "judul": "Membuat dan menyajikan sup dalam hidangan menu",
+      "kuk": [
+       "Berbagai jenis sup dibuat sesuai dengan standar resep dan keinginan tamu",
+       "Isian sup dan kaldu dibuat dari aneka daging, ikan, atau sayuran",
+       "Penghias sup dibuat dari bahan yang bisa dimakan",
+       "Sup disajikan dalam keadaan panas kecuali gazpacho sup dingin di Eropa"
+      ]
+     },
+     {
+      "judul": "Menyimpan sup dan persiapannya",
+      "kuk": [
+       "Sup disimpan secara benar tanpa merusak mutu",
+       "Sup disimpan dalam chiller atau freezer setelah melalui proses pendinginan sesuai standar perusahaan",
+       "Sup dipanaskan kembali tanpa mengurangi mutu untuk disajikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.049.3",
+    "judul": "Menyiapkan Hidangan Sayuran, Hidangan yang Terbuat dari Tepung dan Hidangan Mengandung Telur",
+    "elemen": [
+     {
+      "judul": "Menyiapkan hidangan sayuran",
+      "kuk": [
+       "Sayur-sayuran dalam musimnya dipilih sesuai dengan mutu, jumlah, dan harga",
+       "Sayur-sayuran dan kentang dipilih untuk menambah dan menyesuaikan jenis menu",
+       "Saus dan bumbu penyerta dipilih sesuai standar menu perusahaan",
+       "Kontrol porsi dilaksanakan untuk mengurangi pemborosan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan hidangan yang terbuat dari tepung",
+      "kuk": [
+       "Beragam makanan yang terbuat dari tepung dipilih sesuai dengan standar resep",
+       "Saus dan makanan penyerta dipilih sesuai dengan makanan yang mengandung tepung",
+       "Kontrol porsi dilaksanakan untuk mengurangi pemborosan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan memasak makanan mengandung telur",
+      "kuk": [
+       "Beragam makanan dari telur disiapkan dan dibuat sesuai dengan standar resep perusahaan",
+       "Saus dan bumbu penyerta disiapkan yang cocok dengan telur",
+       "Berbagai fungsi telur digunakan sesuai dengan standar dan kebutuhan resep",
+       "Kontrol porsi dilaksanakan untuk mengurangi pemborosan"
+      ]
+     },
+     {
+      "judul": "Menyimpan sayursayuran, telur, dan makanan yang mengandung tepung",
+      "kuk": [
+       "Kriteria",
+       "Telur segar dan yang sudah diproses, sayursayuran, dan bahan makanan yang terbuat dari tepung disimpan secara benar sesuai dengan standar perusahaan",
+       "Penyimpanan disesuaikan dengan kebutuhan suhu dan standar makanan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.052.3",
+    "judul": "Menyiapkan dan Memasak Hidangan Laut",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi dan menyimpan hidangan laut",
+      "kuk": [
+       "Hidangan laut dipilih berdasarkan mutu, musim yang ada, dan persyaratan untuk jenis menu tertentu",
+       "Hasil dari berbagai jenis hidangan laut diperkirakan secara akurat",
+       "Hidangan laut hidup dirawat dan dimatikan sesuai dengan prosedur",
+       "Hidangan laut ditangani secara higienis dan disimpan secara benar sesuai standar resep",
+       "Hidangan laut dilumerkan secara benar untuk memastikan mutu, kebersihan, dan kandungan gizi tetap terjaga",
+       "Label makanan diperiksa untuk memastikan mutu"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan memasak ikan dan kerang-kerangan",
+      "kuk": [
+       "Peralatan dan bahan yang tepat untuk mengolah hidangan laut dipilih dan digunakan sesuai standar resep dan kebutuhan menu",
+       "Ikan dibersihkan, dikeluarkan isi perutnya, dan dipotong secara benar sesuai dengan standar resep",
+       "Kerang-kerangan dan jenis hidangan laut lain dibersihkan dan disiapkan secara benar sesuai dengan standar resep",
+       "Berbagai jenis potongan untuk hidangan laut dipilih dan digunakan sesuai standar resep dan kebutuhan menu",
+       "Hidangan laut dimasak sesuai dengan standar resep dengan menggunakan berbagai metode memasak",
+       "Kontrol porsi yang tepat digunakan untuk meminimalkan limbah"
+      ]
+     },
+     {
+      "judul": "Menyiapkan saus untuk hidangan laut",
+      "kuk": [
+       "Bahan saus dipilih dan disiapkan sesuai dengan kebutuhan dan standar resep",
+       "Saus dibuat sesuai dengan standar resep dan jenis menu hidangan laut",
+       "Prosedur keamanan makanan diikuti dan diterapkan pada semua pekerjaan"
+      ]
+     },
+     {
+      "judul": "Memilih penggunaan piring untuk penyajian, teknik, dan metode menghias makanan",
+      "kuk": [
+       "Teknik penyajian dan hiasan hidangan dipilih dan digunakan sesuai dengan standar resep",
+       "Pelayanan dilaksanakan sesuai dengan metode dan standar perusahaan",
+       "Kontrol porsi yang akurat dilaksanakan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi bahaya dan risiko keamanan makanan",
+      "kuk": [
+       "Bahaya dan risiko keamanan makanan yang ditimbulkan oleh zat biologi diidentifikasi dan didokumentasikan",
+       "Bahaya dan risiko keamanan makanan yang ditimbulkan oleh bahan fisika diidentifikasi dan didokumentasikan",
+       "Bahaya dan risiko keamanan makanan yang ditimbulkan oleh zat kimia diidentifikasi dan didokumentasikan",
+       "Keamanan makanan dilakukan sesuai standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi titik kontrol penting dalam sistem produksi makanan dengan menggunakan metode HACCP",
+      "kuk": [
+       "Titik rawan makanan diidentifikasi dan diawasi dengan seksama sesuai metode HACCP",
+       "Proses alur kerja produksi makanan diidentifikasi dan disiapkan sesuai metode HACCP"
+      ]
+     },
+     {
+      "judul": "Melaksanakan rencana HACCP perusahaan",
+      "kuk": [
+       "Produksi makanan yang sesuai dengan spesifikasi keamanan makanan berdasarkan metode HACCP ditentukan dan dilaksanakan",
+       "Proses alur produksi makanan diikuti sesuai rencana HACCP",
+       "Ketepatan pencatatan data dimonitor dan dikoreksi sesuai standar perusahaan",
+       "Validasi audit internal dan eksternal metode HACCP perusahaan dilaksanakan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil kegiatan",
+      "kuk": [
+       "Hasil pelaksanaan kegiatan keamanan makanan dievaluasi dan didokumentasikan untuk perbaikan pada kegiatan selanjutnya",
+       "Hasil evaluasi kegiatan keamanan makanan dilaporkan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.078.3",
+    "judul": "Menyiapkan dan Membuat Hidangan Penutup",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan menyajikan hidangan penutup",
+      "kuk": [
+       "Porsi hidangan penutup ditentukan untuk mengurangi pemborosan sesuai dengan standar resep",
+       "Berbagai macam hidangan penutup dibuat sesuai dengan standar resep",
+       "Hidangan penutup disajikan dengan tampilan yang artistik, menarik, dan praktis sesuai standar resep",
+       "Suhu ruangan dan peralatan dijaga sesuai dengan jenis hidangan penutup dingin, panas, atau beku"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan menyajikan layanan dessert trolley",
+      "kuk": [
+       "Layanan dessert trolley direncanakan sesuai dengan permintaan tamu dan peralatan yang tersedia",
+       "Berbagai jenis hidangan penutup disiapkan dan disusun dalam sebuah trolley sesuai dengan standar perusahaan",
+       "Hidangan penutup disajikan bersama dengan saus dan hiasan sesuai dengan standar resep"
+      ]
+     },
+     {
+      "judul": "Menyimpan hidangan penutup",
+      "kuk": [
+       "Hidangan penutup disimpan pada suhu dan kondisi yang tepat untuk memastikan mutu, kesegaran, dan ketertarikan tamu",
+       "Kemasan disiapkan dengan tepat untuk mempertahankan rasa dan tampilan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.086.3",
+    "judul": "Mengangkut dan Menyimpan Makanan dengan Cara yang Aman",
+    "elemen": [
+     {
+      "judul": "Mendeskripsikan pengangkutan makanan yang tepat",
+      "kuk": [
+       "Kendaraan pengangkut diidentifikasi sesuai persyaratan kesehatan dan peraturan pemerintah",
+       "Kendaraan pengangkut dipilih sesuai dengan jenis dan karateristik makanan"
+      ]
+     },
+     {
+      "judul": "Mengangkut makanan secara aman dan bersih",
+      "kuk": [
+       "Makanan yang telah dikemas disusun ke dalam kendaraan pengangkut",
+       "Prosedur keamanan dan kebersihan makanan dijalankan sesuai aturan perusahaan",
+       "Catatan pengangkutan didokumentasikan sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Menyimpan makanan secara aman dan bersih",
+      "kuk": [
+       "Tempat penyimpanan makanan dipilih sesuai dengan jenis makanan",
+       "Kondisi lingkungan yang tepat dijaga sesuai dengan jenis makanan",
+       "Makanan yang diangkut dijaga kualitas dan kuantitasnya",
+       "Area penyimpanan dijaga bebas dari kontaminasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dengan kolega dan tamu menggunakan intonasi dan bahasa tubuh yang sopan dilaksanakan secara profesional",
+       "Komunikasi dua arah dilaksanakan secara aktif dan efektif",
+       "Konflik dan potensi konflik diidentifikasi dengan bantuan dari kolega untuk penyelesaiannya"
+      ]
+     },
+     {
+      "judul": "Memberikan bantuan untuk tamu internal dan eksternal",
+      "kuk": [
+       "Kebutuhan dan harapan tamu, termasuk kebutuhan tertentu diidentifikasi sesuai dengan standar perusahaan",
+       "Kebutuhan dan permintaan tamu dipenuhi dalam jangka waktu yang cepat sesuai prosedur perusahaan",
+       "Keluhan tamu diidentifikasi dan ditangani secara profesional untuk penyelesaiannya sesuai prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi persona",
+      "kuk": [
+       "Standar kerja digunakan dalam melakukan pekerjaan yang berhubungan dengan tamu dan kolega",
+       "Standar kebersihan, kesehatan dan kelestarian lingkungan diterapkan dalam meningkatkan kinerja sesuai prosedur",
+       "Pakaian yang sopan digunakan dalam menunjang kinerja sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Melakukan kerja dalam tim",
+      "kuk": [
+       "Kepercayaan, dukungan dan toleransi dilaksanakan dalam aktivitas sehari-hari untuk mencapai tujuan kerja tim. 4.2",
+       "Tujuan kerja tim secara bersama diidentifikasi. 4.3",
+       "Tanggung jawab serta tugas individu diidentifikasi dan diselesaikan sesuai prioritas dalam waktu yang ditentukan. 4.4",
+       "Bantuan diminta dan ditawarkan dari dan kepada anggota tim untuk memenuhi tujuan kerja. 4.5",
+       "Umpan balik dan informasi dari anggota tim lain diterima. 4.6",
+       "Perubahan tanggung jawab dari anggota tim didiskusikan untuk memenuhi tujuan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.158.3",
+    "judul": "Menerima dan Menyimpan Barang",
+    "elemen": [
+     {
+      "judul": "Mengambil kiriman persediaan",
+      "kuk": [
+       "Persediaan yang datang diperiksa sesuai pesanan secara seksama terhadap pesanan dan dokumentasi pengiriman sesuai dengan prosedur perusahaan",
+       "Persediaan diidentifikasi secara seksama, dicatat, dan dikomunikasikan pada orang yang tepat",
+       "Ketidaksesuaian ditindaklanjuti sesuai kebijakan perusahaan"
+      ]
+     },
+     {
+      "judul": "Menyimpan persediaan",
+      "kuk": [
+       "Persediaan disimpan ke tempat penyimpanan dengan aman",
+       "Jumlah persediaan dicatat secara akurat sesuai prosedur perusahaan",
+       "Persediaan diberi label sesuai dengan prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Melakukan rotasi dan penjagaan persediaan",
+      "kuk": [
+       "Persediaan dirotasi sesuai dengan kebijakan perusahaan",
+       "Persediaan dipindahkan sesuai dengan aturan keselamatan dan kesehatan",
+       "Kelebihan persediaan ditempatkan di gudang sesuai dengan kebijakan perusahaan",
+       "Tempat penyimpanan dijaga dengan aman sesuai dengan peraturan perusahaan",
+       "Masalah yang timbul segera diidentifikasi dan dilaporkan",
+       "Sistem pencatatan persediaan digunakan sesuai dengan prinsip akuntansi dan ketentuan perusahaan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

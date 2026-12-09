@@ -1,0 +1,114 @@
+{% extends "base.html" %}{% block title %}{{ judul }}{% endblock %}{% block content %}
+<p class="mb-2">
+ {% if j %}<a href="{% url 'jadwal_dasbor' j.pk %}">← Kembali ke dasbor jadwal</a>{% else %}<a href="{% url 'jadwal_daftar' %}">← Semua jadwal</a>{% endif %}
+</p>
+<div class="card p-4">
+ <h4 class="mb-1">{{ judul }}</h4>
+ <p class="sub small mb-3">
+  {% if j %}Perbarui informasi jadwal pelaksanaan uji kompetensi di bawah ini.{% else %}Setelah disimpan, sistem otomatis menghasilkan <b>16 token pendaftaran unik</b> khusus untuk Admin LSP.{% endif %}
+ </p>
+ <form method="post">{% csrf_token %}
+  {% if form.non_field_errors %}<div class="alert alert-danger py-2 small">{{ form.non_field_errors }}</div>{% endif %}
+  <div class="row g-3">
+   <div class="col-md-7">
+    <label class="form-label fw-semibold" for="{{ form.skema.id_for_label }}">{{ form.skema.label }}</label>
+    {{ form.skema }}
+    {% if form.skema.errors %}<div class="text-danger small mt-1">{{ form.skema.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-md-5">
+    <label class="form-label fw-semibold" for="{{ form.tuk.id_for_label }}">{{ form.tuk.label }}</label>
+    {{ form.tuk }}
+    {% if form.tuk.errors %}<div class="text-danger small mt-1">{{ form.tuk.errors|join:", " }}</div>{% endif %}
+    <div class="mt-2">
+     <button type="button" class="btn btn-sm btn-outline-primary" id="btn-toggle-tuk-baru">+ Ketik TUK baru</button>
+    </div>
+   </div>
+   <div class="col-12" id="box-tuk-baru" {% if not form.tuk_baru.value and not form.tuk_baru.errors %}hidden{% endif %}>
+    <div class="border rounded p-3 bg-light">
+     <div class="fw-semibold small mb-2">Tambah TUK Baru (otomatis menjadi master TUK LSP P2 BPVP Belitung)</div>
+     <div class="row g-2">
+      <div class="col-md-5">
+       <label class="form-label small fw-semibold mb-1" for="{{ form.tuk_baru.id_for_label }}">Nama TUK baru</label>
+       {{ form.tuk_baru }}
+       {% if form.tuk_baru.errors %}<div class="text-danger small mt-1">{{ form.tuk_baru.errors|join:", " }}</div>{% endif %}
+      </div>
+      <div class="col-md-3">
+       <label class="form-label small fw-semibold mb-1" for="{{ form.tuk_baru_jenis.id_for_label }}">Jenis TUK</label>
+       {{ form.tuk_baru_jenis }}
+      </div>
+      <div class="col-md-4">
+       <label class="form-label small fw-semibold mb-1" for="{{ form.tuk_baru_alamat.id_for_label }}">Alamat / lokasi (opsional)</label>
+       {{ form.tuk_baru_alamat }}
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="col-md-3">
+    <label class="form-label fw-semibold" for="{{ form.mulai.id_for_label }}">{{ form.mulai.label }}</label>
+    {{ form.mulai }}
+    {% if form.mulai.errors %}<div class="text-danger small mt-1">{{ form.mulai.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-md-3">
+    <label class="form-label fw-semibold" for="{{ form.selesai.id_for_label }}">{{ form.selesai.label }}</label>
+    {{ form.selesai }}
+    {% if form.selesai.errors %}<div class="text-danger small mt-1">{{ form.selesai.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-md-3">
+    <label class="form-label fw-semibold" for="{{ form.kuota.id_for_label }}">{{ form.kuota.label }}</label>
+    {{ form.kuota }}
+    {% if form.kuota.errors %}<div class="text-danger small mt-1">{{ form.kuota.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-md-3">
+    <label class="form-label fw-semibold" for="{{ form.status.id_for_label }}">{{ form.status.label }}</label>
+    {{ form.status }}
+    {% if form.status.errors %}<div class="text-danger small mt-1">{{ form.status.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-12">
+    <label class="form-label fw-semibold" for="{{ form.catatan.id_for_label }}">{{ form.catatan.label }}</label>
+    {{ form.catatan }}
+    {% if form.catatan.errors %}<div class="text-danger small mt-1">{{ form.catatan.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-12">
+    <label class="form-label fw-semibold">{{ form.asesor.label }}</label>
+    <div class="border rounded p-2 bg-light" style="max-height:220px;overflow-y:auto">
+     {% for cb in form.asesor %}<div class="form-check">{{ cb.tag }} <label class="form-check-label" for="{{ cb.id_for_label }}">{{ cb.choice_label }}</label></div>{% empty %}<span class="sub small">Belum ada akun asesor.</span>{% endfor %}
+    </div>
+    {% if form.asesor.errors %}<div class="text-danger small mt-1">{{ form.asesor.errors|join:", " }}</div>{% endif %}
+   </div>
+   <div class="col-12">
+    <div class="form-check">
+     {{ form.publik }}
+     <label class="form-check-label fw-semibold" for="{{ form.publik.id_for_label }}">{{ form.publik.label }}</label>
+     {% if form.publik.help_text %}<div class="form-text">{{ form.publik.help_text }}</div>{% endif %}
+    </div>
+   </div>
+  </div>
+  <div class="d-flex gap-2 mt-4">
+   <button class="btn btn-lsp">{% if j %}Simpan Perubahan{% else %}Simpan &amp; Buat 16 Token{% endif %}</button>
+   <a class="btn btn-outline-secondary" href="{% if j %}{% url 'jadwal_dasbor' j.pk %}{% else %}{% url 'jadwal_daftar' %}{% endif %}">Batal</a>
+  </div>
+ </form>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('btn-toggle-tuk-baru');
+  var box = document.getElementById('box-tuk-baru');
+  var inp = document.getElementById('{{ form.tuk_baru.id_for_label }}');
+  var sel = document.getElementById('{{ form.tuk.id_for_label }}');
+  if(!btn || !box) return;
+  btn.addEventListener('click', function(){
+    box.hidden = !box.hidden;
+    if(!box.hidden && inp){ inp.focus(); }
+    if(box.hidden && inp){ inp.value = ''; }
+  });
+  if(inp && sel){
+    inp.addEventListener('input', function(){
+      if(inp.value.trim()) sel.value = '';
+    });
+    sel.addEventListener('change', function(){
+      if(sel.value && inp){ inp.value = ''; box.hidden = true; }
+    });
+  }
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Jadwal UJK{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2"><h4 class="m-0">Jadwal Uji Kompetensi</h4>
+ <div>{% if semua %}<a href="?">Sembunyikan jadwal selesai</a>{% else %}<a href="?semua=1">Tampilkan juga jadwal selesai</a>{% endif %}
+ {% if peran == "admin" %} · <a class="btn btn-sm btn-outline-primary ms-2" href="{% url 'tuk_daftar' %}">Kelola TUK</a> <a class="btn btn-sm btn-lsp ms-1" href="{% url 'jadwal_buat' %}">+ Jadwal baru</a>{% endif %}</div></div>
+<div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle m-0">
+<tr><th>Tanggal</th><th>Skema</th><th>TUK</th><th>Status</th><th class="text-end">Peserta/kuota</th><th class="text-end">Menunggu verifikasi</th><th class="text-end">Draf</th><th class="text-end">Kompeten</th><th></th></tr>
+{% for j in jadwal %}<tr><td class="text-nowrap">{{ j.mulai|date:"d M Y" }}{% if j.selesai != j.mulai %} – {{ j.selesai|date:"d M" }}{% endif %}</td>
+<td>{{ j.skema }}{% if j.catatan %}<div class="sub small">{{ j.catatan }}</div>{% endif %}</td><td>{{ j.tuk|default:"—" }}</td><td>{{ j.get_status_display }}</td>
+<td class="text-end">{{ j.n }}/{{ j.kuota }}</td><td class="text-end">{% if j.n_tunggu %}<span class="badge bg-warning text-dark">{{ j.n_tunggu }}</span>{% else %}0{% endif %}</td>
+<td class="text-end">{{ j.n_draf }}</td><td class="text-end">{{ j.n_k }}</td><td><a href="{% url 'jadwal_dasbor' j.pk %}">Dasbor</a></td></tr>
+{% empty %}<tr><td colspan="9" class="sub">Belum ada jadwal.</td></tr>{% endfor %}</table></div></div>
+{% endblock %}

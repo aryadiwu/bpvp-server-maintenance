@@ -1,0 +1,30 @@
+{% extends "lsp/_cetak_base.html" %}{% block title %}FR.APL.02{% endblock %}{% block isi %}
+<h1>FR.APL.02. ASESMEN MANDIRI</h1>
+<table><tr><td rowspan="2" style="width:30%">Skema Sertifikasi (KKNI/Okupasi/Klaster)</td><td style="width:12%">Judul</td><td>: {{ sk.nama }}</td></tr>
+<tr><td>Nomor</td><td>: {{ sk.nomor }}</td></tr></table>
+<table><tr><th>PANDUAN ASESMEN MANDIRI</th></tr><tr><td><b>Instruksi:</b><ul style="margin:2px 0">
+<li>Baca setiap pertanyaan di kolom sebelah kiri</li>
+<li>Beri tanda centang (√) pada kotak jika Anda yakin dapat melakukan tugas yang dijelaskan.</li>
+<li>Isi kolom di sebelah kanan dengan menuliskan bukti yang relevan anda miliki untuk menunjukkan bahwa anda melakukan pekerjaan.</li></ul></td></tr></table>
+{% if per_elemen %}
+{% for u, rows, au in apl02_unit %}<table><tr><td rowspan="2" style="width:22%"><b>Unit Kompetensi {{ forloop.counter }}</b></td><td style="width:14%">Kode Unit</td><td>: {{ u.kode }}</td></tr>
+<tr><td>Judul Unit</td><td>: {{ u.judul }}</td></tr></table>
+<table><tr><th>Dapatkah Saya?</th><th class="c" style="width:6%">K</th><th class="c" style="width:6%">BK</th><th style="width:26%">Bukti yang relevan</th></tr>
+{% for e, j in rows %}<tr><td>{{ forloop.counter }}. <b>Elemen: {{ e.judul }}</b>{% if e.daftar_kuk %}<br>Kriteria Unjuk Kerja:{% for k in e.daftar_kuk %}<br>{{ forloop.parentloop.counter }}.{{ forloop.counter }} {{ k }}{% endfor %}{% endif %}</td>
+<td class="c box">{% if j and j.kompeten %}☑{% else %}☐{% endif %}</td><td class="c box">{% if j and not j.kompeten %}☑{% else %}☐{% endif %}</td><td>{{ j.nama_bukti }}</td></tr>
+{% empty %}<tr><td>Unit kompetensi {{ u.kode }} (dinilai per unit)</td><td class="c box">{% if au and au.kompeten %}☑{% else %}☐{% endif %}</td><td class="c box">{% if au and not au.kompeten %}☑{% else %}☐{% endif %}</td><td>{{ au.nama_bukti }}</td></tr>{% endfor %}</table>
+{% endfor %}
+{% else %}
+<table><tr><th>Unit kompetensi</th><th class="c" style="width:6%">K</th><th class="c" style="width:6%">BK</th><th style="width:30%">Bukti yang relevan</th></tr>
+{% for a in p.apl02.all %}<tr><td>{{ a.unit.kode }} — {{ a.unit.judul }}</td><td class="c box">{% if a.kompeten %}☑{% else %}☐{% endif %}</td><td class="c box">{% if not a.kompeten %}☑{% else %}☐{% endif %}</td><td>{{ a.nama_bukti }}</td></tr>{% endfor %}</table>
+{% endif %}
+<table style="margin-top:10px"><tr><td rowspan="6" style="width:50%"><b>Rekomendasi Untuk Asesi:</b><br>
+<b>{% if p.rekomendasi_apl02 == "lanjut" %}Asesmen dapat / <span class="coret">tidak dapat</span>{% elif p.rekomendasi_apl02 == "belum" %}Asesmen <span class="coret">dapat</span> / tidak dapat{% else %}Asesmen dapat / tidak dapat{% endif %} dilanjutkan</b>
+{% if p.catatan_asesor %}<br><br>Catatan: {{ p.catatan_asesor|linebreaksbr }}{% endif %}</td>
+<td colspan="2"><b>Asesi :</b></td></tr>
+<tr><td style="width:18%">Nama</td><td>{{ a.nama_lengkap }}</td></tr>
+<tr><td>Tanda tangan/ Tanggal</td><td class="ttd">{% if p.ttd_asesi %}{% if p.ttd_perangkat %}Dikonfirmasi lewat pindai QR (HP){% else %}Ditandatangani elektronik{% endif %}<br>{{ p.ttd_asesi|date:"d F Y H:i" }} WIB{% endif %}</td></tr>
+<tr><td colspan="2"><b>Ditinjau Oleh Asesor :</b></td></tr>
+<tr><td>Nama / No. Reg</td><td>{% if p.asesor %}{{ p.asesor }}<br>{{ p.asesor.no_met }}{% endif %}</td></tr>
+<tr><td>Tanda tangan/ Tanggal</td><td class="ttd">{% if p.ttd_asesor_apl02 %}Ditinjau elektronik<br>{{ p.ttd_asesor_apl02|date:"d F Y H:i" }} WIB{% endif %}</td></tr></table>
+{% endblock %}

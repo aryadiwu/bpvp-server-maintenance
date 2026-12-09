@@ -1,0 +1,221 @@
+{
+ "skema": "Perawat AC Residential",
+ "sumber": "APL-01: DOKUMEN MUK/PERAWAT AC/MUK Perawat AC Residential Terbaru versi 2023 -__x/MUK Perawat AC Residential Terbaru versi 2023 -/01. FR.APL.01 PERM; DOKUMEN MUK/PERAWAT AC/MUK Perawat AC Residential Terbaru versi 2023 -__x/MUK Perawat AC Residential",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "PERAWAT AC RESIDENTIAL",
+  "nomor": "SS.05.02/LSPBPVPBLTG/2025",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3-LH)",
+    "standar": "SKKNI Nomor 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.002.1",
+    "judul": "Menerapkan Komunikasi di Tempat kerja",
+    "standar": "SKKNI Nomor 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.003.1",
+    "judul": "Menerapkan Kerjasama di Tempat Kerja",
+    "standar": "SKKNI Nomor 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.004.1",
+    "judul": "Mempersiapkan Peralatan dan Material",
+    "standar": "SKKNI Nomor 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan Alat Ukur Refrigerasi dan Tata Udara",
+    "standar": "SKKNI Nomor 41 Tahun 2019"
+   },
+   {
+    "kode": "C.281930.056.01",
+    "judul": "Membersihkan AC Indoor dan Outdoor",
+    "standar": "SKKNI Nomor 126 Tahun 2016"
+   }
+  ],
+  "dasar": [
+   "Foto copy sertifikat pelatihan berbasis kompetensi Perawat AC Residential yang dikeluarkan oleh BPVP atau BPVP Binaannya, atau",
+   "Surat keterangan telah lulus pelatihan yang dikeluarkan oleh BPVP atau BPVP Binaannya, atau",
+   "Foto copy sertifikat pelatihan Upskilling/Reskilling bidang Perawat AC Residential berbasis kompetensi yang dikeluarkan oleh BPVP atau BPVP Binaannya"
+  ],
+  "administratif": [
+   "Foto copy KTP",
+   "Pas Foto terbaru 3 x 4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Perawat AC Residential",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan keselamatan dan kesehatan kerja dan lingkungan hidup (K3-LH)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi potensi dan risiko di tempat kerja",
+      "kuk": [
+       "Peraturan terkait K3-LH disiapkan sesuai dengan kebutuhan",
+       "Sumber bahaya, potensi, dan risiko di tempat dan lingkungan kerja diidentifikasi sesuai dengan prosedur",
+       "Peralatan pelindung diri yang tepat ditentukan sesuai dengan jenis bahaya"
+      ]
+     },
+     {
+      "judul": "Mengendalikan bahaya dan risiko di tempat kerja",
+      "kuk": [
+       "Alat pelindung diri dan alat pengamankerja digunakan sesuai dengan ketentuan",
+       "Sumber bahaya di tempat kerja diberi proteksi atau disingkirkan untuk meminimisasi risiko",
+       "Prosedur K3-LH diterapkan untuk pengendalian bahaya dan risiko kerja secara konsisten"
+      ]
+     },
+     {
+      "judul": "Melaporkan pelaksanaan K3-LH",
+      "kuk": [
+       "Informasi hasil identifikasi potensi dansumber bahaya, penilaian dan pengendalian risiko di tempat kerja dilaporkan sesuai dengan ketentuan",
+       "Panduan yang berhubungan dengan K3-LH diterapkan sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.002.1",
+    "judul": "Menerapkan komunikasi di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Menetapkan Strategi Komunikasi",
+      "kuk": [
+       "Tujuan komunikasi ditetapkan sesuai kebutuhan ataupun tanggung jawab wewenangnya",
+       "Metode dan media yang tepat ditetapkan dalam menerima dan menyampaikan informasi",
+       "Peralatan dan perlengkapan disiapkan sesuai metode dan media yang ditetapkan"
+      ]
+     },
+     {
+      "judul": "Menerapkan teknik komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dilakukan berdasarkan metode dan media yang ditetapkan",
+       "Jalur komunikasi internal maupun eksternal dikendalikan sesuai dengan ketentuan",
+       "Hasil komunikasi dicatat sebagai bahan tindak lanjut"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.003.1",
+    "judul": "Menerapkan kerja sama di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Menerjemahkan peran dan tujuan pekerjaan secara pribadi atau dalam kelompok kerja",
+      "kuk": [
+       "Tujuan dan peran pekerjaan perorangan dan kelompok kerja diidentifikasi sesuai dengan kewenangan dan tanggung jawab perorangan atau kelompok kerja",
+       "Tujuan dan peran pekerjaan dikoordinasikan dengan kelompok kerja"
+      ]
+     },
+     {
+      "judul": "Melaksanakan Tugas sesuai dengan peran kerja",
+      "kuk": [
+       "Kontribusi terhadap tugas dan tanggung jawab dilaksanakan sesuai dengan peran kerja yang telah disepakati",
+       "Laporan pelaksanaan tugas dibuat sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.004.1",
+    "judul": "Mempersiapkan peralatan dan material",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi peralatan dan material",
+      "kuk": [
+       "Peralatan dan material didaftar sesuai dengan kebutuhan pekerjaan",
+       "Jumlah dan deskripsi disesuaikan dengan kebutuhan pekerjaan"
+      ]
+     },
+     {
+      "judul": "Meminta / memesan peralatan kerja dan material",
+      "kuk": [
+       "Jadwal waktu permintaan / pemesanan peralatan dan material dikonfimasikan kepada pihak yang terkait",
+       "Permintaan/pemesanan material dan peralatan kerja dilaksanakan sesuai dengan aturan yang berlaku"
+      ]
+     },
+     {
+      "judul": "Memastikan peralatan dan material",
+      "kuk": [
+       "Peralatan dan material diperiksa berdasar jumlah dan spesifikasi",
+       "Peralatan dan material diperiksa kondisinya sesuai dengan standar",
+       "Peralatan dan material ditempatkan sesuai dengan prosedur",
+       "Ketersediaan dan kondisi peralatan dan material dicatat sebagai bahan monitoring"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan alat ukur refrigerasi dan tata udara",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan Alat Ukur",
+      "kuk": [
+       "Alat ukur diidentifikasi sesuai dengan kebutuhan",
+       "Alat ukur diperiksa sesuai dengan ketentuan",
+       "Aspek-aspek keamanan dilakukan sesuai dengan petunjuk kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pengukuran pada sIstem refrigerasi dan tata udara",
+      "kuk": [
+       "Tahanan isolasi pada motor dan perlengkapan listrik diukur menggunakan insulation tester sesuai dengan prosedur",
+       "Tegangan sumber listrik diukur menggunakan peralatan dan metode yang sesuai",
+       "Tekanan sistem diukur menggunakan manifold gauge",
+       "Arus listrik diukur dengan menggunakan tang ampere sesuai dengan prosedur",
+       "Digital thermometer digunakan sesuai dengan prosedur dan manual pabrikan"
+      ]
+     },
+     {
+      "judul": "Memelihara alat ukur",
+      "kuk": [
+       "Alat ukur dibersihkan dari kotoran yang menempel",
+       "Semua alat ukur disimpan sesuai dengan prosedur petunjuk manual"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.281930.056.01",
+    "judul": "Membersihkan AC indoor dan outdoor",
+    "elemen": [
+     {
+      "judul": "Melakukan persiapan pembersihan unit indoor dan outdoor AC",
+      "kuk": [
+       "Peralatan diidentifikasi sesuai kebutuhan",
+       "Kinerja unit indoor dan outdoor diperiksa fungsi dan performance"
+      ]
+     },
+     {
+      "judul": "Melakukan pembersihan unit indoor dan outdoor AC",
+      "kuk": [
+       "Casing unit indoor dan outdoor dilepas sesuai prosedur",
+       "Plastik casing pembuangan air dipasang sesuai prosedur",
+       "Pompa steam di-setting sesuai kebutuhan",
+       "Unit dibersihkan dengan pompa steam sesuai prosedur",
+       "Casing unit indoor dan outdoor dipasang kembali sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Melakukan pemeriksaan hasil perawatan AC unit indoor dan outdoor AC",
+      "kuk": [
+       "Suhu ruangan dipastikan sesuai dengan sistem kontrol AC",
+       "Tekanan refrigerant diukur sesuai standar",
+       "Sistem kelistrikan AC diukur sesuai prosedur",
+       "Kinerja unit indoor dan outdoor diperiksa kembali fungsi dan performance-nya",
+       "Hasil perawatan dan penjadwalan perawatan kembali dicatat dalam kartu servis"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

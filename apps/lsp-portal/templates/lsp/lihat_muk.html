@@ -1,0 +1,45 @@
+{% extends "base.html" %}{% block title %}MUK {{ sk }}{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+ <div>
+  <h4 class="m-0">{{ sk.nama }}{% if not sk.aktif %} <span class="badge bg-secondary fs-6">Nonaktif</span>{% endif %}</h4>
+  <p class="sub m-0">Nomor {{ sk.nomor|default:"—" }} · {{ sk.jenis }} · sumber: {{ sk.muk_sumber|default:"—" }}{% if sk.muk_diperbarui %} ({{ sk.muk_diperbarui|date:"d M Y H:i" }}){% endif %}
+  {% if sk.muk_perlu_diperiksa %} · <span class="badge bg-warning text-dark">perlu diperiksa</span>{% endif %} · <a href="{% url 'kelola_muk' %}">kembali</a></p>
+ </div>
+ {% if peran == "admin" %}<div class="d-flex gap-2">
+  <a class="btn btn-sm btn-outline-primary" href="{% url 'skema_ubah' sk.pk %}">Ubah Skema</a>
+  <a class="btn btn-sm btn-lsp" href="{% url 'unit_buat' sk.pk %}">+ Tambah Unit</a>
+ </div>{% endif %}
+</div>
+<div class="row g-4"><div class="col-lg-8"><div class="card p-3">
+{% for u in units %}<div class="mb-3 pb-2 border-bottom">
+ <div class="d-flex justify-content-between align-items-start gap-2 flex-wrap">
+  <div><b>{{ forloop.counter }}. {{ u.kode }} — {{ u.judul }}</b> <span class="sub small">{{ u.standar }}</span></div>
+  {% if peran == "admin" %}<div class="small text-nowrap">
+   <a href="{% url 'elemen_buat' u.pk %}">+ Elemen</a> ·
+   <a href="{% url 'unit_ubah' u.pk %}">Ubah</a>
+   <form method="post" action="{% url 'unit_hapus' u.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus unit {{ u.kode|escapejs }}?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>
+  </div>{% endif %}
+ </div>
+ {% for e in u.elemen.all %}<div class="small ms-3 mt-1">
+  <div class="d-flex justify-content-between align-items-start gap-2">
+   <b>{{ e.urutan }}. {{ e.judul }}</b>
+   {% if peran == "admin" %}<span class="text-nowrap">
+    <a href="{% url 'elemen_ubah' e.pk %}">ubah</a>
+    <form method="post" action="{% url 'elemen_hapus' e.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus elemen ini?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline" style="font-size:inherit">hapus</button></form>
+   </span>{% endif %}
+  </div>
+  {% for k in e.daftar_kuk %}<div class="ms-3">{{ e.urutan }}.{{ forloop.counter }} {{ k }}</div>{% endfor %}</div>
+ {% empty %}<div class="small text-danger ms-3">Belum ada elemen.</div>{% endfor %}</div>{% empty %}<p class="sub m-0">Belum ada unit kompetensi.</p>{% endfor %}
+</div></div><div class="col-lg-4"><div class="card p-3">
+ <div class="d-flex justify-content-between align-items-center mb-2">
+  <h6 class="m-0">Bukti persyaratan dasar</h6>
+  {% if peran == "admin" %}<a class="btn btn-sm btn-outline-primary" href="{% url 'syarat_buat' sk.pk %}">+ Tambah</a>{% endif %}
+ </div>
+ <ol class="small">{% for x in dasar %}<li>{{ x.teks }}
+  {% if peran == "admin" %} <span class="text-nowrap">(<a href="{% url 'syarat_ubah' x.pk %}">ubah</a> · <form method="post" action="{% url 'syarat_hapus' x.pk %}" class="d-inline" onsubmit="return confirm('Hapus persyaratan ini?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline" style="font-size:inherit">hapus</button></form>)</span>{% endif %}
+ </li>{% empty %}<li class="text-danger">Belum ada.</li>{% endfor %}</ol>
+ <h6>Bukti administratif</h6><ol class="small">{% for x in adm %}<li>{{ x.teks }}
+  {% if peran == "admin" %} <span class="text-nowrap">(<a href="{% url 'syarat_ubah' x.pk %}">ubah</a> · <form method="post" action="{% url 'syarat_hapus' x.pk %}" class="d-inline" onsubmit="return confirm('Hapus persyaratan ini?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline" style="font-size:inherit">hapus</button></form>)</span>{% endif %}
+ </li>{% empty %}<li class="text-danger">Belum ada.</li>{% endfor %}</ol>
+</div></div></div>
+{% endblock %}

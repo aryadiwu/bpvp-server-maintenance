@@ -1,3 +1,4 @@
+# /etc/systemd/system/keuangan.service
 [Unit]
 Description=Keuangan Arry - Pencatatan Keuangan (Node.js port 18800)
 After=network.target

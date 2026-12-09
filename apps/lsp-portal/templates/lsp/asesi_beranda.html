@@ -1,0 +1,38 @@
+{% extends "base.html" %}{% block content %}
+<h4>Halo, {{ prof.nama_lengkap }}</h4>
+{% if kurang %}<div class="alert alert-warning">Dokumen wajib belum lengkap: <b>{{ kurang|join:", " }}</b>. <a href="{% url 'asesi_dokumen' %}">Unggah sekarang</a>.</div>{% endif %}
+<div class="row g-4">
+<div class="col-lg-7"><div class="card p-3"><h5>Pendaftaran Saya</h5>
+ {% for p in daftar %}<div class="border-bottom py-2 d-flex justify-content-between align-items-center gap-2 flex-wrap">
+  <div><b>{{ p.jadwal.skema }}</b><div class="sub">{{ p.jadwal.mulai|date:"d F Y" }} · {{ p.jadwal.tuk|default:"TUK menyusul" }}</div>
+  {% if p.keputusan %}<div class="small mt-1"><b>Keputusan: {{ p.keputusan.get_hasil_display }}</b>{% if p.keputusan.no_sertifikat %} · No. {{ p.keputusan.no_sertifikat }}{% endif %}
+   {% if p.keputusan.berkas_sertifikat %} · <a href="{% url 'berkas_asesmen' 'sertifikat' p.keputusan.pk %}">Unduh sertifikat</a>{% endif %}</div>
+   {% if p.umpan_balik %}<div class="small sub">Umpan balik asesor: {{ p.umpan_balik }}</div>{% endif %}{% endif %}
+  {% if p.catatan_admin %}<div class="small text-danger">Catatan LSP: {{ p.catatan_admin }}</div>{% endif %}
+  <div class="small mt-1 d-flex gap-1 flex-wrap">
+   {% if p.status == "draft" or p.status == "perbaikan" %}
+    <a class="badge text-bg-light border text-decoration-none" href="{% url 'asesi_apl01' p.pk %}">1. FR.APL.01</a>
+    <a class="badge text-bg-light border text-decoration-none" href="{% url 'asesi_apl02' p.pk %}">2. FR.APL.02</a>
+   {% else %}
+    <a class="badge text-bg-light border text-decoration-none" href="{% url 'pendaftaran_apl01' p.pk %}">1. FR.APL.01</a>
+    <a class="badge text-bg-light border text-decoration-none" href="{% url 'pendaftaran_apl02' p.pk %}">2. FR.APL.02</a>
+   {% endif %}
+   <a class="badge {% if p.ak01_asesi_setuju %}text-bg-success{% else %}text-bg-warning{% endif %} text-decoration-none" href="{% url 'pendaftaran_ak01' p.pk %}">3. FR.AK.01{% if p.ak01_asesi_setuju %} ✓{% endif %}</a>
+   <a class="badge {% if p.ak03_diisi %}text-bg-success{% else %}text-bg-light border{% endif %} text-decoration-none" href="{% url 'pendaftaran_ak03' p.pk %}">4. FR.AK.03{% if p.ak03_diisi %} ✓{% endif %}</a>
+   <a class="badge text-bg-light border text-decoration-none" target="_blank" href="{% url 'cetak' 'kartu' p.pk %}">Kartu UJK</a>
+  </div></div>
+  <div class="text-end"><span class="badge bg-secondary badge-status">{{ p.get_status_display }}</span><br>
+  {% if p.status == "draft" or p.status == "perbaikan" %}
+   <a class="small" href="{% url 'asesi_apl02' p.pk %}">Lanjutkan</a>
+  {% else %}
+   <a class="small" href="{% url 'pendaftaran_detail' p.pk %}">Lihat 3 Formulir</a>
+  {% endif %}</div></div>
+ {% empty %}<p class="sub">Belum ada pendaftaran. Pilih jadwal di samping.</p>{% endfor %}
+</div></div>
+<div class="col-lg-5"><div class="card p-3"><h5>Jadwal Uji Kompetensi Dibuka</h5>
+<p class="sub small mb-2">Pendaftaran menggunakan kode token unik yang diberikan oleh Admin LSP.</p>
+ {% for j in jadwal %}<div class="border-bottom py-2"><b>{{ j.skema }}</b><div class="sub">{{ j.mulai|date:"d M Y" }}{% if j.selesai != j.mulai %} – {{ j.selesai|date:"d M Y" }}{% endif %} · kuota {{ j.terisi }}/{{ j.kuota }}</div>
+  <a class="btn btn-sm btn-aksen mt-1" href="{% url 'asesi_daftar' j.pk %}">Daftar</a></div>
+ {% empty %}<p class="sub">Belum ada jadwal yang dibuka.</p>{% endfor %}
+</div></div></div>
+{% endblock %}

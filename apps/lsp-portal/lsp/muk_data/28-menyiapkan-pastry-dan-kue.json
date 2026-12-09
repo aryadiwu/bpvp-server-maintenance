@@ -1,0 +1,405 @@
+{
+ "skema": "Menyiapkan Pastry dan Kue",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/2. Penyiapan Produk Pastry dan kue",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Penyiapan Produk Pastry dan Kue",
+  "nomor": "U17/SKM-BPVP/IX/2025",
+  "units": [
+   {
+    "kode": "I.55HDR00.040.3",
+    "judul": "Membersihkan Area dan Peralatan Dapur",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.069.3",
+    "judul": "Mengolah Hidangan Penutup yang Disajikan Panas dan Dingin",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.074.3",
+    "judul": "Menyiapkan dan Membuat Pastry",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.075.3",
+    "judul": "Menyiapkan dan Membuat Berbagai Jenis Kue",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.076.3",
+    "judul": "Menyiapkan dan Menyajikan Geteau, Torten dan Entremet",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti Standar Keselamatan dan Kesehatan Kerja",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan Pengetahuan tentang Industri Perhotelan",
+    "standar": "SKKNI No 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan Pertolongan Pertama",
+    "standar": "SKKNI No 125 Tahun 2024"
+   }
+  ],
+  "dasar": [
+   "Fotocopy sertifikat pelatihan berbasis kompetensi Menyiapkan Pastry dan Kue atau surat keterangan lulus pelatihan berbasis kompetensi Menyiapkan Pastry dan Kue yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Fotocopy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Menyiapkan Pastry dan Kue yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP."
+  ],
+  "administratif": [
+   "Foto Copy KTP",
+   "Pas Foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Penyiapan Produk Pastry Dan Kue",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.040.3",
+    "judul": "Membersihkan Area dan Paeralatan Dapur",
+    "elemen": [
+     {
+      "judul": "Membersihkan dan Menyanitasi Peralatan Dapur",
+      "kuk": [
+       "Menentukan bahan kimia yang digunakan untuk pembersihan dan sanitasi peralatan dapur dengan benar sesuai kebutuhan",
+       "Membersihkan dan menyanitasi peralatan sesuai dengan prosesur tanpa menyebabkan kerusakan",
+       "Menyusun dan membongkar peralatan dengan cara yang aman sesuai prosedur perusahaan",
+       "Menyimpan peralatan pada posisi dan area yang tepat secara benar dan aman"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan Menyanitasi Area Dapur",
+      "kuk": [
+       "Menentukan dan mengikuti jadwal pembersihan dan sanitasi",
+       "Menggunakan bahan kimia dan perlengkapannya untuk membersihkan dan menyanitasi dinding, lantai, rak dan permukaan lain secara benar dan aman",
+       "Membersihkan dan menyanitasi dinding, rak, dan permukaan kerja tanpa menimbulkan kerusakan sesuai dengan peraturan kesehatan perusahaan",
+       "Menggunakan dan mengikuti prosedur pertolongan pertama saat terjadi peristiwa kecelakaan yang disebabkan oleh zat kimia"
+      ]
+     },
+     {
+      "judul": "Menangani Limbah dan Linen",
+      "kuk": [
+       "Mensortir dan membuang limbah sesuai dengan peraturan kesehatan dan praktik perusahaan",
+       "Mensortir dan memindahkan linen secara aman sesuai dengan peraturan perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengadakan Pelatihan",
+      "kuk": [
+       "Mengadakan dan mengikuti program dan jadwal pelatihan untuk meningkatkan pengetahuan dan keterampilan terkait kesehatan dan keselamatan kerja di dapur",
+       "Melaporkan hasil evaluasi pelaksanaan pelatihan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi Bahaya dan Risiko Keamanan Makanan",
+      "kuk": [
+       "Mengidentifikasi dan mendokumentasikan bahaya dan risiko keamanan makanan yang ditimbulkan oleh zat biologi",
+       "Mengidentifikasi dan mendokumentasikan bahaya dan risiko keamanan makanan yang ditimbulkan oleh bahan fisika",
+       "Mengidentifikasi dan mendokumentasikan bahaya dan risiko keamanan makanan yang ditimbulkan oleh zat kimia",
+       "Melakukan keamanan makanan sesuai prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengidentidikasi Titik Kontrol Penting dalam Sistem Produksi Makanan dengan MenggunakanMetode HACCP",
+      "kuk": [
+       "Mengidentifikasi dan mengawasi titik rawan makanan dengan seksama sesuai metode HACCP",
+       "Mengidentifikasi dan menyiapkan prosese alur kerja produksi makanan sesuai metode HACCP"
+      ]
+     },
+     {
+      "judul": "Melaksanakan Rencana HACCP Perusahaan Keamanan Makanan",
+      "kuk": [
+       "Menentukan dan melaksanakan prosedur makanan yang sesuai dengan spesifikasi keamanan makanan berdasarkan metode HACCP",
+       "Mengikuti prosedur alur produksi makanan sesuai rencana HACCP",
+       "Memonitor dan mengoreksi ketepatan pencatatan data sesuai standar perusahaan",
+       "Melaksanakan validasi audir internal dan eksternal metode HACCP perusahaan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi dan Melaporkan Hasil Kegiatan",
+      "kuk": [
+       "Mengevaluasi dan mendokumentasikan hasil pelaksanaan kegiatan keamanan makanan untuk perbaikan pada kegiatan selanjutnya",
+       "Melaporkan hasil evaluasi kegiatan keamanan makanan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.069.3",
+    "judul": "Mengelola Hidangan Penutup yang Disajikan Panas atau Dingin",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan Membuat Hidangan Penutup",
+      "kuk": [
+       "Memulih dan meinmbang bahan sesuai dengan standar resep",
+       "Membuat hidangan penutup sesuai dengan standar resep",
+       "Menggunakan beragam bahan secara kreatif untuk membuat hidangan penutup yang panas, dingin dan beku"
+      ]
+     },
+     {
+      "judul": "Menyiapkan Saus Manis",
+      "kuk": [
+       "Menyiapkan dan membuat jenis saus manis dengan konsistensi yang diinginkan dan aroma yang tepat sesuai dengan standar resep",
+       "Menyiapkan berbagai bahan pengental yang cocok untuk saus manis sesuai dengan standar resep",
+       "Menyimpan saus untuk mendapatkan karakteristik yang diinginkan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan Makanan Penyerta, Penghias Hidangan dan Dekorasi",
+      "kuk": [
+       "Menyiapkan aroma dan susunan penghias hidangan sesuai dengan perlengkap hidangan penutup tertentu",
+       "Menggunakan makanan penyerta, penghias hidangan dan dekorasi untuk meningkatkan rasa, susunan dan keseimbangan"
+      ]
+     },
+     {
+      "judul": "Menyajikan Hidangan Penutup",
+      "kuk": [
+       "Menghias hidangan penutup dengan tepat untuk meningkatkan penyajian",
+       "Menentukan hidangan penutup porsinya sesuai dengan standar perusahaan",
+       "Memeriksa dan menyajikan hidangan penutup"
+      ]
+     },
+     {
+      "judul": "Menyimpan Makanan Penutup",
+      "kuk": [
+       "Menyimpan hidangan penutup di dalam temperatur yang tepat dan di bawah kondisi yang cocok untuk menjaga mutu kesegaran, dan ketertarikan tamu",
+       "Menggunakan kemasan yang sesuai untuk pengawetan rasa, penampilan, dan karakteristik makanan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.074.3",
+    "judul": "Menyiapkan dan Membuat Pastry",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan Menyiapkan Produk Pastry",
+      "kuk": [
+       "Membuat beragam produk pastry sesuai dengan resep standar dan sesuai dengan kebijakan perusahaan",
+       "Membuat persiapan bahan hiasan sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Menentukan Porsi",
+      "kuk": [
+       "Menerapkan kontrol porsi untuk meminimalkan pemborosan bahan makanan",
+       "Menyimpan produk kue dan roti secara benar untuk meminimalkan pembusukan dan pemborosan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.075.3",
+    "judul": "Menyiapkan dan Membuat Berbagai Jenis Kue",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan Membuat Kue Sesuai dengan Resep",
+      "kuk": [
+       "Mengidentifikasi dan mendokumentasikan berbagai jenis kue sesuai kebutuhan",
+       "Memilih dan menyiapkan bahan kue sesuai dengan resep pembuatan kue",
+       "Membuat dan menghias pilihan kue dan sponge atau bolu sesuai perusahaan"
+      ]
+     },
+     {
+      "judul": "Menentukan Porsi dan Menyimpan Kue",
+      "kuk": [
+       "Menerapkan kontrol porsi untuk meminimalkan pemborosan",
+       "Menyimpan kue dan sponge atau bolu secara benar untuk meminimalkan pembusukan dan pemborosan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.077.3",
+    "judul": "Menyiapkan dan Menyajikan Geteaux, Torten dan Entermet",
+    "elemen": [
+     {
+      "judul": "Menyiapkan Adonan Kue dan Sponge",
+      "kuk": [
+       "Memilih dan menimbang bahan untuk geteaux, torten dan entremets sesuai dengan resep",
+       "Menyimpan sponge dan kue sesuai dengan spesifikasi resep standar perusahaan",
+       "Memanggang sponge dan kue untuk memperoleh warna, struktur remahan, dan kelembapan yang sesuai dengan standar resep",
+       "Mendinginkan dan menyimpan sponge dan kue untuk menjaga kesegaran dan kondisi layak makan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan Menggunakan Bahan Pengisi",
+      "kuk": [
+       "Menyiapkan pemilihan bahan pengisi dengan aroma yang diinginkan dan kekentalan yang diinginkan pada resep standar perusahaan",
+       "Mengisi bahan pengisi sesuai dengan ukuran pada standar resep perusahaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dengan kolega dan tamu menggunakan intonasi dan bahasa tubuh yang sopan dilaksanakan secara profesional",
+       "Komunikasi dua arah dilaksanakan secara aktif dan efektif",
+       "Konflik dan potensi konflik diidentifikasi dengan bantuan dari kolega untuk penyelesaiannya"
+      ]
+     },
+     {
+      "judul": "Memberikan bantuan untuk tamu internal dan eksternal",
+      "kuk": [
+       "Kebutuhan dan harapan tamu, termasuk kebutuhan tertentu diidentifikasi sesuai dengan standar perusahaan",
+       "Kebutuhan dan permintaan tamu dipenuhi dalam jangka waktu yang cepat sesuai prosedur perusahaan",
+       "Keluhan tamu diidentifikasi dan ditangani secara profesional untuk penyelesaiannya sesuai prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi persona",
+      "kuk": [
+       "Standar kerja digunakan dalam melakukan pekerjaan yang berhubungan dengan tamu dan kolega",
+       "Standar kebersihan, kesehatan dan kelestarian lingkungan diterapkan dalam meningkatkan kinerja sesuai prosedur",
+       "Pakaian yang sopan digunakan dalam menunjang kinerja sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Melakukan kerja dalam tim",
+      "kuk": [
+       "Kepercayaan, dukungan dan toleransi dilaksanakan dalam aktivitas sehari-hari untuk mencapai tujuan kerja tim",
+       "Tujuan kerja tim secara bersama diidentifikasi",
+       "Tanggung jawab serta tugas individu diidentifikasi dan diselesaikan sesuai prioritas dalam waktu yang ditentukan",
+       "Bantuan diminta dan ditawarkan dari dan kepada anggota tim untuk memenuhi tujuan kerja",
+       "Umpan balik dan informasi dari anggota tim lain diterima",
+       "Perubahan tanggung jawab dari anggota tim didiskusikan untuk memenuhi tujuan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti Standar Keselamatan dan Kesehatan Kerja",
+    "elemen": [
+     {
+      "judul": "Melaksanakan Prosedur Keselamatan dan Kesehatan di Tempat Kerja",
+      "kuk": [
+       "Mengikuti prosedur keselamatan dan kesehatan kerja secara benar sesuai dengan prosedur",
+       "Memproses pelanggaran prosedur keselamatan dan kesehatan dengan segera",
+       "Melaporkan sikap dan kejadian yang mencurigakan segera kepada pihak yang tepat"
+      ]
+     },
+     {
+      "judul": "Menangani situasi darurat",
+      "kuk": [
+       "Menindaklanjuti potensi situasi darurat segera dalam ruang lingkup tanggung jawab individu",
+       "Mematuhi prosedur keadaan darurat sesuai standar",
+       "Mencari bantuan dengan segera dari kolega",
+       "Melaporkan rincian situasi darurat secara akurat sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Menjaga Standar Presentasi Perorangan yang Aman",
+      "kuk": [
+       "Menjaga penampilan diri yang pantas sesuai dengan prosedur keselamatan dan kesehatan kerja",
+       "Menampilkan sikap yang professional sesuai dengan prosedur keselamatan dan kesehatan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan Pengetahuan tentang Industri Perhotelan",
+    "elemen": [
+     {
+      "judul": "Mencari Informasi tentang Industri Perhotelan",
+      "kuk": [
+       "Mengakses dan meningkatkan sumber informasi secara benar",
+       "Menggunakan informasi tentang industri dengan benar pada aktivitas kerja harian"
+      ]
+     },
+     {
+      "judul": "Meningkatkan Pengetahuan Bidang Industri Perhotelan",
+      "kuk": [
+       "Memperbaharui informasi industri perhotelan melaui riset secara formal atau nonformal",
+       "Menyampaikan informasi terbaru aktivitas kerja harian kepada kolega terkait"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan Pertolongan Pertama",
+    "elemen": [
+     {
+      "judul": "Memilih dan Menata Peralatan",
+      "kuk": [
+       "Mengenali situasi darurat secara cepat dan benar",
+       "Menilai situasi secara tepat untuk tindakan yang dibutuhkan",
+       "Mengorganisir bantuan layanan darurat dari kolega dan tamu"
+      ]
+     },
+     {
+      "judul": "Memberikan dan Perawatan yang Tepat",
+      "kuk": [
+       "Menilai kondisi fisik pasien dari tanda-tanda vital yang dapat dilihat",
+       "Memberikan pertolongan pertama untuk kondisi fisik dan mental kolega dan tamu sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Memonitor Situasi",
+      "kuk": [
+       "Membersihkan peralatan setelah digunakan sesuai dengan standar",
+       "Menyampaikan informasi tentang kondisi kolega dan tamu secara jelas pada pelayan kesehatan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan Laporan Insiden",
+      "kuk": [
+       "Mendokumentasikan situasi darurat sesuai dengan prosedur perusahaan",
+       "Membuat laporan secara jelas dan akurat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.072.3",
+    "judul": "Menyiapkan Berbagai Produk Makanan yang Mengandung Ragi",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan membuat makanan berbasis ragi",
+      "kuk": [
+       "Pilihan produk berbasis ragi disiapkan dan dibuat secara cermat berdasarkan Standar resep perusahaan",
+       "Produk makanan berbasis ragi dihias sesuai dengan resep standar"
+      ]
+     },
+     {
+      "judul": "Menentukan porsi dan penyimpanan",
+      "kuk": [
+       "Kontrol porsi diterapkan untuk meminimalkan limbah",
+       "Produk makanan berbasis ragi disimpan untuk menjaga kesegaran"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

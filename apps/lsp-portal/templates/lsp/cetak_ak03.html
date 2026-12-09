@@ -1,0 +1,38 @@
+{% extends "lsp/_cetak_base.html" %}{% block title %}FR.AK.03{% endblock %}{% block isi %}
+<h1>FR.AK.03. UMPAN BALIK DAN CATATAN ASESMEN</h1>
+<table>
+ <tr><td class="w-l">Skema Sertifikasi ({{ sk.jenis }})</td><td class="w-t">:</td><td><b>{{ sk.nama }}</b>{% if sk.nomor %} ({{ sk.nomor }}){% endif %}</td></tr>
+ <tr><td>Nama Asesor</td><td>:</td><td>{{ p.asesor|default:"—" }}</td></tr>
+ <tr><td>Nama Asesi</td><td>:</td><td>{{ a.nama_lengkap }}</td></tr>
+ <tr><td>Hari / Tanggal</td><td>:</td><td>{{ p.ak03_diisi|default:p.jadwal.mulai|date:"d F Y" }}</td></tr>
+</table>
+<p style="font-size:9pt;margin:6px 0">Umpan balik dari Asesi (diisi oleh Asesi setelah pengambilan keputusan / pelaksanaan asesmen):</p>
+<table>
+ <thead>
+  <tr>
+   <th style="width:5%">No</th>
+   <th style="width:55%">Komponen Umpan Balik</th>
+   <th class="c" style="width:8%">Ya</th>
+   <th class="c" style="width:8%">Tidak</th>
+   <th style="width:24%">Catatan / Komentar Asesi</th>
+  </tr>
+ </thead>
+ <tbody>
+  {% for kode, teks in ak03_komponen %}
+  <tr>
+   <td class="c">{{ forloop.counter }}</td>
+   <td>{{ teks }}</td>
+   {% with item=ak03_jawaban|default_if_none:"" %}
+   <td class="c box">{% for k, v in ak03_jawaban.items %}{% if k == kode and v.hasil == "ya" %}☑{% endif %}{% endfor %}</td>
+   <td class="c box">{% for k, v in ak03_jawaban.items %}{% if k == kode and v.hasil == "tidak" %}☑{% endif %}{% endfor %}</td>
+   <td>{% for k, v in ak03_jawaban.items %}{% if k == kode %}{{ v.catatan }}{% endif %}{% endfor %}</td>
+   {% endwith %}
+  </tr>
+  {% endfor %}
+ </tbody>
+</table>
+<table>
+ <tr><td class="w-l">Catatan / Komentar Lainnya</td><td class="w-t">:</td><td>{{ p.ak03_catatan|default:"—" }}</td></tr>
+ <tr><td>Tanda tangan Asesi</td><td>:</td><td class="ttd">{% if p.ak03_diisi %}Disetujui &amp; diisi elektronik oleh {{ a.nama_lengkap }} pada {{ p.ak03_diisi|date:"d F Y H:i" }} WIB{% else %}Belum diisi oleh Asesi{% endif %}</td></tr>
+</table>
+{% endblock %}

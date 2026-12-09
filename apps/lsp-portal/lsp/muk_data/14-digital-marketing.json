@@ -1,0 +1,276 @@
+{
+ "skema": "Digital Marketing",
+ "sumber": "6. Memproduksi Karya Audio Visual < 15. MUK PRL PEMAGANGAN 2026 < PENGAJUAN PRL PEMAGANGAN 2026; APL-01: DOKUMEN MUK/Digital Marketing/MUK DIgital Marketing/1. FR.APL-01. PERMOHONAN SERTIFIKASI KOMPETENSI OK.docx; DOKUMEN MUK/Digital Marketing/MUK DI",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "DIGITAL MARKETING",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "J.63OPR00.001.02",
+    "judul": "Menggunakan Perangkat Komputer",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "M.70MKT00.005.01",
+    "judul": "Mengidentifikasi Elemen Pemasaran Perusahaan",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "G.46RIT00.073.1",
+    "judul": "Menentukan Model Bisnis Daring (e-business)",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "G.46RIT00.055.01",
+    "judul": "Melakukan Aktivitas Pemasaran Digital untuk Bisnis Ritel",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "G.46RIT00.053.01",
+    "judul": "Memberdayakan Media Sosial untuk Menarik Pelanggan Ritel",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "G.46RIT00.064.01",
+    "judul": "Menentukan Aplikasi Perdagangan Daring (e-Commerce) Untuk Meningkatkan Penjualan dan pelayanan Ritel",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "G.46RIT00.025.1",
+    "judul": "Memberikan Pelayanan Terbaik untuk Meningkatkan Pengalaman Berbelanja Pelanggan Ritel",
+    "standar": "SKKNI"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi Pemasaran Digital (Digital Marketing) yang dikeluarkan oleh BPVP atau BPVP Binaanya,",
+   "Telah memiliki surat keterangan lulus Pelatihan Berbasis kompetensi Pemasaran Digital (Digital Marketing) yang dikeluarkan oleh BPVP atau BPVP Binaannya",
+   "Telah memiliki sertifikat pelatihan Upskilling/Reskilling Pemasaran Digital (Digital Marketing) berbasis kompetensi yang dikeluarkan oleh BPVP atau BPVP Binaannya."
+  ],
+  "administratif": [
+   "Fotocopy KTP atau KK",
+   "Pas foto 3 X 4 = 3 lbr. ( latar belakang merah )"
+  ]
+ },
+ "apl02": {
+  "judul": "Digital Marketing",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "J.63OPR00.001.2",
+    "judul": "Menggunakan perangkat komputer",
+    "elemen": [
+     {
+      "judul": "Menyalakan perangkat komputer dan mengamati proses aktifasi sistem (booting) hingga selesai",
+      "kuk": [
+       "Indikator penyalaan perangkat komputer dapat dilihat sesuai dengan petunjuk penggunaan",
+       "Proses proses aktivasi sistem operasi dapat dijalankan sesuai dengan petunjuk penggunaan"
+      ]
+     },
+     {
+      "judul": "Menjalankan perangkat komputer",
+      "kuk": [
+       "Antar muka pengguna yang tersedia dapat dijalankan dengan peripheral yang tersedia sesuai dengan petunjuk penggunaan komputer",
+       "Program aplikasi dijalankan sesuai dengan petunjuk penggunaan komputer"
+      ]
+     },
+     {
+      "judul": "Mematikan perangkat komputer",
+      "kuk": [
+       "Semua program aplikasi ditutup sesuai dengan petunjuk penggunaan komputer",
+       "Antrian data dari atau menuju peripheral dipastikan sudah tidak ada lagi sesuai dengan petunjuk penggunaan komputer",
+       "Tampilan yang muncul pada layar monitor diidentifikasi merupakan tampilan yang menandakan proses penghentian secara normal sesuai dengan petunjuk penggunaan komputer"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70MKT00.005.2",
+    "judul": "Mengidentifikasi elemen pemasaran organisasi",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi elemen strategi pemasaran organisasi",
+      "kuk": [
+       "Definisi segmentasi, targeting, dan positioning dijelaskan untuk memudahkan penentuan strategi pemasaran.",
+       "Segmentasi oganisasi diuraikan sesuai dengan strategi organisasi.",
+       "Target segmen diidentifikasi untuk memudahkan penyusunan strategi pemasaran.",
+       "Positioning yang ditetapkan dijabarkan sesuai dengan strategi organisasi."
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi elemen taktik pemasaran oganisasi",
+      "kuk": [
+       "Definisi diferensiasi, bauran pemasaran dan penjualan dijelaskan untuk memudahkan penyusunan taktik Pemasaran.",
+       "Kerangka diferensiasi secara infrastruktur (infrastructure), konten (content), dan context, diidentifikasi untuk memudahkan penyusunan taktik pemasaran.",
+       "Elemen-elemen dalam bauran pemasaran dijabarkan untuk memudahkan penyusunan taktik Pemasaran.",
+       "Tipe-tipe pendekatan penjualan diidentifikasi untuk memudahkan penyusunan taktik pemasaran."
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi elemen nilai Pemasaran organisasi",
+      "kuk": [
+       "Definisi merek (brand), layanan (service), proses (process) dijelaskan sesuai dengan nilai organisasi.",
+       "Ekuitas merek (brand equity) dan elemen pembentuknya dijelaskan agar sesuai dengan nilai organisasi.",
+       "Dimensi kualitas pelayanan (service quality) dijabarkan agar tetap relevan dengan nilai organisasi.",
+       "Konsep quality, cost, delivery dan kaitannya dengan proses diuraikan agar menghasilkan proses Pemasaran yang optimal."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.46RIT00.073.1",
+    "judul": "Menentukan model bisnis daring (e-business)",
+    "elemen": [
+     {
+      "judul": "Menilai potensi perkembangan bisnis daring (e-business).",
+      "kuk": [
+       "Potensi kapabilitas teknologi & aplikasi daring (e-business) terbaru diidentifikasi pengaruhnya terhadap pertumbuhan penjualan dan pelayanan.",
+       "Kekuatan, kelemahan, peluang & ancaman (SWOT) solusi bisnis daring (e-business) diidentifikasi untuk menunjang perkembangan bisnis.",
+       "Dampak penggunaan teknologi daring terhadap faktor-faktor pasar yang kritis dipantau untuk pengambilan keputusan.",
+       "Kapabilitas bisnis daring (e-business) dikaji hubungannya terhadap kekuatan bisnis saat ini."
+      ]
+     },
+     {
+      "judul": "Memastikan dampak model bisnis B to B atau B to C pada operasional ritel.",
+      "kuk": [
+       "Tren model B to B atau B to C pada operasional ritel dianalisa dampak bisnisnya.",
+       "Solusi model B to B atau B to C dikaji kemampuannya dalam meningkatkan strategi ritel saat ini.",
+       "Keunggulan dan keunikan dari berbagai model bisnis B to B atau B to C dievaluasi untuk menentukan pilihan."
+      ]
+     },
+     {
+      "judul": "Menentukan proses dan model bisnis daring (e-business).",
+      "kuk": [
+       "Model bisnis daring (e-business) yang berbeda-beda diujicoba sebagai bahan perbandingan",
+       "Setiap model bisnis daring (e- business), B to B atau B to C dikaji relevansinya terhadap strategi ritel & pelayanan saat ini",
+       "Model & proses bisnis daring (e-business) dipilih untuk diterapkan oleh organisasi.",
+       "Standar kinerja model dan proses bisnis daring (e-business) ditetapkan persyaratannya",
+       "Bisnis daring (e-business) yang tepat untuk perusahaan ditentukan sesuai hasil ujicoba dan kaji ulang."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.46RIT00.055.1",
+    "judul": "Melakukan aktivitas pemasaran digital untuk bisnis ritel",
+    "elemen": [
+     {
+      "judul": "Melakukan riset pasar dan tren pemasaran digital",
+      "kuk": [
+       "Riset pasar dari sumber-sumber terpercaya untuk menentukan kebutuhan pelanggan dilakukan.",
+       "Tren perkembangan pemasaran digital dan manfaat penggunaannya bagi bisnis ritel diidentifikasi.",
+       "Hasil penelitian disesuaikan dengan kebijakan dan prosedur perusahaan."
+      ]
+     },
+     {
+      "judul": "Melakukan aktivitas pemasaran digital",
+      "kuk": [
+       "Rencana pemasaran digital disesuaikan dengan prosedur yang relevan dalam perusahaan.",
+       "Rencana pemasaran digital diterapkan.",
+       "Kegiatan pemasaran digital dipastikan patuh pada prosedur, kebijakan perusahaan dan aspek hukum yang berlaku.",
+       "Perangkat daring digunakan untuk meningkatkan sasaran aktivitas pemasaran digital.",
+       "Aktivitas pemasaran digital dipantau untuk mendapatkan rekomendasi perluasan rencana pemasaran digital."
+      ]
+     },
+     {
+      "judul": "Meninjau aktivitas pemasaran digital",
+      "kuk": [
+       "Hasil dari aktivitas pemasaran digital dievaluasi.",
+       "Hasil dari aktifitas pemasaran digital ditinjau.",
+       "Laporan hasil pemasaran digital disiapkan untuk dilanjutkan kepada personel yang relevan."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.46RIT00.053.1",
+    "judul": "Memberdayakan media sosial untuk menarik pelanggan ritel",
+    "elemen": [
+     {
+      "judul": "Menyiapkan hal-hal yang dibutuhkan untuk menggunakan media sosial",
+      "kuk": [
+       "Persyaratan, kebijakan serta prosedur media sosial organisasi ditinjau.",
+       "Penelitian atas berbagai platform media sosial serta analisis perbandingan jumlah akun, fungsi dan jangkauan pengunjung dilakukan",
+       "Penelitian terhadap tren baru penggunaan platform media sosial dilakukan.",
+       "Platform media sosial yang sesuai dengan kebutuhan merek dagang dan target pelanggang tertentu dipilih.",
+       "Informasi dan konten dari sumber internal ataupun eksternal mengenai platform media sosial didapatkan.",
+       "Konten media sosial dibuat sesuai dengan target pengunjung, nilai-nilai budaya merek, dan persyaratan media sosial.",
+       "Kalender media sosial dibuat."
+      ]
+     },
+     {
+      "judul": "Menggunakan media sosial untuk meningkatkan keterlibatan pelanggan ritel",
+      "kuk": [
+       "Peluang-peluang untuk mendapatkan konten dari pengguna media sosial diciptakan.",
+       "Respon diberikan kepada pelanggan pada waktu yang tepat untuk mengarahkan mereka kepada informasi yang relevan.",
+       "Potensi kehancuran merek dikenali agar dapat mengambil tindakan pencegahan secepat mungkin.",
+       "Keluhan dan masalah pelanggan ditindak lanjuti berdasarkan kebijakan dan prosedur media sosial.",
+       "Hukum dan etika penggunaan media sosial dipatuhi."
+      ]
+     },
+     {
+      "judul": "Mempromosikan produk dan pelayanan ritel di media sosial",
+      "kuk": [
+       "Peluang untuk pemasaran dan menulis konten di sosial media diidentifikasi.",
+       "Konten untuk promosi produk dan pelayanan di media sosial disiapkan berdasarkan peluang yang ada.",
+       "Konten media sosial ditayangkan menurut kebijakan dan prosedur media sosial.",
+       "Media sosial diberdayakan untuk mempromosikan penawaran khusus dan promosi lainnya sebagaimana diperlukan."
+      ]
+     },
+     {
+      "judul": "Meninjau penggunaan media sosial",
+      "kuk": [
+       "Aktivitas media sosial dipantau dengan perangkat monitoring yang tepat.",
+       "Peluang dalam meningkatkan kepuasan pelanggan diidentifikasi untuk diteruskan ke pelanggan oleh personel yang relevan.",
+       "Aktivitas media sosial dipantau dengan perangkat monitoring yang tepat.",
+       "Peluang dalam meningkatkan kepuasan pelanggan diidentifikasi untuk diteruskan ke pelanggan oleh personel yang relevan.",
+       "Tampilan dan gaya akun media sosial diperbaharui secara berkala untuk memaksimalkan efektifitas.",
+       "Efektivitas penggunaan media sosial dilaporkan kepada personel yang relevan."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.46RIT00.064.1",
+    "judul": "Menentukan aplikasi perdagangan daring (e-commerce) untuk meningkatkan penjualan dan pelayanan ritel",
+    "elemen": [
+     {
+      "judul": "Mengkonfirmasi efektivitas aplikasi perdagangan daring (e-commerce) dan pendekatannya?",
+      "kuk": []
+     },
+     {
+      "judul": "Menganalisa relevansi kehadiran aplikasi perdagangan daring (e-commerce) untuk operasi ritel saat ini?",
+      "kuk": []
+     },
+     {
+      "judul": "Memantau ujicoba performa aplikasi dan teknologi perdagangan daring (e-commerce)?",
+      "kuk": []
+     },
+     {
+      "judul": "Menetapkan solusi aplikasi perdagangan daring (e-commerce)?",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "G.46RIT00.025.1",
+    "judul": "Memberikan pelayanan terbaik untuk meningkatkan pengalaman berbelanja pelanggan ritel",
+    "elemen": [
+     {
+      "judul": "Menyapa pelanggan sesuai kebiasaan dan kebudayaan setempat?",
+      "kuk": []
+     },
+     {
+      "judul": "Membantu pelanggan selama proses transaksi?",
+      "kuk": []
+     },
+     {
+      "judul": "Berkontribusi dalam budaya pelayanan prima?",
+      "kuk": []
+     }
+    ]
+   }
+  ]
+ }
+}

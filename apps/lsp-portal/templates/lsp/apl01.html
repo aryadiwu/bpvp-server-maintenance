@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block title %}FR.APL.01{% endblock %}{% block content %}
+<div class="card p-4"><h4>FR.APL.01 · Permohonan Sertifikasi Kompetensi</h4>
+<p class="sub">Jadwal {{ jadwal.mulai|date:"d F Y" }} · {{ jadwal.tuk|default:"TUK menyusul" }} · Data pribadi diambil dari <a href="{% url 'asesi_profil' %}">profil</a>.</p>
+<form method="post">{% csrf_token %}
+{% if form.token %}<div class="p-3 mb-3 rounded border bg-light">
+<label class="form-label fw-bold text-dark" for="{{ form.token.id_for_label }}">{{ form.token.label }} <span class="text-danger">*</span></label>
+{{ form.token }}
+{% if form.token.errors %}<div class="text-danger small fw-semibold mt-1">{{ form.token.errors|join:", " }}</div>{% endif %}
+<div class="form-text">{{ form.token.help_text }}</div>
+</div>{% endif %}
+<h6>Bagian 2 : Data Sertifikasi</h6>
+<table class="table table-sm"><tr><td style="width:30%">Skema Sertifikasi ({{ jadwal.skema.jenis }})</td><td><b>{{ jadwal.skema }}</b>{% if jadwal.skema.nomor %} · Nomor {{ jadwal.skema.nomor }}{% endif %}</td></tr></table>
+<div class="row g-3 mb-2"><div class="col-md-5"><label class="form-label fw-semibold">Tujuan asesmen</label>{{ form.tujuan }}</div>
+<div class="col-md-7"><label class="form-label fw-semibold">{{ form.asal_pelatihan.label }}</label>{{ form.asal_pelatihan }}</div></div>
+<p class="fw-semibold mb-1 mt-3">Daftar Unit Kompetensi sesuai kemasan:</p>
+<table class="table table-sm table-bordered small"><tr class="table-light"><th>No.</th><th>Kode Unit</th><th>Judul Unit</th><th>Standar Kompetensi Kerja</th></tr>
+{% for u in jadwal.skema.unit.all %}<tr><td>{{ forloop.counter }}</td><td>{{ u.kode }}</td><td>{{ u.judul }}</td><td>{{ u.standar }}</td></tr>{% endfor %}</table>
+<h6 class="mt-4">Bagian 3 : Bukti Kelengkapan Pemohon</h6>
+{% if form.syarat %}<p class="sub">Centang bila Anda memiliki bukti tersebut dan pilih dokumen yang sudah Anda <a href="{% url 'asesi_dokumen' %}">unggah</a>. Penilaian <i>memenuhi syarat</i> dilakukan Admin LSP.</p>
+<table class="table table-sm table-bordered"><tr class="table-light"><th>No.</th><th>Bukti</th><th style="width:70px">Ada</th><th style="width:34%">Dokumen</th></tr>
+{% for x, ada, dok in form.baris_syarat %}{% ifchanged x.jenis %}<tr><td colspan="4" class="fw-semibold">{{ x.get_jenis_display }}</td></tr>{% endifchanged %}
+<tr><td>{{ x.urutan }}.</td><td class="small">{{ x.teks }}</td><td class="text-center">{{ ada }}</td><td>{{ dok }}</td></tr>{% endfor %}</table>
+{% else %}<div class="alert alert-light border small">Persyaratan dasar skema ini belum dimuat LSP. Unggah dokumen pendukung Anda di menu Dokumen.</div>{% endif %}
+<button class="btn btn-lsp">Simpan & lanjut ke APL-02</button>
+</form></div>
+{% endblock %}

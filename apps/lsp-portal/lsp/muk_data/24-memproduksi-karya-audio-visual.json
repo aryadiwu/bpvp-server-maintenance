@@ -1,0 +1,288 @@
+{
+ "skema": "Memproduksi Karya Audio Visual",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/28. Memproduksi Karya Audio Visual",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Memproduksi Karya Audio Visual",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "J.591200.001.01",
+    "judul": "Melaksanakan prosedur Keselamatan dan Kesehatan Kerja (K3) Ditempat Kerja",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.59MTM00.002.1",
+    "judul": "Melakukan Riset Kreatif Multimedia",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.59MTM00.004.1",
+    "judul": "Menyusun Creative Brief",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.59MTM00.005.1",
+    "judul": "Menyusun Technical Brief",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.63OPR00.001.2",
+    "judul": "Menggunakan Perangkat Komputer",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.591200.007.01",
+    "judul": "Mempersiapkan Materi Sesuai Format yang diinginkan",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.591200.008.01",
+    "judul": "Menyunting Audio dan atau Video Sesuai Tuntutan Naskah",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.591200.009.01",
+    "judul": "Melakukan Penambahan Elemen Penunjang Gambar dan Suara dari Sumber Lain yang Diperlukan (Titling, Voice Over dan lain-lain)",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   },
+   {
+    "kode": "J.591200.010.01",
+    "judul": "Melakukan Export Hasil Editing Menjadi File Video dengan Format yang Diperlukan (Export to Media)",
+    "standar": "SKKNI NO 118, Tahun 2014 SKKNI NO 107 dan SKKNI NO 56 Tahun 2018"
+   }
+  ],
+  "dasar": [
+   "Memiliki sertifikat pelatihan Memproduksi Karya Audio Visual berbasis kompetensi atau Surat keterangan lulus pelatihan yang diterbitkan oleh BPVP/ Binaannya atau",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Memproduksi Karya Audio Visual berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya.",
+   "Photo Copy Ijazah 2 lembar"
+  ],
+  "administratif": [
+   "Photo Copy KTP 2 lembar",
+   "Pas Photo Terbaru 3x4 Background Merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Memproduksi Karya Audio Visual",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "J.591200.001.01",
+    "judul": "Melaksanakan Prosedur Keselamatan dan Kesehatan Kerja (K3) di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan prosedur dasar K3 di tempat kerja",
+      "kuk": [
+       "Keselamatan dan Kesehatan Kerja atau K3 dijelaskan sesuai dengan pedoman",
+       "Alat dan sarana Keselamatan dan Kesehatan Kerja atau K3 dipersiapkan"
+      ]
+     },
+     {
+      "judul": "Menerapkan K3 di tempat kerja",
+      "kuk": [
+       "Prosedur Keselamatan dan Kesehatan Kerja atau K3 dilaksanakan berdasarkan pedoman di tempat kerja ruang editing",
+       "Kebersihan dan kesehatan tempat kerja di-lakukan sesuai standar di tempat kerja ruang editing"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.59MTM00.002.1",
+    "judul": "Melakukan Riset Kreatif Multimedia",
+    "elemen": [
+     {
+      "judul": "Melakukan riset konten",
+      "kuk": [
+       "Data riset konten multimedia dikumpulkan",
+       "Data riset konten multimedia dianalisa",
+       "Rekomendasi konten multimedia dihasilkan"
+      ]
+     },
+     {
+      "judul": "Melakukan riset teknologi",
+      "kuk": [
+       "Data riset teknologi multimedia dikumpulkan",
+       "Data riset teknologi multimedia dianalisa",
+       "Rekomendasi teknologi multimedia dihasilkan"
+      ]
+     },
+     {
+      "judul": "Melakukan riset kebutuhan user",
+      "kuk": [
+       "Data riset kebutuhan user multimedia dikumpulkan",
+       "Data riset kebutuhan user multimedia dianalisa",
+       "Rekomendasi kebutuhan user multimedia dihasilkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.59MTM00.004.1",
+    "judul": "Menyusun Creative Brief",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi kebutuhan kreatif stakeholder",
+      "kuk": [
+       "Detail kebutuhan stakeholder terkait audio dan visual diidentifikasi",
+       "Hasil penyampaian kreatif konsep dikembangkan sesuai dengan kebutuhan stakeholder"
+      ]
+     },
+     {
+      "judul": "Menyusun arahan kreatif",
+      "kuk": [
+       "Hasil pengembangan konsep kreatif dirumuskan menjadi bahan standart output",
+       "Standart pekerjaan kreatif (creative brief) dibuat untuk menjadi acuan produksi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.59MTM00.005.1",
+    "judul": "Menyusun Technical Brief",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi kebutuhan teknis proyek multimedia",
+      "kuk": [
+       "Detail kebutuhan teknis multimedia terkait technical brief diidentifikasi",
+       "Kebutuhan teknis dikembangkan sesuai dengan tehnical brief multimedia"
+      ]
+     },
+     {
+      "judul": "Menyusun arahan teknis",
+      "kuk": [
+       "Kebutuhan teknis dirumuskan menjadi bahan standart output",
+       "Standar teknis pengerjaan proyek multimedia (technical brief) dibuat untuk menjadi acuan produksi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.63OPR00.001.2",
+    "judul": "Menggunakan Perangkat Komputer",
+    "elemen": [
+     {
+      "judul": "Menyalakan perangkat komputer dan mengamati proses aktifasi sistem (booting) hingga selesai",
+      "kuk": [
+       "Indikator penyalaan perangkat komputer dapat dilihat sesuai dengan petunjuk penggunaan",
+       "Proses proses aktivasi sistem operasi dapat dijalankan sesuai dengan petunjuk penggunaan"
+      ]
+     },
+     {
+      "judul": "Menjalankan perangkat komputer",
+      "kuk": [
+       "Antar muka pengguna yang tersedia dapat dijalankan dengan peripheral yang tersedia sesuai dengan petunjuk penggunaan komputer",
+       "Program aplikasi dijalankan sesuai dengan petunjuk penggunaan komputer"
+      ]
+     },
+     {
+      "judul": "Mematikan perangkat komputer",
+      "kuk": [
+       "Semua program aplikasi ditutup sesuai dengan petunjuk penggunaan komputer",
+       "Antrian data dari atau menuju peripheral dipastikan sudah tidak ada lagi sesuai dengan petunjuk penggunaan komputer",
+       "Tampilan yang muncul pada layar monitor diidentifikasi merupakan tampilan yang menandakan proses penghentian secara normal sesuai dengan petunjuk penggunaan komputer"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.591200.007.01",
+    "judul": "Mempersiapkan Materi Sesuai Format yang Diinginkan",
+    "elemen": [
+     {
+      "judul": "Melakukan setting project",
+      "kuk": [
+       "Setting project disesuaikan dengan format yang dibutuhkan",
+       "File project dikelola"
+      ]
+     },
+     {
+      "judul": "Melakukan capture materi dan import file",
+      "kuk": [
+       "Materi/data dipindahkan dari berbagai format menggunakan external player ke dalam komputer editing",
+       "Materi/data dipindahkan dari berbagai format menggunakan internal player/reader pada komputer editing"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.591200.008.01",
+    "judul": "Menyunting Audio dan atau Video Sesuai Tuntutan Naskah",
+    "elemen": [
+     {
+      "judul": "Menerapkan kaidah/pedoman editing",
+      "kuk": [
+       "Prinsip kontinuitas gambar dan suara diterapkan",
+       "Jenis transisi dan efek gambar dan suara disesuaikan dengan tuntutan naskah",
+       "Komposisi gambar dipilih secara proposional"
+      ]
+     },
+     {
+      "judul": "Melakukan editing",
+      "kuk": [
+       "Offline editing dilakukan",
+       "Online editing dilakukan",
+       "Colour grading dilakukan sesuai kebutuhan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.591200.009.01",
+    "judul": "Melakukan Penambahan Elemen Penunjang Gambar dan Suara dari Sumber Lain yang Diperlukan (titling, voice over dan lain-lain)",
+    "elemen": [
+     {
+      "judul": "Menambahkan elemen penunjang gambar",
+      "kuk": [
+       "Titling dikomposisikan dan ditampilkan",
+       "Graphics dikomposisikan dan ditampilkan",
+       "Pemilihan font type dan warna disesuaikan dengan naskah"
+      ]
+     },
+     {
+      "judul": "Menambahkan elemen penunjang suara",
+      "kuk": [
+       "Sumber-sumber suara diidentifikasi",
+       "Sumber-sumber suara diselaraskan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Melakukan sound mixing",
+      "kuk": [
+       "Balancing suara diatur sesuai standar",
+       "Penentuan dan pemilahan alur suara (audio tracks)"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.591200.010.01",
+    "judul": "Melakukan Export Hasil Editing Menjadi File Video dengan Format yang Diperlukan (Export to Media)",
+    "elemen": [
+     {
+      "judul": "Melakukan evaluasi hasil editing",
+      "kuk": [
+       "Hasil editing diperiksa kembali",
+       "Hasil editing diperbaiki berdasarkan pemeriksaan"
+      ]
+     },
+     {
+      "judul": "Melakukan export to media yang akan digunakan",
+      "kuk": [
+       "Media penyimpanan yang akan digunakan ditentukan",
+       "Format audio dan video ditentukan",
+       "Hasil editing dipindahkan/dilakukan export dari komputer editing ke media penyimpanan"
+      ]
+     },
+     {
+      "judul": "Melakukan evaluasi hasil ekspor",
+      "kuk": [
+       "Hasil ekspor diperiksa kembali",
+       "Ekspor diulang berdasarkan pemeriksaan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

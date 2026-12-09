@@ -1,0 +1,82 @@
+{% extends "base.html" %}{% block title %}Dasbor jadwal{% endblock %}{% block content %}
+<p class="mb-1"><a href="{% url 'jadwal_daftar' %}">← Semua jadwal</a></p>
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+ <div><h4 class="m-0">{{ j.skema }}</h4>
+ <div class="sub">{{ j.mulai|date:"d M Y" }}{% if j.selesai != j.mulai %} – {{ j.selesai|date:"d M Y" }}{% endif %} · {{ j.tuk|default:"TUK belum ditetapkan" }} · {{ j.get_status_display }} · kuota {{ j.kuota }}{% if j.catatan %} · {{ j.catatan }}{% endif %}</div>
+ <div class="sub">Asesor: {% for a in asesor %}{{ a }}{% if not forloop.last %}, {% endif %}{% empty %}<span class="text-danger">belum ditugaskan</span>{% endfor %}
+ {% if peran == "admin" %} · <a href="{% url 'jadwal_ubah' j.pk %}">ubah jadwal</a>
+ · <form method="post" action="{% url 'jadwal_hapus' j.pk %}" class="d-inline" onsubmit="return confirm('Hapus jadwal {{ j.skema|escapejs }} ini?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">hapus jadwal</button></form>{% endif %}</div></div>
+ <div class="d-flex flex-wrap gap-1">
+  <a class="btn btn-sm btn-outline-primary" href="{% url 'jadwal_ak05' j.pk %}">FR.AK.05</a>
+  <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'jadwal_cetak' j.pk 'hadir' %}">Daftar Hadir</a>
+  <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'jadwal_cetak' j.pk 'surat-tugas' %}">Surat Tugas</a>
+  {% if boleh_ekspor and rows %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'jadwal_ekspor' j.pk %}">CSV</a>{% endif %}
+  {% if boleh_ekspor %}<a class="btn btn-sm btn-lsp" href="{% url 'jadwal_arsip_zip' j.pk %}">Arsip ZIP</a>{% endif %}
+ </div>
+</div>
+<div class="row g-2 mb-3">
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">Pendaftar</div><div class="fs-4 fw-bold">{{ r.total }}</div></div></div>
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">APL-01 ditandatangani</div><div class="fs-4 fw-bold">{{ r.apl01 }}</div></div></div>
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">APL-02 lengkap</div><div class="fs-4 fw-bold">{{ r.apl02 }}</div></div></div>
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">Konfirmasi QR</div><div class="fs-4 fw-bold">{{ r.qr }}</div></div></div>
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">Diterima LSP</div><div class="fs-4 fw-bold">{{ r.diterima }}</div></div></div>
+ <div class="col-6 col-md"><div class="card p-2 text-center"><div class="sub small">Kompeten / BK</div><div class="fs-4 fw-bold">{{ r.kompeten }} / {{ r.bk }}</div></div></div>
+</div>
+<div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle m-0">
+<tr><th>#</th><th>Asesi</th><th>Status</th><th class="text-center">APL-01</th><th class="text-center">APL-02</th><th class="text-center">QR</th><th>Verifikasi LSP</th><th>Asesor</th><th>Rekomendasi</th><th>Keputusan</th><th></th></tr>
+{% for x in rows %}<tr>
+ <td>{{ forloop.counter }}</td><td>{{ x.p.asesi.nama_lengkap }}<div class="sub small">{{ x.p.asesi.user.email }}</div></td>
+ <td><span class="badge {% if x.p.status == 'kompeten' %}bg-success{% elif x.p.status == 'diajukan' %}bg-warning text-dark{% elif x.p.status == 'perbaikan' or x.p.status == 'belum_kompeten' or x.p.status == 'ditolak' %}bg-danger{% elif x.p.status == 'draft' %}bg-secondary{% else %}bg-primary{% endif %} badge-status">{{ x.p.get_status_display }}</span></td>
+ <td class="text-center">{% if x.apl01 %}✅{% else %}—{% endif %}</td>
+ <td class="text-center text-nowrap">{% if x.apl02_lengkap %}✅{% else %}<span class="sub">{{ x.apl02_isi }}/{{ x.apl02_total }}</span>{% endif %}</td>
+ <td class="text-center">{% if x.qr %}✅{% else %}—{% endif %}</td>
+ <td>{{ x.verifikasi|default:"—" }}</td><td>{{ x.p.asesor|default:"—" }}</td>
+ <td class="small">{% if x.rek_apl02 %}APL-02: {{ x.rek_apl02 }}{% endif %}{% if x.rek_akhir %}<br>Akhir: {{ x.rek_akhir }}{% endif %}{% if not x.rek_apl02 and not x.rek_akhir %}—{% endif %}</td>
+ <td>{{ x.keputusan|default:"—" }}{% if x.no_sertifikat %}<div class="sub small">{{ x.no_sertifikat }}</div>{% endif %}</td>
+ <td><a href="{% url 'pendaftaran_detail' x.p.pk %}">Buka</a></td></tr>
+{% empty %}<tr><td colspan="11" class="sub">Belum ada pendaftar.</td></tr>{% endfor %}</table></div></div>
+{% if is_admin %}
+<div class="card p-3 mt-3">
+ <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+  <div>
+   <h5 class="m-0">Token Pendaftaran <span class="badge bg-dark ms-1">{{ token_tersedia|length }} tersedia / {{ tokens|length }} total</span></h5>
+   <div class="sub small">Rahasia — hanya Admin LSP yang dapat melihat dan membagikan token ini kepada calon asesi.</div>
+  </div>
+  <div class="d-flex align-items-center gap-2 flex-wrap">
+   {% if token_tersedia %}<button type="button" class="btn btn-sm btn-outline-primary" id="btn-salin-token">Salin token tersedia</button>{% endif %}
+   <a class="btn btn-sm btn-outline-secondary" href="{% url 'jadwal_token_ekspor' j.pk %}">Unduh Token (CSV)</a>
+   <form method="post" action="{% url 'jadwal_token_tambah' j.pk %}" class="d-inline-flex align-items-center gap-1">{% csrf_token %}
+    <input type="number" name="jumlah" value="16" min="1" max="50" class="form-control form-control-sm" style="width:70px" aria-label="Jumlah token baru">
+    <button class="btn btn-sm btn-lsp">+ Tambah Token</button>
+   </form>
+  </div>
+ </div>
+ <textarea id="daftar-token-tersedia" class="d-none" readonly>{{ token_tersedia|join:"&#10;" }}</textarea>
+ <div class="table-responsive"><table class="table table-sm align-middle m-0">
+  <tr><th>#</th><th>Kode Token</th><th>Status</th><th>Digunakan Oleh</th><th>Waktu Digunakan</th><th></th></tr>
+  {% for t in tokens %}<tr>
+   <td>{{ forloop.counter }}</td>
+   <td><code class="fs-6 fw-bold">{{ t.kode }}</code></td>
+   <td>{% if t.pendaftaran_id %}<span class="badge bg-secondary">Terpakai</span>{% else %}<span class="badge bg-success">Tersedia</span>{% endif %}</td>
+   <td>{% if t.pendaftaran_id %}<a href="{% url 'pendaftaran_detail' t.pendaftaran_id %}">{{ t.pendaftaran.asesi.nama_lengkap }}</a>{% else %}—{% endif %}</td>
+   <td class="small sub">{{ t.digunakan_pada|date:"d M Y H:i"|default:"—" }}</td>
+   <td class="text-end">{% if not t.pendaftaran_id %}<form method="post" action="{% url 'jadwal_token_hapus' j.pk t.pk %}" class="d-inline" onsubmit="return confirm('Hapus token {{ t.kode }}?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0">Hapus</button></form>{% endif %}</td>
+  </tr>{% empty %}<tr><td colspan="6" class="sub">Belum ada token.</td></tr>{% endfor %}
+ </table></div>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('btn-salin-token');
+  var ta = document.getElementById('daftar-token-tersedia');
+  if(!btn || !ta || !navigator.clipboard) return;
+  btn.addEventListener('click', function(){
+    navigator.clipboard.writeText(ta.value).then(function(){
+      var orig = btn.textContent;
+      btn.textContent = 'Tersalin!';
+      setTimeout(function(){ btn.textContent = orig; }, 1600);
+    });
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

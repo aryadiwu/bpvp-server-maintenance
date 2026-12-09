@@ -1,0 +1,166 @@
+{
+ "skema": "Coffee Roasting",
+ "sumber": "16. Pengolahan Ikan Dasar < 14.MUK PRL DAN PENYESUAIAN < PENGAJUAN PRL 2026; APL-01: MUK Penyangraian Biji Kopi.pdf (scan, 8 Sep 2025); DOKUMEN MUK (Drive): MUK Penyangraian Biji Kopi.pdf (scan, 8 Sep 2025) — diketik ulang",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [
+  "C.10IPK00.024.1",
+  "C.10IPK00.010.1"
+ ],
+ "apl01": {
+  "judul": "Coffee Roasting",
+  "nomor": "",
+  "units": [],
+  "dasar": [
+   "Copy Sertifikat pelatihan atau surat Keterangan Lulus Pelatihan Berbasis Kompetensi ........ yang dikeluarkan oleh BPVP atau binaanya; atau",
+   "Copy Sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang ........ berbasis kompetensi yang dikeluarkan oleh BPVP atau binaanya."
+  ],
+  "administratif": []
+ },
+ "apl02": {
+  "judul": "Coffee Roasting",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "THP.OO01.006.01",
+    "judul": "Mengikuti prosedur kerja menjaga praktik pengolahan yang baik (GMP)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi persyaratan GMP terkait dengan kerjaan sendiri",
+      "kuk": [
+       "Sumber informasi menyangkut persyaratan GMP ditetapkan",
+       "Persyaratan GMP dan tanggung jawab terkait pekerjaan diidentifikasi."
+      ]
+     },
+     {
+      "judul": "Mengamati higiene pribadi dan kelakuan untuk memenuhi persyaratan GMP",
+      "kuk": [
+       "Persyaratan GMP untuk higiene pribadi dipenuhi",
+       "Pakaian disiapkan, digunakan, disimpan dan dibuang sesuai dengan prosedur GMP dan tempat kerja.",
+       "Gerakan personil sekeliling tempat kerja sesuai dengan prosedur keluar masuk tempat kerja"
+      ]
+     },
+     {
+      "judul": "Mengikuti persyaratan GMP saat menjalankan aktivitas tugas",
+      "kuk": [
+       "Persyaratan GMP diidentifikasi",
+       "Area kerja, material, peralatan dan produk secara rutin dipantau untuk memastikan memenuhi persyaratan GMP",
+       "Bahan mentah, produk dan komponen pengemas ditangani sesuai dengan prosedur GMP dan tempat kerja",
+       "Kontaminasi diidentifikasi dan tindakan pengendaliannya sejalan dengan tanggung jawab dan prosedur GMP",
+       "Proses, praktik atau kondisi yang tidak konsisten dengan GMP diidentifikasi dan dilaporkan sesuai dengan prosedur pelaporan yang berlaku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.OO01.014.01",
+    "judul": "Menerapkan sistem dan prosedur keselamatan dan kesehatan (K3)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi, mengendalikan dan melaporkan adanya bahaya di tempat kerja",
+      "kuk": [
+       "Tempat kerja secara rutin diperiksa untuk mencegah adanya bahaya sebelum dan selama pekerjaan",
+       "Bahaya dan performa yang tidak diharapkan dikenali dan tindakan korektif diambil dalam tingkatan tanggung jawab",
+       "Bahaya K3 mauapun kejadian-kejadian tertentu dilaporkan kepada petugas sesuai dengan aturan di tempat kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pekerjaan dengan aman",
+      "kuk": [
+       "Pakaian pelindung pribadi dipilih dan digunakan",
+       "Peralatan pengaman pribadi digunakan",
+       "Prosedur tempat kerja untuk pengendalian resiko diikuti selama menyelesaikan pekerjaan"
+      ]
+     },
+     {
+      "judul": "Mengikuti prosedur keadaan darurat",
+      "kuk": [
+       "Keadaan darurat dikenali dan dilaporkan menurut sistem pelaporan di tempat kerja",
+       "Prosedur keadaan darurat diikuti sebagaimana sesuai dengan sifat alami yang keadaan darurat dan berdasarkan pada prosedur tempa kerja",
+       "Prosedur di tempat kerja yang berhubungan dengan kecelakaan, api, serta keadaan darurat yang sesuai dengan bertanggung jawab diikuti"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.10IPK00.009.1",
+    "judul": "Melakukan sortasi kopi biji secara manual",
+    "elemen": [
+     {
+      "judul": "Menyiapkan proses pemilahan kopi biji secara manual",
+      "kuk": [
+       "Berat kopi biji yang akan disortir secara manual, dipastikan sesuai dengan rencana produksi dan/atau order yang diterima.",
+       "Berat kopi biji sebelum disortir secara manual, direkam.",
+       "Mutu visual kopi biji yang akan disortir secara manual, dipastikan sesuai standar yang ditetapkan.",
+       "Peralatan dan perlengkapan proses sortasi kopi biji secara manual, diidentifikasi."
+      ]
+     },
+     {
+      "judul": "Memilah kopi biji secara manual",
+      "kuk": [
+       "Pengaturan proses sortasi kopi biji secara manual, dilaksanakan sesuai prosedur.",
+       "Proses sortasi kopi biji secara manual, dilakukan sesuai prosedur.",
+       "Pemisahan kopi biji inferior dan/atau asalan dilaksanakan sesuai prosedur.",
+       "Hasil sortasi kopi biji secara manual, direkam."
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil pelaksanaan pemilahan kopi biji secara manual",
+      "kuk": [
+       "Data hasil proses sortasi kopi biji secara manual, direkam dan dilaporkan.",
+       "Kondisi kerja proses sortasi kopi biji secara manual, direkam dan dilaporkan."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.OO01.012.01",
+    "judul": "Membersihkan dan sanitasi peralatan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan untuk melakukan pembersihan",
+      "kuk": [
+       "Bahan pembersih dan peralatan untuk pembersihan/sanitasi serta pelayanan tersedia dan siap dipakai",
+       "Peralatan akan dibersihkan dari bahan habis pakai dipersiapkan",
+       "Peralatan aman dan siap untuk dibersihkan"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan mensanitasi peralatan memenuhi persyaratan tempat kerja",
+      "kuk": [
+       "Peralatan dibersihkan dan disanitasi sesuai prosedur dan persyaratan tempat kerja",
+       "Peralatan diperiksa untuk dikonfirmasi apakah dalam kondisi bersih dan beroperasi",
+       "Kondisi yang tidak diharapkan dikenali dan dilaporkan menurut prosedur tempat kerja",
+       "Peralatan dan bahan kimia pembersih disimpan menurut prosedur tempat kerja",
+       "Limbah dari proses pembersihan dibuang menurut prosedur tempat kerja",
+       "Peralatan dikembalikan sesuai dengan order operasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.10IPK00.020.1",
+    "judul": "Mengendalikan kegiatan proses penyimpanan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pengaturan proses penyimpanan",
+      "kuk": [
+       "Data dan/atau laporan kesiapan kegiatan proses penyimpanan, diidentifikasi.",
+       "Prosedur pelaksanaan pengendalian kegiatan proses penyimpanan, diidentifikasi.",
+       "Kondisi abnormal kegiatan proses penyimpanan, diidentifikasi.",
+       "Kegiatan proses penyimpanan, dipastikan kesiapannya."
+      ]
+     },
+     {
+      "judul": "Melaksanakan pengaturan proses penyimpanan",
+      "kuk": [
+       "Pelaksanaan kegiatan proses penyimpanan, direkam.",
+       "Pengendalian pelaksanaan kegiatan proses penyimpanan, dilakukan untuk mengantisipasi terjadinya kondisi abnormal.",
+       "Pelaksanaan kegiatan proses penyimpanan, dipastikan sesuai prosedur.",
+       "Hasil pelaksanaan kegiatan proses penyimpanan, dibuat untuk dilaporkan dan didokumentasikan sesuai prosedur."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

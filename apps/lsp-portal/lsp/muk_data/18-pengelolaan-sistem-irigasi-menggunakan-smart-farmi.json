@@ -1,0 +1,193 @@
+{
+ "skema": "Pengelolaan Sistem Irigasi Menggunakan Smart Farming System",
+ "sumber": "APL-01: SMART FARMING(Irigasi dan Hidroponik)/MUK Pengelolaan Sistem Irigasi Menggunakan Smart Farming System.pdf; DOKUMEN MUK/Pembudidayaan Sayuran Sistem Hidroponik/PENYESUAIAN RUANG LINGKUP (SKKNI TERBARU)-nedya-20260114T144234Z-1-001__x/PENYESUAI",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pengelolaan Sistem Irigasi Menggunakan Smart Farming System",
+  "nomor": "",
+  "units": [],
+  "dasar": [
+   "Copy sertifikat pelatihan berbasis kompetensi Pengelolaan Irigasi Dengan Smart Farming System atau surat keterangan lulus pelatihan berbasis kompetensi Pengelolaan Sistem Irigasi dengan Smart Farming System yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Copy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Pengelolaan Irigasi Dengan Smart Farming System yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pengelolaan Sistem Irigasi Menggunakan Smart Farming System",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "A.01HOR00.001.2",
+    "judul": "Menerapkan prosedur keselamatan dan kesehatan kerja (K3)",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perlengkapan K3",
+      "kuk": [
+       "Alat Pelindung Diri (APD) diidentifikasi sesuai lingkup pekerjaan dan standar",
+       "Perlengkapan kerja dipilih sesuai standar"
+      ]
+     },
+     {
+      "judul": "Menerapkan cara kerja aman dan sehat",
+      "kuk": [
+       "Alat Pelindung Diri (APD) digunakan sesuai kebutuhan dan spesifikasi",
+       "Cara kerja aman dan sehat dilaksanakan sesuai instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.004.2",
+    "judul": "Melakukan komunikasi efektif",
+    "elemen": [
+     {
+      "judul": "Menyiapkan Komunikasi Efektif",
+      "kuk": [
+       "Cara komunikasi efektif diidentifikasi sesuai kondisi dan lingkup pekerjaan.",
+       "Cara komunikasi efektif dipilih."
+      ]
+     },
+     {
+      "judul": "Menerapkan komunikasi efektif",
+      "kuk": [
+       "Pesan disampaikan secara efektif.",
+       "Media komunikasi digunakan dengan tepat.",
+       "Umpan balik direspons secara efektif."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.036.1",
+    "judul": "Menyiapkan smart farming",
+    "elemen": [
+     {
+      "judul": "Menangani pembuatan desain smart farming",
+      "kuk": [
+       "Area smart farming ditetapkan sesuai kebutuhan.",
+       "Tujuan dan teknologi smart farming ditetapkan sesuai kebutuhan sistem budi daya.",
+       "Penanganan desain smart farming disusun sesuai kebutuhan sistem Budi Daya."
+      ]
+     },
+     {
+      "judul": "Menangani penyiapan instalasi smart farming",
+      "kuk": [
+       "Alat dan bahan untuk instalasi smart farming disiapkan sesuai dengan desain smart farming.",
+       "Penanganan instalasi smart farming dilakukan sesuai dengan desain smart farming.",
+       "Uji coba instalasi smart farming dilakukan.",
+       "Kegiatan penyiapan instalasi smart farming didokumentasikan."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.037.1",
+    "judul": "Mengoperasikan smart farming",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pengoperasian sistem smart farming",
+      "kuk": [
+       "Perangkat sistem smart farming disiapkan sesuai prosedur.",
+       "Sarana produksi Budi Daya tanaman disiapkan sesuai kebutuhan."
+      ]
+     },
+     {
+      "judul": "Menangani pengoperasian sistem smart farming",
+      "kuk": [
+       "Konektivitas jaringan internet diperiksa sesuai prosedur.",
+       "Pengaktifan sistem smart farming dilakukan sesuai prosedur.",
+       "Pengoperasian smart farming dilakukan sesuai prosedur."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.038.1",
+    "judul": "Memelihara smart farming",
+    "elemen": [
+     {
+      "judul": "Menangani pemeliharaan sistem smart farming",
+      "kuk": [
+       "Jadwal pemeliharaan sistem smart farming disusun sesuai prosedur.",
+       "Alat dan bahan pemeliharaan sistem smart farming disiapkan sesuai kebutuhan.",
+       "Pembersihan sistem smart farming dilakukan sesuai prosedur.",
+       "Konektivitas jaringan internet diperiksa secara rutin.",
+       "Perangkat sistem smart farming diperiksa sesuai prosedur."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.26EPP00.035.1",
+    "judul": "Membuat embedded system programming mikrokontroler dasar",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi peralatan pemrograman mikrikontroler dasar",
+      "kuk": [
+       "Jenis mikrokontroler ditentukan sesuai dengan bahasa pemrograman yang digunakan.",
+       "Tipe software integrated development environment diidentifikasi sesuai dengan jenis mikrokontroler yang digunakan."
+      ]
+     },
+     {
+      "judul": "Mempersiapkan peralatan pemrograman mikrokontroler dasar",
+      "kuk": [
+       "Perangkat mikrokontroler diperiksa kelayakan fungsinya.",
+       "Perangkat catu daya mikrokontroler dipersiapkan sesuai spesifikasi.",
+       "Software integrated development environment dipersiapkan pada komputer atau laptop yang digunakan."
+      ]
+     },
+     {
+      "judul": "Memasang instalasi perangkat I/O dengan mikrokontroler",
+      "kuk": [
+       "Perangkat I/O diidentifikasi sesuai gambar kerja.",
+       "Perangkat I/O dipasang pada mikrokontroler sesuai gambar kerja."
+      ]
+     },
+     {
+      "judul": "Membuat program mikrokontroler",
+      "kuk": [
+       "Program dibuat sesuai dengan perintah yang diberikan.",
+       "Program ditulis berdasarkan bahasa pemrograman yang sesuai, guidelines dan best practice.",
+       "Error pada program dipastikan tidak ditemukan setelah proses compile."
+      ]
+     },
+     {
+      "judul": "Melakukan uji coba program mikrokontroler",
+      "kuk": [
+       "Proses debugging dilakukan pada program yang telah dibuat.",
+       "Hasil pemrograman diperiksa sesuai dengan perintah yang diberikan."
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.26EPP00.042.1",
+    "judul": "Membuat embedded system programming berbasis IoT",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi peralatan pemrograman mikrokontroler",
+      "kuk": [
+       "Jenis modul mikrokontroler diidentifikasi sesuai dengan yang digunakan.",
+       "Software integrated development environment diidentifikasi sesuai dengan jenis mikrokontroler yang digunakan.",
+       "Jenis modul antarmuka koneksi internet diindentifikasi sesuai dengan perangkat yang disediakan."
+      ]
+     },
+     {
+      "judul": "Menyiapkan peralatan pemrograman mikrokontroler",
+      "kuk": [
+       "Perangkat mikrokontroler diperiksa kelayakan fungsinya.",
+       "Jenis modul antarmuka koneksi internet diperiksa kelayakan fungsinya.",
+       "Perangkat catu daya mikrokontroler dipersiapkan sesuai spesifikasi.",
+       "Software integrated development environment dipersiapkan pada komputer atau laptop yang digunakan.",
+       "Layanan database cloud diperiksa konektiviasnya."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

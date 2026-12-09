@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Portal Sertifikasi{% endblock %} · LSP P2 BPVP Belitung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{
+  --lsp:#163B57;--lsp-dark:#0A2132;--lsp-mid:#275C85;--aksen:#F2B705;
+  --lsp-glass:linear-gradient(135deg,rgba(255,255,255,0.52) 0%,rgba(255,255,255,0.24) 52%,rgba(255,255,255,0.36) 100%);
+  --lsp-glass-border:rgba(255,255,255,0.84);
+  --lsp-glass-shadow:0 14px 38px rgba(10,34,56,0.14),inset 0 2px 2px rgba(255,255,255,0.92),inset 1.5px 0 2px rgba(255,255,255,0.55);
+}
+body,button,input,select,textarea{
+  font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  color:#0B2234;
+}
+body{
+  min-height:100vh;
+  background-color:#A8CBE6;
+  background-image:
+    radial-gradient(rgba(255,255,255,0.32) 1.25px,transparent 1.25px),
+    linear-gradient(135deg,#8EBCE0 0%,#BED8EC 36%,#DAEAF5 66%,#F2D88A 100%);
+  background-size:28px 28px,100% 100%;
+  background-attachment:fixed;
+  overflow-x:hidden;
+}
+.lsp-glass-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.lsp-orb{position:absolute;border-radius:50%;filter:blur(2px)}
+.lsp-orb-1{width:380px;height:380px;top:40px;left:-70px;background:linear-gradient(135deg,#18649C,#56B4E9);opacity:.56;box-shadow:0 24px 60px rgba(24,100,156,.30)}
+.lsp-orb-2{width:340px;height:340px;top:110px;right:-60px;background:linear-gradient(135deg,#F2B705,#FFE17A);opacity:.62;box-shadow:0 24px 60px rgba(242,183,5,.30)}
+.lsp-orb-3{width:420px;height:420px;bottom:-90px;left:14%;background:linear-gradient(135deg,#1C74B3,#75C8F5);opacity:.48}
+.lsp-orb-4{width:300px;height:300px;bottom:80px;right:10%;background:linear-gradient(135deg,#F59E0B,#FDE047);opacity:.45}
+.lsp-ring{position:absolute;border-radius:50%;border:2.5px solid rgba(255,255,255,.52);background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}
+.lsp-ring-1{width:520px;height:520px;top:36%;left:42%}
+.lsp-ring-2{width:240px;height:240px;top:52%;left:8%;border-color:rgba(242,183,5,.55)}
+.lsp-bg-logo{position:absolute;height:auto;pointer-events:none;user-select:none;filter:saturate(1.1) drop-shadow(0 20px 44px rgba(10,34,56,.18))}
+.lsp-bg-logo-main{width:min(44vw,420px);top:18%;right:5%;opacity:.22;transform:rotate(-6deg)}
+.lsp-bg-logo-sub{width:min(32vw,280px);bottom:4%;left:4%;opacity:.16;transform:rotate(7deg)}
+@media (max-width:680px){
+  .lsp-bg-logo-main{width:66vw;top:24%;right:-8%;opacity:.18}
+  .lsp-bg-logo-sub{width:50vw;bottom:6%;left:-8%;opacity:.14}
+}
+main.container,footer{position:relative;z-index:1}
+nav.navbar,.navbar{
+  position:sticky;top:0;z-index:1050 !important;
+  background:linear-gradient(135deg,rgba(11,34,51,0.88) 0%,rgba(24,65,95,0.82) 100%) !important;
+  backdrop-filter:blur(18px) saturate(200%);
+  -webkit-backdrop-filter:blur(18px) saturate(200%);
+  border-bottom:1.5px solid rgba(255,255,255,0.34);
+  box-shadow:0 12px 32px rgba(10,34,56,0.22),inset 0 1px 0 rgba(255,255,255,0.26);
+}
+.navbar .nav-link,.navbar-brand{color:#fff!important}
+.navbar .nav-link{white-space:nowrap;font-weight:600;border-radius:999px;padding:.4rem .8rem!important;transition:background .15s ease}
+.navbar .nav-link:hover{background:rgba(255,255,255,0.16)}
+.navbar .dropdown-menu{
+  z-index:1060 !important;
+  border-radius:16px;border:1.5px solid rgba(255,255,255,.92);padding:8px;
+  background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(240,247,252,.88));
+  backdrop-filter:blur(22px) saturate(200%);-webkit-backdrop-filter:blur(22px) saturate(200%);
+  box-shadow:0 20px 44px rgba(10,34,56,.28),inset 0 1.5px 1px rgba(255,255,255,.98);
+}
+.navbar .dropdown-item{border-radius:10px;font-weight:600;color:#0A2132;padding:8px 12px}
+.navbar .dropdown-item:hover{background:rgba(255,255,255,.75)}
+.card{
+  background:var(--lsp-glass) !important;
+  backdrop-filter:blur(18px) saturate(195%);
+  -webkit-backdrop-filter:blur(18px) saturate(195%);
+  border:1.5px solid var(--lsp-glass-border) !important;
+  border-radius:20px !important;
+  box-shadow:var(--lsp-glass-shadow) !important;
+}
+.form-control,.form-select{
+  background:rgba(255,255,255,0.68);
+  border:1.5px solid rgba(255,255,255,0.92);
+  border-radius:12px;
+  color:#0B2234;
+}
+.form-control:focus,.form-select:focus{
+  background:rgba(255,255,255,0.90);
+  border-color:#275C85;
+  box-shadow:0 0 0 .2rem rgba(39,92,133,.18);
+}
+.table{--bs-table-bg:transparent;--bs-table-striped-bg:rgba(255,255,255,0.22);border-color:rgba(11,34,52,0.10)}
+.alert{
+  border-radius:16px;
+  backdrop-filter:blur(12px);
+  border:1.5px solid rgba(255,255,255,0.82);
+  box-shadow:0 8px 22px rgba(10,34,56,0.08);
+}
+.bg-light{background:rgba(255,255,255,0.52) !important}
+.nav-pills .nav-link{border-radius:14px;border:1px solid rgba(255,255,255,0.72)}
+.nav-pills .nav-link.active{
+  background:linear-gradient(135deg,#163B57,#275C85) !important;
+  color:#fff !important;
+  box-shadow:0 8px 20px rgba(22,59,87,0.26);
+}
+.btn{border-radius:12px;font-weight:700}
+.btn-lsp{
+  background:linear-gradient(135deg,#163B57,#275C85);color:#fff;border:1px solid rgba(255,255,255,0.24);
+  box-shadow:0 8px 20px rgba(10,34,56,0.20),inset 0 1px 0 rgba(255,255,255,0.25);
+}
+.btn-lsp:hover{background:linear-gradient(135deg,#0A2132,#163B57);color:#fff}
+.btn-aksen{
+  background:linear-gradient(135deg,#F2B705,#FFD34E);color:#1a1a1a;border:1px solid rgba(255,255,255,0.65);
+  box-shadow:0 8px 22px rgba(242,183,5,0.32);
+}
+.btn-aksen:hover{filter:brightness(1.03);color:#1a1a1a}
+.badge-status{font-size:.8rem}
+.sub{color:#2D475C;font-size:.9rem}
+h1,h2,h3,h4,h5,h6{color:#0A2132;font-weight:700}
+footer.portal-foot{
+  display:inline-block;padding:8px 18px;border-radius:999px;
+  background:rgba(255,255,255,0.42);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,0.82);box-shadow:0 6px 18px rgba(10,34,56,0.08);
+}
+</style></head><body>
+<div class="lsp-glass-bg" aria-hidden="true">
+ <span class="lsp-orb lsp-orb-1"></span>
+ <span class="lsp-orb lsp-orb-2"></span>
+ <span class="lsp-orb lsp-orb-3"></span>
+ <span class="lsp-orb lsp-orb-4"></span>
+ <span class="lsp-ring lsp-ring-1"></span>
+ <span class="lsp-ring lsp-ring-2"></span>
+ <img class="lsp-bg-logo lsp-bg-logo-main" src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="" decoding="async">
+ <img class="lsp-bg-logo lsp-bg-logo-sub" src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="" decoding="async">
+</div>
+<nav class="navbar navbar-expand-lg mb-4"><div class="container">
+ <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="{% url 'beranda' %}">
+  <img src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="" width="28" height="28" style="object-fit:contain;border-radius:6px;background:rgba(255,255,255,.9);padding:2px">
+  <span>Portal Sertifikasi · LSP P2 BPVP Belitung</span>
+ </a>
+ {% if user.is_authenticated %}
+ <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+ <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center">
+  {% if peran == "asesi" %}
+   <li class="nav-item"><a class="nav-link" href="{% url 'asesi_beranda' %}">Beranda</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'asesi_profil' %}">Profil</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'asesi_dokumen' %}">Dokumen</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'aduan' %}">Banding/Keluhan</a></li>
+  {% elif peran == "asesor" %}
+   <li class="nav-item"><a class="nav-link" href="{% url 'asesor_beranda' %}">Penugasan</a></li>
+  {% else %}
+   <li class="nav-item"><a class="nav-link" href="{% url 'staf_beranda' %}">Verifikasi</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'jadwal_daftar' %}">Jadwal</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'laporan' %}">Laporan</a></li>
+   <li class="nav-item"><a class="nav-link" href="{% url 'aduan' %}">Banding/Keluhan</a></li>
+   {% if peran == "admin" or peran == "manajer" %}<li class="nav-item"><a class="nav-link" href="{% url 'kelola_muk' %}">MUK</a></li>{% endif %}
+   {% if peran == "admin" %}
+    <li class="nav-item dropdown">
+     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Master &amp; Akun</a>
+     <ul class="dropdown-menu dropdown-menu-end">
+      <li><a class="dropdown-item" href="{% url 'asesi_kelola' %}">Data Asesi</a></li>
+      <li><a class="dropdown-item" href="{% url 'asesor_akun' %}">Asesor Kompetensi</a></li>
+      <li><a class="dropdown-item" href="{% url 'tuk_daftar' %}">Daftar TUK</a></li>
+      <li><a class="dropdown-item" href="{% url 'staf_akun' %}">Akun Staf LSP</a></li>
+      <li><hr class="dropdown-divider"></li>
+      <li><a class="dropdown-item" href="/kelola/">Data master (/kelola/)</a></li>
+     </ul>
+    </li>
+   {% endif %}
+   <li class="nav-item"><a class="nav-link" href="{% url 'mfa_index' %}">Keamanan</a></li>
+  {% endif %}
+  <li class="nav-item"><span class="nav-link opacity-75 small" title="{{ user.email|default:user.username }}">{{ peran|capfirst }}</span></li>
+  <li class="nav-item"><form method="post" action="{% url 'account_logout' %}">{% csrf_token %}<button class="btn btn-sm btn-outline-light ms-lg-2">Keluar</button></form></li>
+ </ul></div>{% endif %}
+</div></nav>
+<main class="container pb-5">
+ {% for m in messages %}<div class="alert alert-{% if m.tags == 'error' %}danger{% else %}{{ m.tags|default:'info' }}{% endif %}">{{ m }}</div>{% endfor %}
+ {% block content %}{% endblock %}
+</main>
+<footer class="text-center sub pb-4"><span class="portal-foot">LSP P2 BPVP Belitung · Berlisensi BNSP · <a href="https://lsp.bpvpbelitung.my.id">lsp.bpvpbelitung.my.id</a></span></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>

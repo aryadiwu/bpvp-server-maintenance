@@ -1,0 +1,5 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Berhasil</title></head>
+<body style="font-family:sans-serif;padding:24px">Berhasil masuk. Membuka portal…
+<script>var tujuan = "{{ tujuan|escapejs }}";
+try { if (window.top !== window.self) { window.top.location.href = location.origin + tujuan; } else { location.replace(tujuan); } }
+catch (e) { location.replace(tujuan); }</script></body></html>

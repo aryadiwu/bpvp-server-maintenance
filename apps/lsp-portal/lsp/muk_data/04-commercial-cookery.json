@@ -1,0 +1,327 @@
+{
+ "skema": "Commercial Cookery",
+ "sumber": "APL-01: DOKUMEN MUK/Comercial Cookery/Commercial Cookery 2023.pdf; DOKUMEN MUK/Comercial Cookery/Commercial Cookery 2023.pdf (PDF)",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [
+  "I.55HDR00.151.2",
+  "I.55HDR00.011.2",
+  "I.55HDR00.067.2",
+  "I.55HDR00.032.2",
+  "I.55HDR00.038.2",
+  "I.55HDR00.153.2",
+  "I.55HDR00.037.2",
+  "I.55HDR00.069.2",
+  "I.55HDR00.184.2",
+  "I.55HDR00.190.2"
+ ],
+ "apl01": {
+  "judul": "Commercial Cookery",
+  "nomor": "",
+  "units": [],
+  "dasar": [
+   "Sertifikat pelatihan atau surat keterangan lulus pelatihan berbasis kompetensi pada kejuruan Commercial Cookery yang dikeluarkan oleh BLK dan BLK Binaannya, atau sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang Commercial Cookery berbasis kompetensi yang dikeluarkan oleh BLK dan BLK Binaannya."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Commercial Cookery",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.006.2",
+    "judul": "Melakukan komunikasi secara efektif melalui telepon",
+    "elemen": [
+     {
+      "judul": "Menjawab panggilan telepon masuk",
+      "kuk": []
+     },
+     {
+      "judul": "Membuat panggilan telepon",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.039.2",
+    "judul": "Menerima dan menyimpan persediaan",
+    "elemen": [
+     {
+      "judul": "Menerima persediaan makanan",
+      "kuk": []
+     },
+     {
+      "judul": "Menyimpan barang persediaan",
+      "kuk": []
+     },
+     {
+      "judul": "Merotasi dan menjaga persediaan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.040.2",
+    "judul": "Membersihkan lokasi/area dan peralatan dapur",
+    "elemen": [
+     {
+      "judul": "Membersihkan perlengkapan dan sanitasinya",
+      "kuk": []
+     },
+     {
+      "judul": "Membersihkan dan sanitasi lokasi",
+      "kuk": []
+     },
+     {
+      "judul": "Menangani limbah dan linen",
+      "kuk": []
+     },
+     {
+      "judul": "Mengadakan pelatihan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.041.2",
+    "judul": "Menggunakan metode dasar memasak",
+    "elemen": [
+     {
+      "judul": "Memilih dan menggunakan perlengkapan memasak",
+      "kuk": []
+     },
+     {
+      "judul": "Menerapkan metode dasar memasak",
+      "kuk": []
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil pelaksanaan kegiatan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.149.2",
+    "judul": "Melakukan kerja sama dengan kolega dan pelanggan",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi di tempat kerja",
+      "kuk": []
+     },
+     {
+      "judul": "Memberikan bantuan untuk tamu internal dan eksternal",
+      "kuk": []
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi personal",
+      "kuk": []
+     },
+     {
+      "judul": "Melakukan kerja dalam tim",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.150.2",
+    "judul": "Melakukan kerja dalam lingkungan sosial yang beragam",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi dengan pelanggan dan kolega dari latar belakang yang beragam",
+      "kuk": []
+     },
+     {
+      "judul": "Menangani kesalah pahaman antar budaya",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.053.2",
+    "judul": "Melaksanakan prosedur keselamatan makanan",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi bahaya dan resiko keselamatan makanan",
+      "kuk": []
+     },
+     {
+      "judul": "Mengidentifikasi point Control penting dalam sistem produksi makanan dengan menggunakan metode HACCP",
+      "kuk": []
+     },
+     {
+      "judul": "Melaksanakan rencana HACCP perusahaan",
+      "kuk": []
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil kegiatan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.070.2",
+    "judul": "Mengangkut dan menyimpan makanan dengan cara yang aman",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi pengangkutan makanan yang tepat",
+      "kuk": []
+     },
+     {
+      "judul": "Mengangkut makanan secara aman dan bersih",
+      "kuk": []
+     },
+     {
+      "judul": "Menyimpan makanan secara aman dan bersih",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.152.2",
+    "judul": "Mengembangkan pengetahuan tentang industri perhotelan",
+    "elemen": [
+     {
+      "judul": "Mencari informasi tentang industri perhotelan",
+      "kuk": []
+     },
+     {
+      "judul": "ningkatkan pengetahuan bidang industri perhotelan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.161.2",
+    "judul": "Mengikuti prosedur kebersihan di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Mengikuti prosedur kebersihan",
+      "kuk": []
+     },
+     {
+      "judul": "Mengidentifikasi dan mencegah resiko kebersihan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.163.2",
+    "judul": "Menyediakan pertolongan pertama",
+    "elemen": [
+     {
+      "judul": "Memilih dan menata peralatan",
+      "kuk": []
+     },
+     {
+      "judul": "Memberikan perawatan yang tepat",
+      "kuk": []
+     },
+     {
+      "judul": "Memonitor Situasi",
+      "kuk": []
+     },
+     {
+      "judul": "Menyiapkan laporan insiden",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.164.2",
+    "judul": "Melaksanakan prosedur administrasi",
+    "elemen": [
+     {
+      "judul": "Memproses dokumen – dokumen kantor",
+      "kuk": []
+     },
+     {
+      "judul": "Membuat draft korespondensi yang sederhana",
+      "kuk": []
+     },
+     {
+      "judul": "Menjaga sistem dokumen",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.185.2",
+    "judul": "Menerapkan proses kesehatan, keselamatan dan keamanan kerja",
+    "elemen": [
+     {
+      "judul": "Menyediakan informasi tentang kesehatan, keselamatan dan keamanan",
+      "kuk": []
+     },
+     {
+      "judul": "Melakukan koordinasi partisipasi staf dalam masalah kesehatan, keselamatan dan keamanan",
+      "kuk": []
+     },
+     {
+      "judul": "Melaksanakan dan memonitor prosedur untuk mengontrol bahaya dan resiko",
+      "kuk": []
+     },
+     {
+      "judul": "Melaksanakan dan memonitor pelatihan kesehatan, keselamatan dan keamanan",
+      "kuk": []
+     },
+     {
+      "judul": "Menjaga catatan kesehartan, keselamatan, dan keamanan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.211.2",
+    "judul": "Membaca instruksi dan diagram dalam konteks yang berkaitan",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi tujuan teks",
+      "kuk": []
+     },
+     {
+      "judul": "Menginterpretasikan diagram, grafik dan bagan",
+      "kuk": []
+     },
+     {
+      "judul": "Memahami pengarahan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.217.2",
+    "judul": "Berkomunikasi secara lisan dalam bahasa Inggris pada tingkat operasional dasar",
+    "elemen": [
+     {
+      "judul": "Berkomunikasi dengan pelanggan dan kolega mengenai hal-hal yang berkaitan dengan kegiatan dasar dan sehari-hari ditempat kerja serta kegiatan pelayanan pelanggan",
+      "kuk": []
+     },
+     {
+      "judul": "Berbicara melalui telepon",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.218.2",
+    "judul": "Melakukan tugas perlindungan anak yang relevan dengan industri pariwisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi masalah eksploitasi seksual anak oleh wisatawan",
+      "kuk": []
+     },
+     {
+      "judul": "Menjelaskan tindakan nasional regional dan international untuk mencegah eksploitasi seksual anak oleh wisatawan",
+      "kuk": []
+     },
+     {
+      "judul": "Menjelaskan tindakan yang bisa dilakukan di tempat kerja untuk melindungi anak dari eksploitasi seksual oleh wisatawan",
+      "kuk": []
+     }
+    ]
+   }
+  ]
+ }
+}

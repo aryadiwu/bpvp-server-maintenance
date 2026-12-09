@@ -1,0 +1,208 @@
+{
+ "skema": "Peracikan Minuman Kopi Dasar",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/19. Peracikan Minuman Kopi Dasar",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Peracikan Minuman Kopi Dasar",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.56MIN03.006.2",
+    "judul": "Menyiapkan Bahan Baku Minuman Berbahan Dasar Kopi",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.56MIN03.009.2",
+    "judul": "Menyiapkan Peralatan dan Perlengkapan Pembuatan Minuman Berbahan Dasar Kopi",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.56MIN03.012.2",
+    "judul": "Menyiapkan Area Pelayanan",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.56MIN03.015.1",
+    "judul": "Membuat Minuman Kopi Menggunakan Mesin",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.56MIN03.016.1",
+    "judul": "Membuat Minuman Kopi Menggunakan Peralatan Manual",
+    "standar": "SKKNI"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi Peracikan Minuman Kopi atau surat keterangan lulus pelatihan berbasis kompetensi Peracikan Minuman Kopi yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP",
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi atau sur keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Peracikan Minuman Kopi yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP"
+  ],
+  "administratif": [
+   "Copy KTP atau KK",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Peracikan Minuman Kopi Dasar",
+  "nomor": "SS.01.02/LSPBPVPBLTG/2025",
+  "units": [
+   {
+    "kode": "I.56MIN03.006.2",
+    "judul": "Menyiapkan Bahan Baku Minuman Berbahan Dasar Kopi",
+    "elemen": [
+     {
+      "judul": "Menyusun rencana kebutuhan bahan baku berbahan dasar kopi",
+      "kuk": [
+       "Permintaan harian penjualan minuman dihitung berdasarkan tren penjualan sebagai dasar penyusunan rencana kebutuhan bahan baku minuman berbahan dasar kopi",
+       "Aneka minuman berbahan dasar kopi harian yang menjadi pilihan pelanggan diidentifikasi berdasarkan jumlah permintaan tertinggi",
+       "Rencana kebutuhan bahan baku disiapkan berdasarkan Standar Opersional Prosedur (SOP) perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi jumlah, jenis, dan bahan pembuatan aneka minuman berbahan dasar kopi",
+      "kuk": [
+       "Jumlah dan jenis bahan baku minuman berbahan dasar kopi diidentifikasi sesuai SOP perusahaan",
+       "Bahan baku pembuatan aneka minuman berbahan dasar kopi diperiksa mutu dan kuantitas sesuai SOP perusahaan",
+       "Jumlah, jenis, dan kualitas bahan baku minuman berbahan dasar kopi didokumentasikan kedalam buku kendali mutu"
+      ]
+     },
+     {
+      "judul": "Menetapkan jumlah dan kebutuhan bahan baku yang akan digunakan dalam pembuatan minuman berbahan dasar kopi",
+      "kuk": [
+       "Jumlah dan jenis bahan baku minuman berbahan dasar kopi ditetapkan sesuai kebutuhan",
+       "Jumlah Bahan baku pembuatan minuman berbahan dasar kopi ditimbang berdasarkan instruksi kerja"
+      ]
+     },
+     {
+      "judul": "Mengontrol persediaan bahan baku pembuatan minuman berbahan dasar kopi",
+      "kuk": [
+       "Persediaan bahan baku minuman berbahan dasar kopi dikemas dalam wadah sesuai standar penyimpanan yang dianjurkan oleh perusahaan asal bahan",
+       "Pelabelan bahan baku minuman berbahan dasar kopi diperiksa kesesuaian jumlah, jenis, dan nama bahan baku sesuai standar penyimpanan",
+       "Bahan baku pembuatan minuman berbahan dasar kopi disimpan dan ditempatkan pada lokasi mudah dijangkau",
+       "Persediaan bahan baku pembuatan minuman berbahan dasar kopi diperiksa secara berkala sesuai prosedur periksa",
+       "Suhu ruang dan kelembaban ruang penyimpanan bahan baku minuman berbahan dasar kopi diperiksa sesuai standar normal untuk setiap bahan baku",
+       "Bahan baku pembuatan minuman berbahan dasar kopi yang masuk dan keluar diurutkan berdasarkan metode penyimpanan bahan baku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.56MIN03.009.2",
+    "judul": "Menyiapkan Peralatan dan Perlengkapan Pembuatan Minuman Berbahan Dasar Kopi",
+    "elemen": [
+     {
+      "judul": "Melakukan pemeriksaan peralatan dan perlengkapan pembuatan minuman berbahan dasar kopi",
+      "kuk": [
+       "Jenis peralatan dan perlengkapan yang telah disiapkan, diperiksa kelayakannya",
+       "Peralatan dan perlengkapan kerja diinventarisasi sesuai SOP perusahaan",
+       "Jenis peralatan dan perlengkapan didokumentasikan sesuai perusahaan"
+      ]
+     },
+     {
+      "judul": "Memelihara peralatan dan perlengkapan pembuatan minuman berbahan dasar kopi",
+      "kuk": [
+       "Peralatan dan perlengkapan dibersihkan sesuai kebutuhan dan standar kebersihan",
+       "Peralatan dan perlengkapan disimpan pada tempat yang aman sesuai SOP perusahaan",
+       "Perangkat listrik dan perangkat air dimatikan sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.56MIN03.012.2",
+    "judul": "Menyiapkan Area Pelayanan",
+    "elemen": [
+     {
+      "judul": "Melakukan pemeriksaan area pelayanan",
+      "kuk": [
+       "Area pelayanan diperiksa kesiapannya sesuai standar kebersihan dan kenyamanan sebelum melakukan pelayanan pelanggan",
+       "Alat dan bahan kebersihan diperiksa agar berfungsi dengan baik dan tersedia dengan cukup",
+       "Data dan kondisi area layanan disiapkan berdasarkan daftar periksa dan prosedur pemeriksaan sesuai Standar Operasional Prosedur (SOP) perusahaan"
+      ]
+     },
+     {
+      "judul": "Membersihkan area kerja pelayanan",
+      "kuk": [
+       "Area pelayanan dibersihkan dengan memperhatikan aspek keamanan dan kenyamanan bagi pelanggan",
+       "Fasilitas area layanan untuk menunjang keindahan dan kerapihan area layanan ditata dengan baik"
+      ]
+     },
+     {
+      "judul": "Mendokumentasikan kesiapan area pelayanan",
+      "kuk": [
+       "Hasil pemeriksaan area layanan didokumentasikan kedalam formulir laporan sesuai SOP perusahaan",
+       "Umpan balik terhadap survei kepuasan area layanan dianalisis sebagai dasar peningkatan layanan kepada pelanggan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.56MIN03.015.1",
+    "judul": "Membuat Minuman Kopi Menggunakan Mesin",
+    "elemen": [
+     {
+      "judul": "Menggunakan grinder/mesin penggiling kopi",
+      "kuk": [
+       "Mesin grinder dikalibrasi untuk menemukan tingkat kehalusan yang ideal sesuai Standar Operasional Prosedur (SOP) perusahaan",
+       "Kehalusan bubuk kopi diatur sesuai dengan kebutuhan dan jenis mesin yang digunakan",
+       "Jumlah jenis dan takaran bubuk kopi diatur sesuai SOP perusahaan"
+      ]
+     },
+     {
+      "judul": "Membuat minuman dasar kopi dengan menggunakan mesin",
+      "kuk": [
+       "Minuman basic espresso dibuat sesuai dengan teknik dan standar yang telah ditentukan berdasarkan peraturan perusahaan",
+       "Aneka minuman berbahan dasar kopi lainnya dibuat sesuai dengan SOP perusahaan"
+      ]
+     },
+     {
+      "judul": "Membuat aneka minuman berbahan dasar kopi dengan menggunakan mesin",
+      "kuk": [
+       "Mesin, peralatan, dan bahan yang digunakan sesuai dengan SOP perusahaan",
+       "Proses steaming milk dilakukan secara benar sesuai dengan jenis mesin dan SOP perusahaan",
+       "Minuman latte art dibuat sesuai dengan SOP perusahaan",
+       "Aneka minuman berbahan dasar kopi lainnya dibuat dan dikreasikan sesuai dengan SOP perusahaan",
+       "Daftar urut pesanan disiapkan untuk membuat aneka minuman berbahan kopi sesuai nomor urut pemesanan"
+      ]
+     },
+     {
+      "judul": "Menyajikan minuman berbahan dasar kopi dengan menggunakan mesin",
+      "kuk": [
+       "Minuman yang telah dibuat diperiksa kelayakannya",
+       "Minuman yang telah diperiksa disajikan berdasarkan SOP Perusahaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.56MIN03.016.1",
+    "judul": "Membuat Minuman Kopi Menggunakan Peralatan Manual",
+    "elemen": [
+     {
+      "judul": "Menggunakan grinder/mesin penggiling kopi manual",
+      "kuk": [
+       "Mesin grinder dibersihkan agar berfungsi dengan baik",
+       "Kehalusan bubuk kopi diatur sesuai dengan kebutuhan dan jenis peralatan manual yang digunakan",
+       "Jumlah jenis dan takaran bubuk kopi diatur sesuai Standar Operasional Prosedur (SOP) perusahaan"
+      ]
+     },
+     {
+      "judul": "Membuat aneka minuman kopi dengan peralatan manual",
+      "kuk": [
+       "Daftar urut pesanan disiapkan untuk membuat aneka minuman berbahan kopi sesuai nomor urut pemesanan",
+       "Aneka minuman kopi dibuat dengan menggunakan peralatan manual sesuai metode pembuatan kopi dengan mengikuti SOP perusahaan",
+       "Aneka minuman berbahan dasar kopi dengan peralatan manual dikreasikan sesuai dengan SOP perusahaan"
+      ]
+     },
+     {
+      "judul": "Menyajikan minuman berbahan dasar kopi dengan peralatan manual",
+      "kuk": [
+       "Minuman yang telah dibuat diperiksa kelayakannya",
+       "Minuman yang telah diperiksa disajikan berdasarkan SOP Perusahaan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

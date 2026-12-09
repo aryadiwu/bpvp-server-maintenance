@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block title %}Konfirmasi Pengajuan{% endblock %}{% block content %}
+<div class="card p-4 text-center mx-auto" style="max-width:560px"><h4>Konfirmasi dengan HP Anda</h4>
+<p class="sub">{{ p.jadwal.skema }} · {{ p.jadwal.mulai|date:"d F Y" }}</p>
+<ol class="text-start small"><li>Buka kamera HP Anda dan arahkan ke kode QR di bawah.</li>
+<li>Buka tautan yang muncul, periksa ulang ringkasan APL-01 & APL-02 Anda.</li>
+<li>Centang pernyataan lalu tekan <b>Konfirmasi</b>. Halaman ini akan berpindah otomatis.</li></ol>
+<div class="mx-auto my-2" style="width:260px">{{ svg|safe }}</div>
+<p class="small sub">Kode berlaku {{ menit }} menit. Sedang membuka portal dari HP? <a href="{{ url }}">Konfirmasi di perangkat ini</a>.</p>
+<div id="tunggu" class="small"><span class="spinner-border spinner-border-sm"></span> Menunggu konfirmasi dari HP…</div>
+<a class="small mt-3" href="{% url 'asesi_apl02' p.pk %}">Kembali ubah APL-02</a></div>
+<style>svg{width:100%;height:auto}</style>
+<script>setInterval(function(){fetch("{% url 'asesi_konfirmasi_status' p.pk %}",{credentials:"same-origin"}).then(function(r){return r.json()})
+.then(function(d){if(d.selesai){location.href="{% url 'asesi_beranda' %}"}})},3000);</script>
+{% endblock %}

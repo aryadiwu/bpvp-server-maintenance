@@ -1,0 +1,276 @@
+{
+ "skema": "Pelayanan dan Interpretasi Wisata Lokal",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/18. Pelayanan dan Interpretasi Wisata Lokal",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pelayanan dan Interpretasi Wisata Lokal",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.79JPR21.001.2",
+    "judul": "Menyusun Rencana Pemanduan Wisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan Kesiapan Informassi Pemanduan Wisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.004.2",
+    "judul": "Mengkomunikasikan Informasi dan Interpretasi Wisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.005.2",
+    "judul": "Memimpin Pemanduan dalam Perjalanan Wisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.018.2",
+    "judul": "Mengikuti Prosedur Keselamatan dan Keamanan dalam Perjalanan Wisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.026.2",
+    "judul": "Memberdayakan Media Sosial untuk Mempromosikan Jasa Pramuwisata",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   },
+   {
+    "kode": "N.79JPR21.028.1",
+    "judul": "Mengelola Aktivitas Wisata Minat Khusus",
+    "standar": "SKKNI Nomor 57 Tahun 2024"
+   }
+  ],
+  "dasar": [],
+  "administratif": []
+ },
+ "apl02": {
+  "judul": "Pelayanan dan Interpretasi Wisata Lokal",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.79JPR21.001.2",
+    "judul": "Menyusun Rencana Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi keunggulan berdasarkan jenis destinasi wisata",
+      "kuk": [
+       "Atraksi wisata dianalisis untuk menentukan informasi destinasi wisata yang sesuai dengan kebutuhan wisatawan",
+       "Aksesibilitas destinasi dipilih sesuai dengan jenis wisata yang ditawarkan",
+       "Sarana dan prasarana ditentukan sesuai dengan kebutuhan jenis wisata"
+      ]
+     },
+     {
+      "judul": "Mengorganisasikan jenis destinasi wisata pada perencanaan pemanduan",
+      "kuk": [
+       "Profil destinasi wisata diidentifikasi untuk menentukan keunggulan destinasi dalam pemanduan wisata",
+       "Ketepatan waktu kunjungan dibuat secara akurat termasuk potensi perubahan dalam perjalanan dan tujuan kunjungan",
+       "Rencana pemanduan dibuat sesuai dengan tujuan perjalanan wisata"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi profil wisatawan",
+      "kuk": [
+       "Latar belakang wisatawan dianalisis untuk penentuan jenis informasi pemanduan yang sesuai dengan tujuan wisata",
+       "Profil wisatawan ditentukan untuk kebutuhan pelaksanaan pemanduan wisata"
+      ]
+     },
+     {
+      "judul": "Menyiapkan perangkat perjalanan",
+      "kuk": [
+       "Perangkat perjalanana diidentifikasi berdasarkan kebutuhan wisatawan",
+       "Fungsi perangkat perjalanan wisata dipastikan sesuai dengan ketentuan",
+       "Perangkat perjalanan disiapkan untuk digunakan sebagai materi pemanduan"
+      ]
+     },
+     {
+      "judul": "Membuat rencana pemanduan wisata",
+      "kuk": [
+       "Kebutuhan khusus wisatawan dianalisis untuk keselarasan pada rencana perjalanan",
+       "Potensi kebutuhan permintaan khusus wisatawan disiapkan untuk memberikan pelayanan yang memuaskan wisatawan",
+       "Rincian perjalanan wisata dibuat berdasarkan tujuan wisata dan profil wisatawan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan Kesiapan Informasi Pemanduan Wisata",
+    "elemen": [
+     {
+      "judul": "Menyusun informasi umum destinasi wisata",
+      "kuk": [
+       "Informasi umum diidentifikasi berdasarkan karakteristik wisata",
+       "Informasi umum disusun sesuai dengan karakter wisatawan",
+       "Berbagai jenis informasi umum yang tersusun didokumentasikan sesuai dengan paket wisata"
+      ]
+     },
+     {
+      "judul": "Menyusun informasi lokal destinasi wisata",
+      "kuk": [
+       "Informasi lokal ditentukan sesuai dengan tujuan wisata",
+       "Informasi praktis wisata lokal dirancang untuk pilihan destinasi wisata",
+       "Informasi wisata lokal berdasarkan profil wisatawan disusun dalam berbagai paket wisata yang menarik",
+       "Informasi lokal terkait berbagai jenis wisata didokumentasikan untuk infomasi yang berkualitas"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.004.2",
+    "judul": "Mengomunikasikaninformasidaninterpretasiwisata",
+    "elemen": [
+     {
+      "judul": "Menyajikan informasi terkait dengan berbagai destinasi wisata",
+      "kuk": [
+       "Informasi yang mutakhir akurat, dan relevan disampaikan dengan materi kedalaman dan keluasan informasi sesuai dengan paket wisata yang tersusun",
+       "Teknik presentasi informasi materi wisata disampaikan secara atraktif dan edukatif untuk memudahkan pemahaman wisatawan",
+       "Peralatan dan perlengkapan untuk presentasi materi wisata digunakan secara tepat sesuai dengan karakteristik materi wisata dan profil wisatawan"
+      ]
+     },
+     {
+      "judul": "Melakukan intepretasi dalam pemanduan wisata",
+      "kuk": [
+       "Waktu persiapan dan materi interpretasi dialokasikan sesuai dengan target pemanduan di atraksi wisata",
+       "Pemahaman wisatawan dan kepekaannya terhadap sosial budaya dan lingkungan dikondisikan untuk keselarasan aktivitas interpretasi",
+       "Materi interpretasi yang atraktif dan edukatif disajikan sesuai dengan tujuan wisata",
+       "Interpretasi dilakukan dengan mengungkapkan makna pesan moral dan kesan akhir yang positif kepada wisatawan"
+      ]
+     },
+     {
+      "judul": "Melakukan interaksi dengan wisatawan untuk memastikan pemahaman materi informasi dan interpretasi",
+      "kuk": [
+       "Partisipasi wisatawan selama proses presentasi diatur sesuai dengan kenyamanan wisatawan",
+       "Pertanyaan wisatawan dijawab dengan benar dan profesional sesuai dengan kebutuhan informasi",
+       "Materi penutup presentasi dirangkum sesuai kebutuhan informasi dan interpretasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.005.2",
+    "judul": "Memimpinpemanduandalamperjalananwisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi rute perjalanan untuk pemanduan yang bertanggung jawab",
+      "kuk": [
+       "Rute pemanduan dan kegiatan wisata diidentifikasi sesuai denga ntujuan dan kondisi pemanduan",
+       "Peraturan dan adat istiadat kegiatan pemanduan dijelaskan sesuai dengan norma yang berlaku setempat",
+       "Petunjuk kerja memimpin pemanduan wisata yang efektif dijelaskan sesuai tujuan kegiatan"
+      ]
+     },
+     {
+      "judul": "Mengoordinasikan pergerakan dan aktivitas wisatawan dalam pemanduan wisata",
+      "kuk": [
+       "Peserta rombongan diarahkan sesuai pergerakan kegiatan yang telah ditentukan",
+       "Kepatuhan pada jadwal perjalanan diterapkan dengan pertimbangan waktu selama kegiatan",
+       "Saran dan informasi terkait perjalanan diberikan kepada wisatawan",
+       "Pergerakan dan kegiatan rombongan wisatawan diawasi sesuai dengan program pemanduan",
+       "Kegiatan yang direncakana untuk pemenuhan kebutuhan khusus dimodifikasi sesuai aktivitas wisatawan"
+      ]
+     },
+     {
+      "judul": "Memfasilitasi interaksi sesama wisatawan selama pemanduan wisata",
+      "kuk": [
+       "Pengenalan anggota grup perjalanan wisata satu sama lain dilakukan sesuai dengan prosedur",
+       "Penjelasan aturan umum yang berlaku selama perjalanan diinformasikan agar dapat diterapkan sesuai dengan ketentuan",
+       "Tujuan dan peluang berinteraksi yang didapatkan dengan berpartisipasi diinformasikan dalam pemanduan sesuai dengan ketentuan",
+       "Teknik untuk membangun dan mempertahankan kerja sama kelompok dilakukan dalam perjalanan",
+       "Penyeimbangan kebutuhan kelompok dan kebutuhan individu dilakukan sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.018.2",
+    "judul": "MengikutiProsedurKeselamatan,Kesehatan,danKeamanandalamPerjalanan",
+    "elemen": [
+     {
+      "judul": "Memberikan informasi tentang prosedur keselamatan dan kesehatan melalui komunikasi yang sesuai di tempat kerja",
+      "kuk": [
+       "Informasi keselamatan, kesehtan, dan keamanan pemanduan wisata dijelaskan sesuai kebutuhan pemanduan wisata",
+       "Sumber informasi keselamatan, kesehatan, dan keamanan kerja diakses untuk penerapan dalam pemanduan wisata"
+      ]
+     },
+     {
+      "judul": "Menerapkan prinsip keselamatan, kesehatan, dan keamanan untuk mengendalikan bahaya dan risiko kerja pramuwisata",
+      "kuk": [
+       "Bahaya dan risiko di tempat kerja secara cepat diidentifikasi untuk penanganan lanjut",
+       "Pengendalian risiko keselamatan, kesehatan dan keamanan dilakukan sesuai ketentuan keselamatan kerja pramuwisata",
+       "Kebutuhan pelatihan keselamatan, kesehatan, dan keamanan dirancang untuk peningkatan layanan kerja pramuwisata"
+      ]
+     },
+     {
+      "judul": "Memeilhara catatan keselamatan dan kesehatan di tempat kerja pramuwisata",
+      "kuk": [
+       "Riwayat catatan kesehatan yang terekam secara akurat dilangkapi sesuai dengan persyaratan keselamatan, kesehatan dan keamanan",
+       "Informasi data rekam kerja dikumpulkan untuk kelangsungan kualitas layanan keselamatan, kesehatan, dan keamanan di lingkungan pemanduan wisata"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.026.2",
+    "judul": "Memberdayakanmediasosialuntukmempromosikanjasapramuwisata",
+    "elemen": [
+     {
+      "judul": "Menyiapkan hal-hal yang dibutuhkan untuk menggunakan media sosial",
+      "kuk": [
+       "Persyaratan kebijakan serta prosedur media sosial organisasi ditinjau berdasarkan tujuan dan manfaatnya",
+       "Penlitian terhadap berbagai platform media digital serta analisis perbandingan jumlah akun, fungsi, dan jangkauan pengunjung dilakukan berdasarkan segmen pasar",
+       "Informasi dan konten dari sumber internal ataupun eksternal mengenai platform media sosial didapatkan melalui berbagai sumber terkait dengan target pengunjung nilai-nilai budaya, merek, dan persyaratan media sosial dalam pemanduan",
+       "Kalender media sosial dibuat untuk menyelaraskan kegiatan pemanduan"
+      ]
+     },
+     {
+      "judul": "Menggunakan media sosial untuk meningkatkan keterlibatan pelanggan",
+      "kuk": [
+       "Peluang-peluang untuk mendapatkan konten dari pengguna media sosial digunakan sesuai dengan kebutuhan wisata",
+       "Respon atas informasi yang relevan diberikan kepada pelanggan pada waktu yang tepat untuk mengarahkan mereka",
+       "Potensi kehancuran merek ditentukan untuk jenis tindakan pencegahan secapat mungkin",
+       "Keluhan dan masalah pelanggan ditindaklanjuti berdasarkan kebijakan dan prosedur media sosial"
+      ]
+     },
+     {
+      "judul": "Mempromosikan produk dan pelayanan kepada pelanggan di media sosial",
+      "kuk": [
+       "Konten untuk promosi produk dan pelayanan di media sosial dibuat berdasarkan peluang yang ada untuk tayangan presentasi",
+       "Parameter operasi/proses untuk pengadukan/pencampuran dimasukkan memenuhi persyaratan produksi"
+      ]
+     },
+     {
+      "judul": "Meninjau penggunaan media sosial",
+      "kuk": [
+       "Aktivitas media sosial diidentifikasi dengan perangkat monitoring yang tepat",
+       "Peluang dalam meningkatkan kepuasan pelanggan dirancang untuk diterusakan ke pelanggan",
+       "Laporan efektivitas penggunaan media sosial dan rutinitas pembaharuan tampilan gaya media sosial dibuat kepada personel yang relevan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.028.1",
+    "judul": "MengelolaAktivitasWisataMinatKhusus",
+    "elemen": [
+     {
+      "judul": "Mengkondisikan wisatawan tentang program minat khusus yang dipilih",
+      "kuk": [
+       "Kerja sama dengan pramuwisata lokal dilakukan sesuai dengan peraturan dan norma daerah setempat",
+       "Kesiapan perlengkapan wisata, kondisi faktual tentang cuaca, dan medan destinasi dijelaskan kepada wisatawan sebagai informasi pra-kegiatan",
+       "Berbagai jenis hewan dan tumbuhan berbahaya diantisipasi agar tidak membahayakan semua personel dalam kegiatan wisata"
+      ]
+     },
+     {
+      "judul": "Memastikan kegiatan wisata minat khusus berjalan sesuai prosedur",
+      "kuk": [
+       "Rute dan waktu kunjungan ditentukan sesuai dengan buku panduan perjalanan",
+       "Paerubahan kegiatan yang terjadi berdasarkan kesepakan diproses sesuai prosedur"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

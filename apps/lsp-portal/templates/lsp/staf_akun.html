@@ -1,0 +1,37 @@
+{% extends "base.html" %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <div>
+  <h4 class="mb-0">Kelola Akun Staf LSP</h4>
+  <p class="sub mb-0">Akun Admin LSP, Manajer Sertifikasi, dan Pimpinan LSP.</p>
+ </div>
+ <a class="btn btn-sm btn-lsp" href="{% url 'staf_akun_buat' %}">+ Tambah Akun Staf</a>
+</div>
+
+<div class="card p-3">
+ <div class="table-responsive">
+  <table class="table table-sm align-middle mb-0">
+   <tr><th>Username</th><th>Nama Lengkap</th><th>Email</th><th>Peran</th><th>No. Reg</th><th>Status</th><th class="text-end">Aksi</th></tr>
+   {% for u, peran_u in baris %}
+   <tr>
+    <td><b>{{ u.username }}</b></td>
+    <td>{{ u.get_full_name|default:"—" }}</td>
+    <td class="small">{{ u.email|default:"—" }}</td>
+    <td>
+     <span class="badge {% if peran_u == 'admin' %}bg-primary{% elif peran_u == 'manajer' %}bg-info text-dark{% else %}bg-secondary{% endif %}">{{ peran_u|capfirst }}</span>
+    </td>
+    <td class="small">{% if u.petugas %}{{ u.petugas.no_reg|default:"—" }}{% else %}—{% endif %}</td>
+    <td>
+     {% if u.is_active %}<span class="badge bg-success">Aktif</span>{% else %}<span class="badge bg-danger">Nonaktif</span>{% endif %}
+    </td>
+    <td class="text-end text-nowrap">
+     <a class="btn btn-sm btn-outline-primary" href="{% url 'staf_akun_ubah' u.pk %}">Ubah</a>
+     <form method="post" action="{% url 'staf_akun_hapus' u.pk %}" class="d-inline" onsubmit="return confirm('Yakin hapus/cabut akses staf akun {{ u.username|escapejs }}?')">
+      {% csrf_token %}<button class="btn btn-sm btn-outline-danger">Hapus</button>
+     </form>
+    </td>
+   </tr>
+   {% empty %}<tr><td colspan="7" class="sub">Belum ada akun staf.</td></tr>{% endfor %}
+  </table>
+ </div>
+</div>
+{% endblock %}

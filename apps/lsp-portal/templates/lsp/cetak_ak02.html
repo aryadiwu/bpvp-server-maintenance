@@ -1,0 +1,52 @@
+{% extends "lsp/_cetak_base.html" %}{% block title %}FR.AK.02{% endblock %}{% block isi %}
+<h1>FR.AK.02. REKAMAN ASESMEN KOMPETENSI</h1>
+<table>
+ <tr><td class="w-l">Skema Sertifikasi ({{ sk.jenis }})</td><td class="w-t">:</td><td><b>{{ sk.nama }}</b>{% if sk.nomor %} ({{ sk.nomor }}){% endif %}</td></tr>
+ <tr><td>TUK</td><td>:</td><td>{% if tuk_ak01 %}{{ tuk_ak01 }}{% else %}Sewaktu / Tempat Kerja / Mandiri{% endif %}</td></tr>
+ <tr><td>Nama Asesor</td><td>:</td><td>{% if p.asesor %}{{ p.asesor }}{% if p.asesor.no_met %} ({{ p.asesor.no_met }}){% endif %}{% else %}—{% endif %}</td></tr>
+ <tr><td>Nama Asesi</td><td>:</td><td>{{ a.nama_lengkap }}</td></tr>
+ <tr><td>Tanggal Asesmen</td><td>:</td><td>{{ p.tanggal_asesmen|default:p.jadwal.mulai|date:"d F Y" }}</td></tr>
+</table>
+<p style="font-size:9pt;margin:6px 0">Beri tanda centang (☑) pada kolom bukti/metode yang digunakan dalam asesmen tiap unit kompetensi.</p>
+<table>
+ <thead>
+  <tr>
+   <th style="width:4%">No</th>
+   <th style="width:36%">Unit Kompetensi</th>
+   <th class="c" style="width:8%">Obs.</th>
+   <th class="c" style="width:8%">Porto.</th>
+   <th class="c" style="width:8%">Produk</th>
+   <th class="c" style="width:8%">Tulis</th>
+   <th class="c" style="width:8%">Lisan</th>
+   <th class="c" style="width:8%">Waw.</th>
+   <th class="c" style="width:12%">Hasil</th>
+  </tr>
+ </thead>
+ <tbody>
+  {% for u, au in unit_asesmen %}
+  <tr>
+   <td class="c">{{ forloop.counter }}</td>
+   <td><b>{{ u.kode }}</b><br>{{ u.judul }}{% if au and au.catatan %}<br><span class="ttd">Catatan: {{ au.catatan }}</span>{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "observasi" %}☑{% else %}☐{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "portofolio" %}☑{% else %}☐{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "produk" %}☑{% else %}☐{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "tulis" %}☑{% else %}☐{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "lisan" %}☑{% else %}☐{% endif %}</td>
+   <td class="c box">{% if au and au.metode == "wawancara" %}☑{% else %}☐{% endif %}</td>
+   <td class="c"><b>{% if au %}{{ au.get_hasil_display }}{% else %}—{% endif %}</b></td>
+  </tr>
+  {% endfor %}
+ </tbody>
+</table>
+<table>
+ <tr><td class="w-l">Rekomendasi Hasil Asesmen</td><td class="w-t">:</td><td><b>{% if p.rekomendasi_akhir == "K" %}Kompeten{% elif p.rekomendasi_akhir == "BK" %}Belum Kompeten{% else %}Menunggu asesmen{% endif %}</b></td></tr>
+ <tr><td>Tindak lanjut / Umpan balik</td><td>:</td><td>{{ p.umpan_balik|default:"—" }}</td></tr>
+ <tr><td>Pernyataan Asesor</td><td>:</td><td>{% if p.pernyataan_asesor %}☑ {% endif %}Asesmen dilaksanakan sesuai prinsip Valid, Reliabel, Fleksibel, dan Adil (VRFF) serta aturan bukti.</td></tr>
+</table>
+<table>
+ <tr>
+  <td style="width:50%"><b>Tanda tangan Asesi :</b><div class="ttd" style="margin-top:4px">{{ a.nama_lengkap }}<br>Tanggal : {{ p.tanggal_asesmen|default:p.jadwal.mulai|date:"d F Y" }}</div></td>
+  <td style="width:50%"><b>Tanda tangan Asesor :</b><div class="ttd" style="margin-top:4px">{% if p.pernyataan_asesor %}Disetujui elektronik oleh {{ p.asesor }}<br>Tanggal : {{ p.pernyataan_asesor|date:"d F Y H:i" }} WIB{% else %}……………………………{% endif %}</div></td>
+ </tr>
+</table>
+{% endblock %}

@@ -1,0 +1,411 @@
+{
+ "skema": "Pengolahan Ikan",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/27. Pengolahan Ikan",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "PENGOLAHAN IKAN",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "THP.OO01.014.01",
+    "judul": "Menerapkan Sistem dan Prosedur Keselamatan dan Kesehatan K3",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.HD02.029.01",
+    "judul": "Memilah dan membersihkan",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.MX02.038.01",
+    "judul": "Mempersiapkan Campuran Dasar",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.MX02.039.01",
+    "judul": "Mencampur Bahan Basah/Semi Basah",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.MX02.040.01",
+    "judul": "Mencampur Bahan Kering",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.MX02.041.01",
+    "judul": "Memilih Bahan, Cara dan Peralatan Pencampuran",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.PK02.046.01",
+    "judul": "Mengoperasikan Proses Pengemasan",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.ZR02.059.01",
+    "judul": "Melakukan Proses Pemotongan",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.ZR02.062.01",
+    "judul": "Melakukan Proses Penggilingan",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   },
+   {
+    "kode": "THP.BS02.076.01",
+    "judul": "Mengoperasikan Proses Produk",
+    "standar": "SKKNI – No. 45 Tahun 2009"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan Pengolahan Ikan berbasis kompetensi atau surat keterangan lulus pelatihan yang diterbitkan oleh BPVP / Binaanya, atau;",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Pengolahan Ikan berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "PENGOLAHAN IKAN",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "THP.OO01.014.01",
+    "judul": "Menerapkan Sistem dan Prosedur Keselamatan dan Kesehatan (K3)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi, mengendalikan dan melaporkan adanya bahaya di tempat kerja",
+      "kuk": [
+       "Tempat kerja secara rutin diperiksa untuk mencegah adanya bahaya sebelum dan selama pekerjaan",
+       "Bahaya dan performa yang tidak diharapkan dikenali dan tindakan korektif diambil dalam tingkatan tanggung jawab",
+       "Bahaya K3 mauapun kejadian-kejadian tertentu dilaporkan kepada petugas sesuai dengan aturan di tempat kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pekerjaan dengan aman",
+      "kuk": [
+       "Pakaian pelindung pribadi dipilih dan digunakan",
+       "Peralatan pengaman pribadi digunakan",
+       "Prosedur tempat kerja untuk pengendalian resiko diikuti selama menyelesaikan pekerjaan"
+      ]
+     },
+     {
+      "judul": "Mengikuti prosedur keadaan darurat",
+      "kuk": [
+       "Keadaan darurat dikenali dan dilaporkan menurut sistem pelaporan di tempat kerja",
+       "Prosedur keadaan darurat diikuti sebagaimana sesuai dengan sifat alami yang keadaan darurat dan berdasarkan pada prosedur tempa kerja",
+       "Prosedur di tempat kerja yang berhubungan dengan kecelakaan, api, serta keadaan darurat yang sesuai dengan bertanggung jawab diikuti"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.HD02.029.01",
+    "judul": "Memilah dan Membersihkan",
+    "elemen": [
+     {
+      "judul": "Memilah bahan (komoditas)",
+      "kuk": [
+       "Perlengkapan diperlukan seperti alat timbang, format laporan, alat tulis, dll, tersedia",
+       "Tersedia modul/buku identifikasi/panduan/ prosedur yang diperlukan",
+       "Fasilitas kerja tersedia dan siap dipakai",
+       "Bahan/komoditas pertanian dipilah sesuai karakteristiknya"
+      ]
+     },
+     {
+      "judul": "Membersihkan",
+      "kuk": [
+       "Peralatan dan fasilitas untuk jenis kegiatan pembersihan khusus bahan/komoditas yang ditangani tersedia dan siap digunakan",
+       "Prosedur kerja tersedia dan juga bahan pembersih terkait cukup memadai dalam arti jumlah dan spesifikasinya",
+       "Bahan/komoditas pertanian dibersihkan sesuai prosedur di tempat kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.ZR02.059.01",
+    "judul": "Melakukan Proses Pemotongan",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan peralatan dan proses pemotongan",
+      "kuk": [
+       "Komoditas yang akan dipotong disiapkan",
+       "Status serta persyaratan pembersihan dan pemeliharaan dikenali dan dipastikan",
+       "Komponen mesin dan komponen lain yang terkait dicocokkan dan disesuaikan untuk memenuhi kebutuhan operasi",
+       "Parameter proses dan operasi dimasukkan seperti yang diperlukan untuk memenuhi persyaratan keselamatan dan produksi",
+       "Kinerja peralatan diperiksa dan disesuaikan sebagaimana diperlukan",
+       "Komoditas yang akan dipotong telah disiapkan",
+       "Status serta persyaratan pembersihan dan pemeliharaan dikenali dan dipastikan",
+       "Komponen mesin dan komponen lain yang terkait dicocokkan dan disesuaikan untuk memenuhi kebutuhan operasi",
+       "Parameter proses dan operasi dimasukkan seperti yang diperlukan untuk memenuhi persyaratan keselamatan dan produksi",
+       "Kinerja peralatan diperiksa dan disesuaikan sebagaimana diperlukan"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses pemotongan",
+      "kuk": [
+       "Proses dimulai dan dioperasikan menurut prosedur tempat kerja",
+       "Peralatan dipantau untuk mengidentifikasi adanya variasi pada kondisi-kondisi operasi",
+       "Proses dipantau untuk memastikan telah terpenuhinya spesifikasi",
+       "Produk hasil proses yang tidak memenuhi spesifikasi dikenali, diperbaiki dan/atau dilaporkan untuk mempertahankan proses agar sesuai spesifikasi",
+       "Tempat kerja dirawat sesuai dengan standar pemeliharaan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Menghentikan proses pemotongan",
+      "kuk": [
+       "Prosedur penghentian peralatan yang sesuai telah diidentifikasi",
+       "Proses dihentikan berdasarkan prosedur di tempat kerja",
+       "Kebutuhan pemeliharaan dikenali dan dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.ZR02.062.01",
+    "judul": "Melakukan Proses Penggilingan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan peralatan dan proses penggilingan",
+      "kuk": [
+       "Bahan yang akan dicacah dikenali dan disiapkan",
+       "Status dan persyaratan kebersihan dikenali dan dipastikan",
+       "Komponen peralatan terkait dicocokkan dan disesuaikan memenuhi kebutuhan operasi",
+       "Parameter proses dan operasi dimasukkan memenuhi persyaratan keselamatan dan produksi",
+       "Kinerja peralatan diperiksa dan disesuaikan sebagaimana diperlukan"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memonitor proses penggilingan",
+      "kuk": [
+       "Proses dimulai dan dioperasikan menurut prosedur tempat kerja",
+       "Peralatan dipantau untuk mengidentifikasi adanya variasi pada kondisi-kondisi operasi",
+       "Proses dipantau untuk memastikan telah terpenuhinya spesifikasi",
+       "Produk hasil proses yang tidak memenuhi spesifikasi dikenali, diperbaiki dan/atau dilaporkan untuk mempertahankan proses agar sesuai spesifikasi",
+       "Tempat kerja dirawat sesuai dengan standar pemeliharaan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Menghentikan proses penggilingan",
+      "kuk": [
+       "Prosedur penghentian peralatan yang sesuai telah dikenali",
+       "Proses dihentikan berdasar prosedur di tempat",
+       "Kebutuhan pemeliharaan dikenali dan dilaporkan sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.MX02.041.01",
+    "judul": "Memilih Bahan, Cara dan Peralatan Pencampuran",
+    "elemen": [
+     {
+      "judul": "Memilih dan menentukan cara pencampuran",
+      "kuk": [
+       "Jenis/komponen bahan yang akan dicampur dikenali",
+       "Berbagai cara pencampuran, basah maupun kering dikenali",
+       "Berbagai pertimbangan teknis dan finansial diperhitungkan",
+       "Pilihan cara pencampuran ditetapkan"
+      ]
+     },
+     {
+      "judul": "Memilih peralatan/perlengkapan proses pengadukan/ pencampuran",
+      "kuk": [
+       "Bahan campuran dan cara pencampuran dipelajari secara rinci",
+       "Jenis dan jumlah produk akhir pencampuran ditetapkan",
+       "Jenis peralatan/perlengkapan dan kapasitas masing-masing ditetapkan",
+       "Peralatan/perlengkapan dipastikan tersedia"
+      ]
+     },
+     {
+      "judul": "Memeriksa dan menyiapkan peralatan/perlengkapan",
+      "kuk": [
+       "Peralatan diperiksa, dibersihkan dan disetel sehingga siap digunakan",
+       "Parameter operasi/proses untuk pengadukan/pencampuran dimasukkan memenuhi persyaratan produksi",
+       "Pengecekan/pemeriksaan awal (start-up) dilakukan untuk memastikan kinerja dan kesiapan peralatan untuk dioperasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.MX02.038.01",
+    "judul": "Mempersiapkan Campuran Dasar",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan untuk pengadukan/pencampuran",
+      "kuk": [
+       "Bahan dipastikan tersedia dan siap digunakan memenuhi persyaratan produksi",
+       "Persyaratan pembersihan dan statusnya dikenali dan dipastikan",
+       "Parameter operasi/proses untuk pengaduk-an/pencampuran dimasukkan seperti yang diminta untuk memenuhi persyaratan produksi",
+       "Kinerja peralatan diperiksa dan disesuaikan seperti yang dituntut",
+       "Pengecekan pra-mulai dilaksanakan seperti yang dipersyaratkan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses pengadukan/ pencampuran",
+      "kuk": [
+       "Bahan campuran dikirimkan ke mesin dengan jumlah masing-masing sesuai untuk memenuhi spesifikasi resep",
+       "Proses pengadukan / pencampuran dimulai dan dioperasikan sesuai dengan prosedur tempat kerja",
+       "Peralatan dipantau untuk mengenali variasi/penyimpangan selama operasi",
+       "Variasi pada operasi peralatan dikenali dan persyaratan perawatan dilaporkan sesuai dengan persyaratan pelaporan tempat kerja",
+       "Proses pencampuran dipantau untuk memastikan bahwa spesifikasi dipenuhi",
+       "Keluaran produk/proses yang di luar atau menyimpang dari spesifikasi dikenali, dibetulkan, dan/atau dilaporkan untuk menjaga proses tetap pada spesifikasi",
+       "Tempat kerja memenuhi standar pemeliharaan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Penghentian proses pengadukan/pencampuran",
+      "kuk": [
+       "Prosedur penghentian proses dikenali",
+       "Proses dihentikan sesuai dengan prosedur tempat kerja",
+       "Persyaratan perawatan dikenali dan dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.MX02.039.01",
+    "judul": "Mencampur Bahan Basah/Semi Basah",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan untuk pengadukan/pencampuran",
+      "kuk": [
+       "Bahan dipastikan tersedia dan siap digunakan memenuhi persyaratan produksi",
+       "Jenis dan spesifikasi peralatan dikenali dan disiapkan sesuai jumlah dan kapasitas",
+       "Persyaratan pembersihan dan statusnya dikenali dan dipastikan",
+       "Parameter operasi/proses pengadukan/ pencampuran dimasukkan seperti diminta untuk memenuhi persyaratan produksi",
+       "Pengecekan pra-mulai dilaksanakan seperti yang dipersyaratkan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses pengadukan/ pencampuran",
+      "kuk": [
+       "Bahan campuran dibawa ke tempat pencampuran dengan takaran masingmasing memenuhi spesifikasi resep",
+       "Proses pengadukan/pencampuran dimulai dan dioperasikan sesuai dengan prosedur",
+       "Peralatan dipantau untuk mengenali variasi/penyimpangan selama operasi",
+       "Variasi pada operasi peralatan dikenali dan persyaratan perawatan dilaporkan sesuai dengan persyaratan pelaporan tempat kerja",
+       "Proses pencampuran dipantau untuk memastikan bahwa spesifikasi dipenuhi",
+       "Keluaran produk yang menyimpang dari spesifikasi dikenali, dibetulkan, dan/atau dilaporkan untuk menjaga proses tetap pada spesifikasi"
+      ]
+     },
+     {
+      "judul": "Penghentian proses pengadukan/pencampuran",
+      "kuk": [
+       "Prosedur penghentian proses dikenali",
+       "Proses dihentikan sesuai prosedur",
+       "Persyaratan perawatan peralatan dikenali dan dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.MX02.040.01",
+    "judul": "Mencampur Bahan Kering",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan untuk pengadukan/pencampuran",
+      "kuk": [
+       "Bahan dipastikan tersedia dan siap digunakan memenuhi persyaratan produksi",
+       "Persyaratan pembersihan dan statusnya dikenali dan dipastikan",
+       "Parameter operasi/proses untuk pengadukan/pencampuran dimasukkan seperti yang diminta untuk memenuhi persyaratan produksi",
+       "Kinerja peralatan diperiksa dan disesuaikan seperti yang dituntut"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses pengadukan/pencampuran",
+      "kuk": [
+       "Bahan campuran dikirimkan ke tempat pencampuran dengan takaran masingmasing memenuhi spesifikasi resep",
+       "Proses pengadukan/pencampuran dimulai dan dioperasikan sesuai dengan prosedur tempat kerja",
+       "Proses pencampuran dipantau untuk memastikan bahwa spesifikasi dipenuhi",
+       "Keluaran produk/proses yang di luar atau menyimpang dari spesifikasi dikenali, dibetulkan, dan/atau dilaporkan untuk menjaga proses tetap pada spesifikasi",
+       "Tempat kerja yang sesuai standar pemeliharaan tempat kerja dipenuhi"
+      ]
+     },
+     {
+      "judul": "Penghentian proses pengadukan/pencampuran",
+      "kuk": [
+       "Prosedur penghentian proses dikenali",
+       "Proses dihentikan sesuai dengan prosedur tempat kerja",
+       "Persyaratan perawatan peralatan dikenali dan dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.BS02.076.01",
+    "judul": "Mengoperasikan Proses Produksi",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perlengkapan/ peralatan dan teknik proses untuk kegiatan operasi",
+      "kuk": [
+       "Bahan dipastikan dan tersedia untuk memenuhi kegiatan operasi",
+       "Persyaratan kebersihan dan perawatan serta status semua bahan/perlatan yang akan digunakan dikenali dan ditentukan",
+       "Komponen atau bagian mesin dan perlengkapannya dipasang dan disesuaikan memenuhi persyaratan operasi",
+       "Parameter proses/operasi ditentukan memenuhi persyaratan produksi dan keselamatan/keamanan",
+       "Kinerja peralatan diperiksa dan disesuaikan seperti yang diminta",
+       "Pengecekan awal dilakukan sesuai dengan persyaratan tempat kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses produksi",
+      "kuk": [
+       "Proses dimulai dan dioperasikan sesuai dengan prosedur tempat kerja",
+       "Peralatan dipantau untuk mengidentifikasi penyimpanan/variasi kondisi operasi",
+       "Penyimpangan/variasi peralatan dikenali dan dilaporkan sesuai dengan persyaratan tempat kerja",
+       "Proses dipantau untuk memastikan spesifikasi dicapai",
+       "Ketidaksesuaian spesifikasi atas produk/ keluaran proses dikenali, diperbaiki dan/ atau dilaporakan untuk menjaga proses tetap pada spesifikasi",
+       "Tempat kerja memenuhi standar pemeliharaan tempat kerja",
+       "Cacatan tempat kerja dijaga agar tetap"
+      ]
+     },
+     {
+      "judul": "Mentup/ memberhentikan proses produksi",
+      "kuk": [
+       "Prosedur menghentikan proses dikenali",
+       "Proses dihentikan menurut prosedur tempat kerja",
+       "Persyaratan perawatan dikenali dan dilaporkan sesuai dengan persyaratan pelaporan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "THP.PK02.046.01",
+    "judul": "Mengoperasikan Proses Pengemasan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perlengkapan dan proses untuk operasi",
+      "kuk": [
+       "Komponen kemasan, bahan dan barang lain yang akan dikemas telah dipastikan dan siap dioperasikan",
+       "Kebersihan, persyaratan perawatan dan status peralatan dikenal",
+       "Komponen peralatan dipasang dan sesuai dengan persyaratan operasi",
+       "Parameter operasi dimasukkan untuk memenuhi persyaratan keamanan dan produksi",
+       "Bahan, produk dan komponen lain disiapkan memenuhi persyaratan pengemasan",
+       "Kinerja perlengkapan dicek dan disesuaikan seperti yang disyaratkan"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan dan memantau proses",
+      "kuk": [
+       "Proses dimulai dan dioperasikan sesuai dengan prosedur tempat kerja",
+       "Perlengkapan dipantau untuk mengenali variasi kondisi operasi",
+       "Variasi pengoperasian perlengkapan dikenali dan persyaratan perawatan dilaporkan sesuai dengan persyaratan laporan tempat kerja",
+       "Proses dipantau untuk meyakinkan bahwa spesifikasi dipenuhi",
+       "Spesifikasi hasil proses dikenali dan dilaporkan untuk menjaga proses masih dalam spesifikasi",
+       "Standar pemeliharaan tempat kerja dipenuhi"
+      ]
+     },
+     {
+      "judul": "Menghentikan pengemasan",
+      "kuk": [
+       "Prosedur penghentian dikenali",
+       "Proses dihentikan sesuai dengan prosedur",
+       "Persyaratan perawatan dikenali dan dilaporkan sesuai persyaratan tempat kerja"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

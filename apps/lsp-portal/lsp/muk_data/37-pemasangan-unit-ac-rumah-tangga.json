@@ -1,0 +1,224 @@
+{
+ "skema": "Pemasangan Unit AC Rumah Tangga",
+ "sumber": "Google Drive MUK PEMASANGAN UNIT AC RUMAH TANGGA.rar",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "PEMASANGAN UNIT AC RUMAH TANGGA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3-LH)",
+    "standar": "SKKNI No 41 th 2019"
+   },
+   {
+    "kode": "F.43RAC01.006.1",
+    "judul": "Merangkai sistem kelistrikan sederhana",
+    "standar": "SKKNI No 41 th 2019"
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan Alat Ukur Refrigerasi dan Tata Udara",
+    "standar": "SKKNI No 41 th 2019"
+   },
+   {
+    "kode": "F.43RAC01.010.1",
+    "judul": "Memeriksa Kebocoran refrigeran",
+    "standar": "SKKNI No 41 th 2019"
+   },
+   {
+    "kode": "F.43RAC01.013.1",
+    "judul": "Melakukan proses pengisian refrigeran",
+    "standar": "SKKNI No 41 th 2019"
+   },
+   {
+    "kode": "F.43RAC01.021.1",
+    "judul": "Memasang Unit Tata Udara Rumah Tangga / Residential",
+    "standar": "SKKNI No 41 th 2019"
+   }
+  ],
+  "dasar": [
+   "Fotocopy sertifikat pelatihan berbasis kompetensi pada Pemasangan unit AC Rumah Tangga yang dilakukan oleh BPVP dan BLK / LPK Binaan BPVP",
+   "Surat keterangan telah lulus pelatihan yang dikeluarkan oleh BPVP atau BPVP Binaannya, atau",
+   "Foto copy sertifikat pelatihan Upskilling/Reskilling bidang Pemasangan unit AC Rumah Tangga berbasis kompetensi yang dikeluarkan oleh BPVP atau BPVP Binaannya"
+  ],
+  "administratif": [
+   "Fotokopi kartu tanda penduduk",
+   "Foto berlatar merah ukuran 3 x 4 sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pemasangan Unit AC Rumah Tangga",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3-LH)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi potensi dan risiko di",
+      "kuk": [
+       "tempat kerja",
+       "Potensi bahaya yang terdapat dalam pekerjaan di bidang refrigeration & air conditioning diidentifikasi"
+      ]
+     },
+     {
+      "judul": "Mengendalikan bahaya dan risiko di tempat kerja",
+      "kuk": [
+       "alat pelindung diri digunakan alat penanganan bahaya digunakan",
+       "Kebersihan lingkungan diterapkan",
+       "Ketentuan pencegahan pencemaran Lingkungan diterapkan"
+      ]
+     },
+     {
+      "judul": "Melaporkan pelaksanaan K3-LH",
+      "kuk": [
+       "hasil identifikasi potensi bahaya danrekomendasi metode pengendalian resikonya dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.006.1",
+    "judul": "Merangkai sistem kelistrikan sederhana",
+    "elemen": [
+     {
+      "judul": "Menentukan komponen Kelistrikan",
+      "kuk": [
+       "Mengidentifikasi komponen kelistrikan yang dipilih sesuai dengan spesifikasi produk",
+       "Mengukur komponen kelistrikan sesuai dengan ketentuan dan standar",
+       "Membaca diagram kelistrikan"
+      ]
+     },
+     {
+      "judul": "Merangkai komponen",
+      "kuk": [
+       "Merangkai dan menguji coba fungsi komponen kelistrikan berfungsi sesuai dengan ketentuan dan standar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan Alat Ukur Refrigerasi dan Tata Udara",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan alat ukur",
+      "kuk": [
+       "Alat ukur diidentifikasi sesuai dengan kebutuhan",
+       "Alat ukur diperiksa sesuai dengan ketentuan",
+       "Aspek-aspek keamanan dilakukan sesuai dengan petunjuk kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pengukuran pada system refrigerasi dan tata udara",
+      "kuk": [
+       "Tahanan isolasi pada motor dan perlengkapan Listrik diukur menggunaka n insulation tester sesuai dengan prosedur",
+       "Tegangan sumber listrik diukur menggunakan peralatan dan metode yang sesuai",
+       "Tekanan system diukur menggunakan manifold gauge",
+       "Arus listrik diukur dengan menggunakan tang ampere sesuai dengan prosedur",
+       "Digital thermometer digunakan sesuai dengan prosedur dan manual pabrikan"
+      ]
+     },
+     {
+      "judul": "Memelihara alat ukur",
+      "kuk": [
+       "Alat ukur dibersihkan dari kotoran yang Menempel",
+       "Semua alat ukur disimpan sesuai dengan prosedur petunjuk manual"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.010.1",
+    "judul": "Memeriksa Kebocoran refrigeran",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan pemeriksaan kebocoran refrigeran",
+      "kuk": [
+       "Tempat kerja diperiksa sesuai petunjuk keselamatan kerja",
+       "Potensi bahaya yang mungkin terjadi diidentifikasi sesuai dengan prosedur",
+       "Metode pemeriksaan kebocoran ditentukan sesuai dengan kondisi peralatan dan mesin refrigerasi dan tata udara",
+       "Alat pelindung diri digunakan sesuai dengan metode pemeriksaan kebocoran yang telah ditentukan"
+      ]
+     },
+     {
+      "judul": "Melakukan pemeriksaan kebocoran refrigeran",
+      "kuk": [
+       "Kebocoran refrigerant diperiksa sesuai dengan metode yang ditentukan",
+       "Hasil pemeriksaan kebocoran dicatat sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.013.1",
+    "judul": "Melakukan proses pengisian refrigeran",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan pengisian refrigeran",
+      "kuk": [
+       "Memeriksa peralatan pengisian dan refrigeran yang digunakan sesuai dengan ketentuan",
+       "Memastikan kondisi unit atau sistem refrigerasi yang akan dilakukan pengisian dalam kondisi vakum atau kondisi siap untuk diisi refrigeran",
+       "Memastikan kondisi lingkungan kerja aman dari potensi bahaya yang akan terjadi sesuai denganprosedur"
+      ]
+     },
+     {
+      "judul": "Mengisi refrigeran ke dalam",
+      "kuk": [
+       "sistem",
+       "Menentukan metode pengisian refrigeran sesuai petunjuk pengisian dan data refrigeran",
+       "Melakukan pengisian refrigeran sesuai dengan metode yan ditentukan",
+       "Mencatat hasil proses pengisian refrigeran sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.021.1",
+    "judul": "Memasang Unit Tata Udara Rumah Tangga / Residential",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pemasangan unit tata udara",
+      "kuk": [
+       "Luasan, fungsi dan kondisi ruangan serta kapasitas unit diidentifikasi sesuai dengan ketentuan",
+       "Peralatan dan perlengkapan yang dibutuhkan disiapkan sesuai dengan ketentuan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan proses pemasangan unit indoor dan outdoor",
+      "kuk": [
+       "Dudukan / gantungan unit (bracket) dipasang pada tempatnya dengan posisi lurus sejajar",
+       "Unit tataudara dipasang sesuai prosedur",
+       "Lubang/jalur pemipaan dengan ukuran sesuai standar dibuat pada sisi bawah dudukan / gantungan"
+      ]
+     },
+     {
+      "judul": "Melakukan instalasi pemipaan dan kelistrikan sistem tata udara indoor dan outdoor",
+      "kuk": [
+       "Instalasi kelistrikan pada sistem tata udara dipasang sesuai standar dan prosedur",
+       "Ujung pipa penghubung yang telah dipotong dikembangkan (flaring) sesuai dengan ketentuan",
+       "Ujung pipa penghubung dipastikan tersambung pada unit indoor dan outdoor dan tidak terjadi kebocoran"
+      ]
+     },
+     {
+      "judul": "Melakukan test dan commissioning",
+      "kuk": [
+       "Sistem pembuangan air pada indoor dipastikan terpasang sesuai standar",
+       "Refrigeran dialirkan dari outdoor unit ke indoor unit",
+       "Unit dipastikan bekerja secara normal sesuai standar spesifikasi"
+      ]
+     },
+     {
+      "judul": "Mendokumentasikan hasil kegiatan",
+      "kuk": [
+       "Catatan pelaksanaan proses pengetesanunit dibuat dengan menggunakan format dan prosedur yang sesuai",
+       "Laporan hasil pemasangan unit dilaporkan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

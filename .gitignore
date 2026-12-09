@@ -1,0 +1,20 @@
+# Never commit secrets, keys, databases, or large archive dumps
+.env
+*.env
+.env.*
+admin.txt
+*.key
+*.pem
+*.ppk
+*.p12
+*.sqlite3
+*.db
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/

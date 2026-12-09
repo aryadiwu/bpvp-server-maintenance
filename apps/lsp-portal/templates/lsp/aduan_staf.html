@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}Banding &amp; Keluhan{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <h4 class="m-0">Banding &amp; Keluhan</h4>
+ {% if peran == "admin" %}<a class="btn btn-sm btn-lsp" href="{% url 'aduan_buat_admin' %}">+ Tambah Banding / Keluhan</a>{% endif %}
+</div>
+<div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle m-0">
+<tr><th>Tanggal</th><th>Jenis</th><th>Pengaju</th><th>Terkait</th><th>Isi</th><th>Status</th><th class="text-end">Aksi</th></tr>
+{% for a in aduan %}<tr><td>{{ a.dibuat|date:"d M Y" }}</td><td>{{ a.get_jenis_display }}</td><td>{{ a.pengaju.email }}</td>
+ <td>{% if a.pendaftaran %}<a href="{% url 'pendaftaran_detail' a.pendaftaran.pk %}">{{ a.pendaftaran.jadwal.skema }}</a>{% else %}—{% endif %}</td>
+ <td>{{ a.isi|truncatechars:90 }}</td><td>{{ a.get_status_display }}</td>
+ <td class="text-end text-nowrap">{% if peran != "pimpinan" %}<a href="{% url 'aduan_tanggapi' a.pk %}">Tanggapi</a>{% endif %}
+  {% if peran == "admin" %}
+   <form method="post" action="{% url 'aduan_hapus' a.pk %}" class="d-inline ms-2" onsubmit="return confirm('Hapus catatan banding/keluhan ini?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>
+  {% endif %}
+ </td></tr>
+{% empty %}<tr><td colspan="7" class="sub">Belum ada.</td></tr>{% endfor %}</table></div></div>
+{% endblock %}

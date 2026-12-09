@@ -1,0 +1,15 @@
+# /etc/systemd/system/checklist-app.service
+[Unit]
+Description=Checklist Barang Masuk Mobile App
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/.openclaw/workspace/checklist-app
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

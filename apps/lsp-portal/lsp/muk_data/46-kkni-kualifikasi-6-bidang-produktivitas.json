@@ -1,0 +1,366 @@
+{
+ "skema": "KKNI Kualifikasi 6 Bidang Produktivitas",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/32. KKNI KUALIFIKASI 6 BIDANG PRODUKTIVITAS",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Kualifikasi 6 Bidang Produktivitas",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70PRO00.001.3",
+    "judul": "Menjelaskan Konsep-Konsep dan Mindset (Pola Pikir) Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.002.3",
+    "judul": "Merencanakan Program Peningkatan Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.003.3",
+    "judul": "Melakukan Pengukuran Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.004.3",
+    "judul": "Menganalisis dan Melaporkan Hasil Pengukuran Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.005.3",
+    "judul": "Menerapkan Alat, Teknik, dan Metode Peningkatan Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.006.3",
+    "judul": "Mengimplementasikan Rencana Peningkatan Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.007.3",
+    "judul": "Melakukan Monitoring dan Evaluasi Pelaksanaan Peningkatan Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "M.70PRO00.008.3",
+    "judul": "Melakukan Standarisasi Best Practise Peningkatan Produktivitas",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   },
+   {
+    "kode": "N.82MIC00.047.2",
+    "judul": "Mengelola Konflik",
+    "standar": "SKKNI Nomor 286 Tahun 2025 Bidang Produktivitas"
+   }
+  ],
+  "dasar": [
+   "Copy sertifikat pelatihan berbasis kompetensi Kualifikasi 6 Bidang Produktivitas atau surat keterangan lulus pelatihan berbasis kompetensi Kualifikasi 6 Bidang Produktivitas yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Copy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Kualifikasi 6 Bidang Produktivitas yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Kualifikasi 6 Bidang Produktivitas",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70PRO00.001.3",
+    "judul": "Menjelaskan Konsep-Konsep dan Mindset (Pola Pikir) Produktivitas",
+    "elemen": [
+     {
+      "judul": "Menjelaskan konsep produktivitas",
+      "kuk": [
+       "Definisi produktivitas dijelaskan sesuai dengan literatur dan ketentuan yang berlaku",
+       "Tujuan Peningkatan Produktivitas dijelaskan sesuai konteks dan strategi organisasi",
+       "Faktor-faktor yang mempengaruhi produktivitas diuraikan secara sistematis",
+       "Pengertian continuous improvement (peningkatan berkelanjutan) dijelaskan sesuai standar manajemen mutu dan produktivitas serta dapat memberikan contoh penerapannya"
+      ]
+     },
+     {
+      "judul": "Menjelaskan mindset (pola pikir) produktivitas",
+      "kuk": [
+       "Mindset (pola pikir) produktivitas didefinisikan sesuai dengan prinsip-prinsip budaya kerja organisasi",
+       "Peran mindset (pola pikir) dalam Peningkatan Produktivitas diuraikan disertai dengan contoh kasus atau studi kasus yang relevan",
+       "Strategi pembentukan dan pengembangan mindset (pola pikir) positif untuk produktivitas yang dapat diterapkan, dirumuskan sesuai kebutuhan organisasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.002.3",
+    "judul": "MerencanakanProgramPeningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data dan informasi peningkatan Produktivitas",
+      "kuk": [
+       "Data dan informasi terkait dengan rencana program peningkatan produktivitas diidentifikasi",
+       "Data dan informasi rencana program peningkatan Produktivitas yang diperlukan dikumpulkan menggunakan metode yang tepat"
+      ]
+     },
+     {
+      "judul": "Menganalisis data dan informasi peningkatan Produktivitas",
+      "kuk": [
+       "Data dan informasi diolah secara komprehensif dengan menggunakan metode yang tepat",
+       "Kekuatan, kelemahan, peluang, dan tantangan diidentifikasi secara tepat beserta rekomendasi penanggulangan dan pemanfaatannya",
+       "Laporan hasil analisis data dan informasi disusun sesuai dengan format yang berlaku di organisasi"
+      ]
+     },
+     {
+      "judul": "Menyusun rencana program peningkatan Produktivitas",
+      "kuk": [
+       "Rencanaprogram peningkatan Produktivitas disusun secara komprehensif berdasarkan hasil analisis data dan informasi dan dengan mempertimbangkan ketersediaan sumber daya, dan prioritas",
+       "Organisasi dan sumber daya untuk pelaksanaan rencana program peningkatan Produktivitas disiapkan secara tepat dan lengkap, termasuk jadwal pelaksanaannya",
+       "Indikator keberhasilan rencana program ditetapkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.003.3",
+    "judul": "Melakukan Pengukuran Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data dan informasi produktivitas",
+      "kuk": [
+       "Sumber data dan informasi Produktivitas mikro dan makro dikumpulkan sesuai dengan kebutuhan organisasi",
+       "Sumber data dan informasi diidentifikasi secara akurat dan relevansinya dengan pengukuran produktivitas mikro dan makro",
+       "Data dan informasi yang dikumpulkan diverifikasi untuk memastikan keakuratan dan kelengkapannya"
+      ]
+     },
+     {
+      "judul": "Menetapkan metode pengukuran produktivitas",
+      "kuk": [
+       "Jenis-jenis metode pengukuran Produktivitas mikro (misalnya, produktivitas tenaga kerja) dan makro (misalnya, Total Factor Productivity pada sektor industri) diidentifikasi sesuai kebutuhan",
+       "Rasio atau indikator Produktivitas ditetapkan sesuai dengan metode yang dipilih untuk setiap skala pengukuran"
+      ]
+     },
+     {
+      "judul": "Mengukur produktivitas",
+      "kuk": [
+       "Data terkait pengukuran Produktivitas mikro dan makro diolah sesuai dengan metode yang telah ditetapkan",
+       "Hasil pengukuran dianalisis dan diinterpretasi, serta mengidentifikasi faktor-faktor yang mempengaruhinya pada tingkat mikro dan makro",
+       "Rasio-rasio Produktivitas diukur sesuai kebutuhan",
+       "Laporan hasil pengukuran disusun dan disampaikan kepada pihak terkait sesuai dengan prosedur yang berlaku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.004.3",
+    "judul": "Menganalisis dan Melaporkan Hasil Pengukuran Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data hasil",
+      "kuk": [
+       "pengukuran Produktivitas",
+       "Data hasil pengukuran Produktivitas dikumpulkan",
+       "Keakuratan data diverifikasi untuk memastikan validitas analisis",
+       "Data hasil verifikasi disajikan dalam format yang sesuai untuk memudahkan proses analisis"
+      ]
+     },
+     {
+      "judul": "Menganalisis tren dan pola",
+      "kuk": [
+       "Produktivitas",
+       "Data hasil pengukuran Produktivitas dianalisis untuk mengidentifikasi perubahan tingkat Produktivitas",
+       "Faktor-faktor yang mempengaruhi tingkat Produktivitas dianalisis berdasarkan hubungan sebab akibat",
+       "Hasil pengukuran Produktivitas diperbandingkan dengan target dan/atau benchmark"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi penyebab",
+      "kuk": [
+       "ketidaksesuaian Produktivitas",
+       "Area dengan kinerja Produktivitas yang tidak sesuai dengan target diidentifikasi",
+       "Penyebab utama ketidaksesuaian Produktivitas dianalisis menggunakan metode yang sesuai",
+       "Faktor internal dan eksternal yang mempengaruhi Produktivitas dikaji untuk memahami dampaknya secara menyeluruh",
+       "Hasil analisis penyebab ketidaksesuaian didokumentasikan untuk referensi dalam perbaikan Produktivitas"
+      ]
+     },
+     {
+      "judul": "Menyusun laporan dan",
+      "kuk": [
+       "rekomendasi peningkatan Produktivitas",
+       "Solusi dan rekomendasi perbaikan Produktivitas disusun berdasarkan hasil analisis",
+       "Alternatif solusi dievaluasi untuk memilih strategi peningkatan Produktivitas yang paling efektif",
+       "Rekomendasi peningkatan Produktivitas dikomunikasikan kepada pihak terkait",
+       "Laporan dan rekomendasi peningkatan Produktivitas disusun secara lengkap, cermat dan tepat sasaran"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.005.3",
+    "judul": "Menerapan Alat, Teknik dan Metode Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Merencanakan penerapan Alat, Teknik dan Metode Peningkatan Produktivitas",
+      "kuk": [
+       "Tujuan dan sasaran penerapan Alat, Teknik, dan Metode Peningkatan Produktivitas ditetapkan sesuai dengan kebutuhan organisasi",
+       "Rencana penerapan penerapan alat, teknik, dan metode Peningkatan Produktivitas disusun dengan mempertimbangkan sumber daya yang tersedia dan target yang ingin dicapai",
+       "Alat, Teknik, dan Metode yang akan diterapkan dipilih berdasarkan kesesuaian dengan kondisi dan kebutuhan organisasi"
+      ]
+     },
+     {
+      "judul": "Melaksanakan penerapan Alat, Teknik dan Metode Peningkatan Produktivitas",
+      "kuk": [
+       "Alat, Teknik, dan Metode yang akan diterapkan pada masing-masing fokus area disiapkan secara lengkap",
+       "Indikator keberhasilan penerapan Alat, Teknik, dan Metode Peningkatan Produktivitas ditetapkan",
+       "Penerapan Alat, Teknik, dan Metode Peningkatan Produktivitas dilakukan sesuai dengan prosedur dan standar yang telah ditetapkan"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi hasil penerapan Alat, Teknik dan Metode Peningkatan Produktivitas",
+      "kuk": [
+       "Hasil penerapan alat, teknik, dan metode Peningkatan Produktivitas dievaluasi berdasarkan indikator kinerja yang telah ditetapkan",
+       "Rekomendasi perbaikan yang diperlukan disusun secara tepat berdasarkan hasil evaluasi",
+       "Hasil penerapan Alat, Teknik, dan Metode Peningkatan Produktivitas didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.006.3",
+    "judul": "Mengimplementasikan Rencana Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Menetapkan sasaran",
+      "kuk": [
+       "implementasi rencana peningkatan Produktivitas",
+       "Sasaran implementasi Peningkatan Produktivitas ditetapkan berdasarkan analisis data dan kebutuhan organisasi",
+       "Sasaran peningkatan Produktivitas disusun secara Specific, Measurable, Achievable, Relevant, Time-bound (SMART)"
+      ]
+     },
+     {
+      "judul": "Melaksanakan rencana peningkatan Produktivitas",
+      "kuk": [
+       "Langkah-langkahimplementasi dirancang secara sistematis",
+       "Indikatorkeberhasilan capaian rencana Peningkatan Produktivitas ditetapkan sesuai dengan sasaran Peningkatan Produktivitas",
+       "Rencana implementasi Peningkatan Produktivitas dilaksanakan sesuai sasaran Peningkatan Produktivitas"
+      ]
+     },
+     {
+      "judul": "Menyusun pengendalian implementasi rencana peningkatan Produktivitas",
+      "kuk": [
+       "Sasaran pengendalian ditetapkan sesuai dengan rencana implementasi Peningkatan Produktivitas",
+       "Metode pengendalian ditetapkan sesuai dengan prosedur",
+       "Rencana pelaksanaan pengendalian disusun dengan indikator keberhasilan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.007.3",
+    "judul": "Melakukan Monitoring dan Evaluasi Pelaksanaan Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Merencanakan monitoring dan evaluasi peningkatan Produktivitas",
+      "kuk": [
+       "Tujuan dan sasaran monitoring dan evaluasi ditetapkan sesuai dengan target peningkatan Produktivitas",
+       "Pihak terkait dalam monitoring ditetapkan",
+       "Metode dan alat monitoring serta evaluasi dipilih sesuai dengan kebutuhan dan karakteristik pekerjaan",
+       "Jadwal dan sumber daya yang diperlukan untuk monitoring dan evaluasi disusun secara terstruktur"
+      ]
+     },
+     {
+      "judul": "Melaksanakan monitoring",
+      "kuk": [
+       "peningkatan Produktivitas",
+       "Pelaksanaan peningkatan Produktivitas dimonitor sesuai dengan rencana yang telah disusun",
+       "Data dan informasi terkait dengan proses dan hasil peningkatan Produktivitas dikumpulkan secara lengkap, akurat, dan sistematis",
+       "Indikator kinerja Produktivitas dipantau secara berkala sesuai dengan standar yang ditetapkan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan evaluasi peningkatan Produktivitas",
+      "kuk": [
+       "Data hasil monitoring dianalisis untuk menilai tingkat pencapaian target Produktivitas",
+       "Faktor-faktor yang mempengaruhi Produktivitasdiidentifikasidan dievaluasi",
+       "Rekomendasi perbaikan disusun berdasarkan hasil evaluasi",
+       "Hasil monitoring dan evaluasi didokumentasikan"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil monitoring dan evaluasi peningkatan Produktivitas",
+      "kuk": [
+       "Laporan hasil monitoring dan evaluasi disusun",
+       "Rekomendasi hasil monitoring dan evaluasi disampaikan kepada pihak terkait"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.70PRO00.008.3",
+    "judul": "Melakukan Standardisasi Best Practice Peningkatan Produktivitas",
+    "elemen": [
+     {
+      "judul": "Mengumpulkan data dan informasi best practise",
+      "kuk": [
+       "Tujuan best practice ditetapkan secara pasti dan terukur",
+       "Data dan informasi best practice diidentifikasi dan dikumpukkan dengan menggunakan metode yang tepat"
+      ]
+     },
+     {
+      "judul": "Merancang standardisasi best practise",
+      "kuk": [
+       "Data dan informasi yang telaj dikumpulkan dianalisis secara komprehensif",
+       "Standardisasi best practice dirancang berdasarkan analisis data dan informasi"
+      ]
+     },
+     {
+      "judul": "Melakukan standardisasi best practice",
+      "kuk": [
+       "Standarisasi best practice dilaksanakan sesuai rancangan dengan melibatkan semua pihak terkait",
+       "Pelaksanaan standardisasi best practice dipantau secara berkala untuk melihat kesesuaian dengan tujuan",
+       "Standardisasi best practice didokumentasikan secara lengkap terstruktur dan sistematis"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82MIC00.047.2",
+    "judul": "Mengelola Konflik",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi situasi konflik",
+      "kuk": [
+       "Potensi konflik diidentifikasi dengan tepat untuk mencegah sekalasi sesuai dengan ketentuan",
+       "Potensi konflik diamblik dengan menggunakan tindakan cepat dan bijaksana untuk mencegah eskalasi sesuai dengan prosedur",
+       "Situasi dimana keselamatan pribadi dari pengguna atau kolega mungkin terancam diidentifikas sesuai dengan ketentuan",
+       "Situasi dimana keselamatan pribadi dari pelanggan atau kolega terancam diupayakan dengan bantuan yang tepat sesuai dengan prosedur",
+       "Sumber daya diidentifikasi untuk membantu dalam mengelola konflik sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan masalah",
+      "kuk": [
+       "Solusi terhadap konflik diupayakan sebagai bagian dari tanggung jawa pekerjaan sesuai dengan prosedur",
+       "Sifat dan detail konflik dinilai dampaknya oleh semua pihak sesuai kesepakatan",
+       "Sifat dan detail konflik disetujui dampaknya oleh semua pihak",
+       "Konflik yang sensitive ditangani dengan sopan tanpa menimbulkan keributan oleh pihak yang berkompeten",
+       "Dampak konflik diminimalkan kepada rekan-rekan lain dan pelanggan sesuai prosedur",
+       "Teknik resolusi konflik yang efektif dan ketrampilan komunikasi digunakan untuk mengelola konflik sesuai kebutuhan semua sudut pandang didorong untuk disampaikan dan diakui agar diperlakukan dengan hormat oleh para pihak",
+       "Dampak konflik pada reputasi bisnis dan tanggung jawab hukum diidentifikasi sesuai dengan ketentuan dampak konflik pada reputasi bisnis dan tanggung jawab hukum dievaluasi sesuai dengan ketentuan",
+       "Pilihan untuk menyelesaikan sengketa dievaluasi sesuai dengan ketentuan",
+       "Setiap kebijakan dan kendala organisasi diperhitungkan secara tepat sesuai dengan kebutuhan",
+       "Solusi terbaik ditetapkan sesuai dengan kebutuhan",
+       "Dokumentasi yang diperlukan diselesaikan dengan tepat sesuai dengan jadwal"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi konflik dan resolusi",
+      "kuk": [
+       "Komunikasi dengan pihak-pihak yang terlibat dilakukan untuk mencari dan memberikan umpan balik tentang konflik dan resolusi sesuai dengan kebutuhan",
+       "Situasi dan efektivitas dari solusi dievaluasi sesuai dengan kebutuhan",
+       "Situasi dan efektivitas dari solusi direfleksikan sesuai dengan kebutuhan",
+       "Kemungkinan penyebab konflik di tempat kerja ditentukan untuk peningkatan kerja dan perbaikan sesuai dengan kebutuhan kemungkinan penyebab konflik ditempat kerja diberikan masukan untuk peningkatan kerja dan perbaikan sesuai dengan kebutuhan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

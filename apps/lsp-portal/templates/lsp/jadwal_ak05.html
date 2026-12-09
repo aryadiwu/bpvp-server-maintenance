@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block title %}FR.AK.05 Laporan Asesmen{% endblock %}{% block content %}
+<p class="mb-2"><a href="{% url 'jadwal_dasbor' j.pk %}">← Kembali ke Dasbor Jadwal</a></p>
+<div class="card p-3 mb-3">
+ <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+  <div>
+   <h4 class="m-0">FR.AK.05 — Laporan Asesmen</h4>
+   <div class="sub">{{ sk.nama }} · {{ j.mulai|date:"d M Y" }} · {{ tuk|default:"TUK menyusul" }} · Total {{ peserta|length }} asesi ({{ n_k }} K / {{ n_bk }} BK)</div>
+  </div>
+  <div class="d-flex gap-2 flex-wrap">
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'jadwal_cetak' j.pk 'ak05' %}">Cetak FR.AK.05</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'jadwal_cetak' j.pk 'surat-tugas' %}">Surat Tugas Asesor</a>
+  </div>
+ </div>
+</div>
+{% if form %}
+<div class="card p-3">
+ <form method="post">{% csrf_token %}
+  {% for field in form %}
+   <div class="mb-3"><label class="form-label fw-semibold" for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}
+   {% for e in field.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>
+  {% endfor %}
+  <button class="btn btn-lsp">Simpan FR.AK.05 &amp; Nomor Surat Tugas</button>
+ </form>
+</div>
+{% endif %}
+{% endblock %}

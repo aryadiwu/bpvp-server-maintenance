@@ -1,0 +1,412 @@
+{
+ "skema": "Pembudidayaan Sayuran Sistem Hidroponik",
+ "sumber": "APL-01: DOKUMEN MUK/Pembudidayaan Sayuran Sistem Hidroponik/PENYESUAIAN RUANG LINGKUP (SKKNI TERBARU)-nedya-20260114T144234Z-1-001__x/PENYESUAIAN RU; DOKUMEN MUK/Pembudidayaan Sayuran Sistem Hidroponik/PENYESUAIAN RUANG LINGKUP (SKKNI TERBARU)-nedya-",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pembudidayaan Sayuran Sistem Hidroponik",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "A.01HOR00.001.2",
+    "judul": "Menerapkan Prosedur Keselamatan dan Kesehatan Kerja (K3)",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.029.1",
+    "judul": "Memilih Lokasi Lahan Produksi Hortikultura",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.008.2",
+    "judul": "Membuat Media Tanam Komoditas Hortikultura",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.013.2",
+    "judul": "Melakukan Penyemaian",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.010.1",
+    "judul": "Membuat Larutan Nutrisi Tanaman Hidroponik",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.032.2",
+    "judul": "Menyiapkan Instalasi Hidroponik",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.014.2",
+    "judul": "Melakukan Penanaman",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.021.1",
+    "judul": "Melakukan Pemeliharaan Tanaman Hidroponik Non-Subtrat",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.022.1",
+    "judul": "Melakukan Pemeliharaan Tanaman Hidroponik Substrat",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.033.2",
+    "judul": "Memelihara Instalasi Hidroponik",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.024.2",
+    "judul": "Melakukan Pemanenan",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.025.2",
+    "judul": "Melakukan Penanganan Hasil Panen",
+    "standar": "SKKNI 19-2024"
+   },
+   {
+    "kode": "A.01HOR00.027.1",
+    "judul": "Menghitung Harga Pokok Produksi Hortikultura",
+    "standar": "SKKNI 19-2024"
+   }
+  ],
+  "dasar": [
+   "Copy sertifikat pelatihan Pembudidayaan Sayuran Sistem Hidroponik atau surat keterangan lulus berbasis kompetensi yang dikeluarkan oleh BLK dan BLK binaannya, atau",
+   "Copy sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang Pembudidayaan Sayuran Sistem Hidroponik berbasis kompetensi yang dikeluarkan oleh BLK dan BLK binaannya."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pembudidayaan Sayuran Sistem Hidroponik",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "A.01HOR00.001.2",
+    "judul": "Menerapkan prosedur keselamatan dan kesehatan kerja (K3)",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perlengkapan K3",
+      "kuk": [
+       "Alat Pelindung Diri (APD) diidentifikasi sesuai lingkup pekerjaan dan standar",
+       "Perlengkapan kerja dipilih sesuai standar"
+      ]
+     },
+     {
+      "judul": "Menerapkan cara kerja aman dan sehat",
+      "kuk": [
+       "Alat Pelindung Diri (APD) digunakan sesuai kebutuhan dan spesifikasi",
+       "Cara kerja aman dan sehat dilaksanakan sesuai instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.029.1",
+    "judul": "Memilih lokasi lahan produksi hortikultura",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi kesesuaian lahan",
+      "kuk": [
+       "Persyaratan agroklimatologi tanaman hortikultura diidentifikasi berdasarkan komoditas",
+       "Calon lokasi lahan dinilai berdasarkan Rencana Tata Ruang Wilayah (RTRW), aspek ekonomi, sosial dan budaya",
+       "Riwayat lahan diidentifikasi sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Melakukan survei calon lokasi",
+      "kuk": [
+       "Alat dan bahan survei disiapkan sesuai kebutuhan",
+       "Survei lokasi dilaksanakan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menetapkan lahan produksi",
+      "kuk": [
+       "Hasil survei dianalisis kelayakannya sesuai prosedur",
+       "Lahan produksi dipilih berdasarkan hasil analisis kelayakan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.008.2",
+    "judul": "Membuat media tanam komoditas hortikultura",
+    "elemen": [
+     {
+      "judul": "Menyiapkan alat dan bahan media tanaman",
+      "kuk": [
+       "Alat dan bahan media tanam diidentifikasi sesuai dengan komoditas dan kebutuhan",
+       "Alat dan bahan untuk media tanam ditetapkan sesuai komoditas dan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Memproses media tanam",
+      "kuk": [
+       "Pembersihan bahan media tanam dilakukan sesuai prosedur",
+       "Ukuran bahan media tanam disesuaikan dengan kebutuhan komoditas",
+       "Pemrosesan bahan media tanam dilakukan sesuai dengan kebutuhan komoditas",
+       "Pencampuran bahan media tanam dilakukan sesuai dengan komposisi dan kebutuhan komoditas"
+      ]
+     },
+     {
+      "judul": "Menangani hasil pembuatan media tanam",
+      "kuk": [
+       "Media tanam ditampung dalam wadah",
+       "Penyimpanan media tanam dilakukan sesuai kebutuhan",
+       "Media tanam dikemas dan diberi label sesuai dengan kebutuhan dan regulasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.013.2",
+    "judul": "Melakukan penyemaian",
+    "elemen": [
+     {
+      "judul": "Menyiapkan penyemaian",
+      "kuk": [
+       "Lokasi penyemaian dipilih sesuai persyaratan iklim mikro tanaman semai",
+       "Sarana dan prasarana penyemaian disiapkan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menangani penyemaian",
+      "kuk": [
+       "Cara penyemaian diidentifikasi sesuai karakteristik komoditas",
+       "Cara penyemaian ditetapkan sesuai karakteristik komoditas",
+       "Perlakuan benih diaplikasikan sesuai prosedur",
+       "Benih disemai sesuai prosedur",
+       "Pemeliharaan semaian dilakukan sesuai prosedur",
+       "Penyapihan semaian dilakukan sesuai prosedur",
+       "Hasil penyemaian didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.010.1",
+    "judul": "Membuat larutan nutrisi tanaman hidroponik",
+    "elemen": [
+     {
+      "judul": "Menyiapkan bahan dan alat",
+      "kuk": [
+       "Bahan dan alat diidentifikasi sesuai kebutuhan",
+       "Bahan nutrisi dan alat disiapkan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Mencampur larutan nutrisi tanaman hidroponik",
+      "kuk": [
+       "Pengukuran bahan nutrisi dilakukan sesuai kebutuhan",
+       "Hasil pengukuran bahan nutrisi dilarutkan dalam air sesuai prosedur",
+       "Bahan nutrisi dicampur sesuai kebutuhan",
+       "Pengukuran kandungan nutrisi dan pH larutan di bak penampungan dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.032.2",
+    "judul": "Menyiapkan instalasi hidroponik",
+    "elemen": [
+     {
+      "judul": "Merakit instalasi hidroponik",
+      "kuk": [
+       "Instalasi hidroponik disiapkan sesuai desain",
+       "Instalasi pompa irigasi dipasang sesuai desain",
+       "Instalasi listrik dipasang sesuai desain",
+       "Uji coba instalasi hidroponik dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.014.2",
+    "judul": "Melakukan penanaman",
+    "elemen": [
+     {
+      "judul": "Menyiapkan penanaman",
+      "kuk": [
+       "Teknik penanaman ditetapkan sesuai komoditas, jarak dan cara tanam",
+       "Alat dan bahan untuk penanaman diidentifikasi sesuai teknik penanaman",
+       "Alat dan bahan untuk penanaman ditetapkan sesuai teknik penanaman"
+      ]
+     },
+     {
+      "judul": "Menangani penanaman",
+      "kuk": [
+       "Penanaman dilaksanakan sesuai teknik penanaman",
+       "Alat dibersihkan sesuai prosedur",
+       "Sisa bahan disimpan sesuai prosedur",
+       "Proses penanaman didokumentasikan sesuai kebutuhan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.021.1",
+    "judul": "Melakukan pemeliharaan tanaman hidroponik nonsubstrat",
+    "elemen": [
+     {
+      "judul": "Menjaga kondisi larutan nutrisi tanaman hidroponik",
+      "kuk": [
+       "Persyaratan kondisi larutan nutrisi tanaman hidroponik ditetapkan sesuai dengan komoditas dan umur tanaman",
+       "Kondisi larutan nutrisi tanaman hidroponik diperiksa sesuai dengan ketetapan",
+       "Pemenuhan persyaratan kondisi larutan nutrisi tanaman hidroponik dilakukan sesuai dengan ketetapan"
+      ]
+     },
+     {
+      "judul": "Menangani pengendalian OPT tanaman hidroponik",
+      "kuk": [
+       "Pengendalian OPT ditetapkan sesuai dengan prosedur",
+       "Alat dan bahan pengendalian OPT ditetapkan sesuai dengan kebutuhan",
+       "Pengendalian OPT dilakukan sesuai dengan prosedur",
+       "Hasil pengendalian OPT didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.022.1",
+    "judul": "Melakukan pemeliharaan tanaman hidroponik substrat",
+    "elemen": [
+     {
+      "judul": "Menangani penyiraman tanaman hidroponik substrat",
+      "kuk": [
+       "Prosedur penyiraman ditetapkan sesuai dengan kebutuhan tanaman hidroponik substrat",
+       "Bahan dan alat penyiraman disiapkan sesuai kebutuhan",
+       "Penyiraman tanaman dilaksanakan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menjaga kondisi larutan nutrisi tanaman hidroponik substrat",
+      "kuk": [
+       "Persyaratan kondisi larutan nutrisi tanaman hidroponik ditetapkan sesuai dengan komoditas dan umur tanaman",
+       "Kondisi larutan nutrisi tanaman hidroponik diperiksa sesuai dengan ketetapan",
+       "Pemenuhan persyaratan kondisi larutan nutrisi tanaman hidroponik dilakukan sesuai ketetapan",
+       "Hasil pengendalian OPT didokumentasikan"
+      ]
+     },
+     {
+      "judul": "Menangani pengendalian OPT pada tanaman hidroponik subsrat",
+      "kuk": [
+       "Pengendalian OPT ditetapkan sesuai prosedur",
+       "Alat dan bahan pengendalian OPT ditetapkan sesuai dengan kebutuhan",
+       "Pengendalian OPT dilakukan sesuai dengan prosedur",
+       "Hasil pengendalian OPT didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.033.2",
+    "judul": "Memelihara instalasi hidroponik",
+    "elemen": [
+     {
+      "judul": "Menangani pemeliharaan instalasi hidroponik",
+      "kuk": [
+       "Jadwal pemeliharaan instalasi hidroponik disusun",
+       "Alat dan bahan pemeliharaan instalasi hidroponik disiapkan sesuai jadwal pemeliharaan",
+       "Pemeliharaan instalasi hidroponik dilakukan sesuai jadwal pemeliharaan"
+      ]
+     },
+     {
+      "judul": "Menangani perbaikan instalasi hidroponik",
+      "kuk": [
+       "Permasalahan instalasi hidroponik diidentifikasi sesuai prosedur",
+       "Solusi masalah instalasi hidroponik ditetapkan",
+       "Penanganan perbaikan instalasi hidroponik dilaksanakan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.024.2",
+    "judul": "Melakukan pemanenan",
+    "elemen": [
+     {
+      "judul": "Menyiapkan Panen",
+      "kuk": [
+       "Penetapan waktu pemanenan dilakukan sesuai dengan kriteria panen",
+       "Penetapan cara pemanenan dilakukan sesuai dengan komoditas dan permintaan pasar",
+       "Alat dan bahan pemanenan disiapkan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menangani panen",
+      "kuk": [
+       "Panen dilakukan sesuai prosedur",
+       "Hasil panen ditimbang sesuai prosedur",
+       "Hasil panen didokumentasikan sesuai kebutuhan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.025.2",
+    "judul": "Melakukan penanganan hasil panen",
+    "elemen": [
+     {
+      "judul": "Menentukan spesifikasi produk",
+      "kuk": [
+       "Spesifikasi produk sesuai dengan permintaan pasar diidentifikasi",
+       "Penetapan spesifikasi produk dilakukan sesuai permintaan pasar"
+      ]
+     },
+     {
+      "judul": "Menyiapkan alat dan bahan",
+      "kuk": [
+       "Alat dan bahan diidentifikasi sesuai kebutuhan",
+       "Penyiapan alat dan bahan dilakukan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menangani sortir dan grading",
+      "kuk": [
+       "Penyortiran hasil panen dilakukan sesuai dengan spesifikasi produk",
+       "Pembersihan hasil sortir dilakukan sesuai prosedur",
+       "Grading hasil sortir dilakukan sesuai permintaan pasar",
+       "Hasil grading didokumentasikan"
+      ]
+     },
+     {
+      "judul": "Menangani pengemasan",
+      "kuk": [
+       "Perlakuan produk dilakukan sesuai prosedur dan permintaan pasar",
+       "Pengemasan produk dilakukan sesuai hasil grading dan kebutuhan",
+       "Produk diberi label sesuai kebutuhan",
+       "Penyimpanan produk kemasan dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "A.01HOR00.027.1",
+    "judul": "Menghitung harga pokok produksi hortikultura",
+    "elemen": [
+     {
+      "judul": "Menetapkan biaya produksi hortikultura",
+      "kuk": [
+       "Biaya tetap dan biaya variabel diidentifikasi sesuai komoditas dan teknik budidaya",
+       "Biaya tetap dan biaya variabel ditetapkan berdasarkan hasil identifikasi",
+       "Biaya produksi dihitung berdasarkan hasil penetapan biaya tetap dan biaya variabel"
+      ]
+     },
+     {
+      "judul": "Menetapkan harga pokok produksi hortikultura",
+      "kuk": [
+       "Prakiraan hasil panen diidentifikasi sesuai komoditas",
+       "Perhitungan harga pokok produksi dilakukan sesuai prosedur"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

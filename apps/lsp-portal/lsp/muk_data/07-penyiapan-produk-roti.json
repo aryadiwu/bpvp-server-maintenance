@@ -1,0 +1,308 @@
+{
+ "skema": "Menyiapkan Produk Roti",
+ "sumber": "APL-01: DOKUMEN MUK/Menyiapkan Produk Roti/MUK Menyiapkan Produk Roti_After Penyesuaian.docx; DOKUMEN MUK/Menyiapkan Produk Roti/MUK Menyiapkan Produk Roti_After Penyesuaian.docx",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Menyiapkan Produk Roti",
+  "nomor": "SS.01.05/LSPBPVPBLTG/2025",
+  "units": [
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti Standar Keselamatan dan Kesehatan Kerja",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan Pengetahuan tentang Industri Perhotelan",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan Prosedur Keamanan Makanan",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.040.3",
+    "judul": "Membersihkan Area dan Peralatan Dapur",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan Pertolongan Pertama",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.072.3",
+    "judul": "Menyiapkan Berbagai Produk Makanan yang Mengandung Ragi",
+    "standar": "SKKNI No. 125- 2024"
+   },
+   {
+    "kode": "I.55HDR00.076.3",
+    "judul": "Menyiapkan Produk Roti Untuk Toko Kue",
+    "standar": "SKKNI No. 125- 2024"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus pelatihan Menyiapkan Produk Roti yang diterbitkan oleh BPVP / Binaanya, atau;",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan berbasis kompetensi Menyiapkan Produk Roti yang diterbitkan oleh BPVP / Binaanya."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Penyiapan Produk Roti",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan kerja sama dengan kolega dan tamu",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dengan kolega dan tamu menggunakan intonasi dan bahasa tubuh yang sopan dilaksanakan secara profesional",
+       "Komunikasi dua arah dilaksanakan secara aktif dan efektif",
+       "Konflik dan potensi konflik diidentifikasi dengan bantuan dari kolega untuk penyelesaiannya"
+      ]
+     },
+     {
+      "judul": "Memberikan bantuan untuk tamu internal dan eksternal",
+      "kuk": [
+       "Kebutuhan dan harapan tamu, termasuk kebutuhan tertentu diidentifikasi sesuai dengan standar perusahaan",
+       "Kebutuhan dan permintaan tamu dipenuhi dalam jangka waktu yang cepat sesuai prosedur perusahaan",
+       "Keluhan tamu diidentifikasi dan ditangani secara profesional untuk penyelesaiannya sesuai prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi persona",
+      "kuk": [
+       "Standar kerja digunakan dalam melakukan pekerjaan yang berhubungan dengan tamu dan kolega",
+       "Standar kebersihan, kesehatan dan kelestarian lingkungan diterapkan dalam meningkatkan kinerja sesuai prosedur",
+       "Pakaian yang sopan digunakan dalam menunjang kinerja sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Melakukan kerja dalam tim",
+      "kuk": [
+       "Kepercayaan, dukungan dan toleransi dilaksanakan dalam aktivitas sehari-hari untuk mencapai tujuan kerja tim",
+       "Tujuan kerja tim secara bersama diidentifikasi",
+       "Tanggung jawab serta tugas individu diidentifikasi dan diselesaikan sesuai prioritas dalam waktu yang ditentukan",
+       "Bantuan diminta dan ditawarkan dari dan kepada anggota tim untuk memenuhi tujuan kerja",
+       "Umpan balik dan informasi dari anggota tim lain diterima",
+       "Perubahan tanggung jawab dari anggota tim didiskusikan untuk memenuhi tujuan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti standar keselamatan dan kesehatan kerja",
+    "elemen": [
+     {
+      "judul": "Melaksanakan prosedur keselamatan dan kesehatan di tempat kerja",
+      "kuk": [
+       "Prosedur keselamatan dan kesehatan kerja diikuti secara benar sesuai dengan prosedur",
+       "Pelanggaranprosedurkeselamatandan kesehatan diproses dengan segera",
+       "Sikapdankejadianyangmencurigakan dilaporkan segera kepada pihak yang tepat"
+      ]
+     },
+     {
+      "judul": "Menangani situasi darurat",
+      "kuk": [
+       "Potensi situasi darurat segera ditindak lanjuti dalam ruang lingkup tanggung jawab individu Prosedurkeadaandaruratdipatuhisesuai standar",
+       "Bantuan dicari dengan segera dari kolega",
+       "Rincian situasi darurat secara akurat dilaporkan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Menjaga standar presentasi perorangan yang aman",
+      "kuk": [
+       "Penampilan diri yang pantas dan dijaga sesuai dengan prosedur keselamatan dan kesehatan kerja",
+       "Sikap yang profesional ditampilkan sesuai dengan prosedur keselamatan dan kesehatan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan pengetahuan tentang industri perhotelan",
+    "elemen": [
+     {
+      "judul": "Mencari informasi tentang industri perhotelan",
+      "kuk": [
+       "Sumber informasi diakses dan ditingkatkan secara benar",
+       "Informasi tentang industri digunakan dengan benar pada aktivitas kerja harian"
+      ]
+     },
+     {
+      "judul": "Meningkatkan pengetahuan bidang industri perhotelan",
+      "kuk": [
+       "Informasiindustriperhotelandiperbaharui melalui riset secara formal atau nonformal",
+       "Informasiterbaruaktivitaskerjaharian disampaikan kepada kolega terkait"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.068.3",
+    "judul": "Melaksanakan prosedur keamanan makanan",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi kebutuhan tamu untuk rencana keamanan makanan",
+      "kuk": [
+       "Karakteristik dan parameter perusahaan yang berdampak pada keamanan makanan diidentifikasi sesuai dengan prosedur",
+       "Operasi penanganan makanan dan proses yang berdampak adanya potensi bahaya makanan diidentifikasi dan diperiksa sesuai dengan prosedur",
+       "Spesifikasi produk dan spesifikasi jaminan kualitas pemasok diidentifikasi sesuai dengan prosedur",
+       "Spesifikasi produk bahan makanan dan makanan yang siap dijual diidentifikasi sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi titik kontrol penting dalam sistem produksi makanan dengan menggunakan metode HACCP",
+      "kuk": [
+       "Titik rawan makanan diidentifikasi dan diawasi dengan seksama sesuai metode HACCP",
+       "Proses alur kerja produksi makanan diidentifikasi dan disiapkan sesuai metode HACCP"
+      ]
+     },
+     {
+      "judul": "MelaksanakanrencanaHACCP perusahaan",
+      "kuk": [
+       "Produksi makanan yang sesuai dengan spesifikasi keamanan makanan berdasarkan metode HACCP ditentukan dan dilaksanakan",
+       "Proses alur produksi makanan diikuti sesuai rencana HACCP",
+       "Ketepatan pencatatan data dimonitor dan dikoreksi sesuai standar perusahaan",
+       "Validasi audit internal dan eksternal metode HACCP perusahaan dilaksanakan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi dan melaporkan hasil kegiatan",
+      "kuk": [
+       "Hasil pelaksanaan kegiatan keamanan makanan dievaluasi dan didokumentasikan untuk perbaikan pada kegiatan selanjutnya",
+       "Hasil evaluasi kegiatan keamanan makanan dilaporkan kepada manajemen atau pimpinan.Catatan temuan audit ditindaklanjuti sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.040.3",
+    "judul": "Membersihkan area dan peralatan dapur",
+    "elemen": [
+     {
+      "judul": "Membersihkan dan menyanitasi peralatan dapur",
+      "kuk": [
+       "Bahan kimia yang digunakan untuk pembersihan dan sanitasi peralatan dapur ditentukan dengan benar sesuai kebutuhan",
+       "Peralatan dibersihkan dan disanitasi sesuai dengan prosedur tanpa menyebabkan kerusakan",
+       "Peralatan disusun dan dibongkar dengan cara yang aman sesuai prosedur",
+       "Peralatan disimpan pada posisi dan area yang tepat secara benar dan aman"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan menyanitasi area dapur",
+      "kuk": [
+       "Jadwal pembersihan dan sanitasi ditentukan dan diikuti",
+       "Bahan kimia dan perlengkapannya digunakan untuk membersihkan dan menyanitasi dinding, lantai, rak dan permukaan lain secara benar dan aman",
+       "Dinding, lantai, rak, dan permukaan kerja dibersihkan dan disanitasi tanpa menimbulkan kerusakan sesuai dengan peraturan kesehatan perusahaan",
+       "Prosedur pertolongan pertama digunakan dan diikuti saat terjadi peristiwa kecelakaan yang disebabkan oleh zat kimia"
+      ]
+     },
+     {
+      "judul": "Menangani limbah dan linen",
+      "kuk": [
+       "Limbah disortir dan dibuang sesuai dengan peraturan kesehatan dan praktik perusahaan",
+       "Linen disortir dan dipindahkan secara aman sesuai dengan peraturan perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengadakan pelatihan",
+      "kuk": [
+       "Program dan jadwal pelatihan diadakan dan diikuti untuk meningkatkan pengetahuan dan keterampilan terkait kesehatan dan keselamatan kerja di dapur",
+       "Hasil evaluasi pelaksanaan pelatihan dilaporkan kepada manajemen atau pimpinan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan pertolongan pertama",
+    "elemen": [
+     {
+      "judul": "Memilih dan menata peralatan",
+      "kuk": [
+       "Situasi darurat dikenali secara cepat dan benar",
+       "Situasi dinilai secara cepat untuk tindakan yang dibutuhkan",
+       "Bantuan layanan darurat dari kolega dan tamu diorganisir"
+      ]
+     },
+     {
+      "judul": "Memberikan perawatan yang tepat",
+      "kuk": [
+       "Kondisi fisik pasien dinilai dari tanda-tanda vital yang dapat dilihat",
+       "Pertolongan pertama diberikan untuk kondisi fisik dan mental kolega dan tamu sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Memonitor situasi",
+      "kuk": [
+       "Peralatan dibersihkan setelah digunakan sesuai dengan standar",
+       "Informasi tentang kondisi kolega dan tamu disampaikansecarajelaspadapelayan kesehatan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan laporan insiden",
+      "kuk": [
+       "Situasi darurat didokumentasikan sesuai dengan prosedur perusahaan",
+       "Laporan dibuat secara jelas dan akurat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.072.3",
+    "judul": "Menyiapkan berbagai produk makanan yang mengandung ragi",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dan membuat makanan berbasis ragi",
+      "kuk": [
+       "Pilihan produk berbasis ragi disiapkan dan dibuat secara cermat berdasarkan Standar resep perusahaan",
+       "Produk makanan berbasis ragi dihias sesuai dengan resep standar"
+      ]
+     },
+     {
+      "judul": "Menentukan porsi dan penyimpanan",
+      "kuk": [
+       "Kontrol porsi diterapkan untuk meminimalkan limbah",
+       "Produk makanan berbasis ragi disimpan untuk menjaga kesegaran"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.076.3",
+    "judul": "Menyiapkan produk roti untuk toko kue",
+    "elemen": [
+     {
+      "judul": "Menyiapkan produk roti",
+      "kuk": [
+       "Bahan dipilih dan ditimbang sesuai dengan standar resep",
+       "Adonan roti disiapkan dalam suhu ruang yang tepat sesuai standar resep",
+       "Produk roti dipanggang pada pemanggang yang tepat dan temperatur yang tetap Jenis-jenisrotidiselesaikandengan menampilkanmasing-masingkarakteristik produk"
+      ]
+     },
+     {
+      "judul": "Menyimpan produk roti",
+      "kuk": [
+       "Produk roti disimpan pada kondisi yang tepat untuk menjaga mutu dan memperpanjang daya tahan",
+       "Produk roti dikemas sesuai dengan pengawetan kesegaran dan karakteristik makan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "skema": "Pelaksanaan Penyelaman Scuba di Perairan Terbuka",
+ "sumber": "APL-01: DOKUMEN MUK/Open Water SCUBA diver/01. FR.APL.01 PERMOHONAN SERTIFIKASI KOMPETENSI.docx; DOKUMEN MUK/Open Water SCUBA diver/02. FR.APL.02. ASESMEN MANDIRI.docx",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "OPEN WATER SCUBA DIVER",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "R.93PWD01.001.2",
+    "judul": "Mempresentasikan Keterampilan Dasar Selam",
+    "standar": "SKKNI Nomor 18 Tahun 2024"
+   },
+   {
+    "kode": "R.93PWD01.002.3",
+    "judul": "Menilai Perlengkapan Untuk Keselamatan Penyelaman dan Keadaan Darurat",
+    "standar": "SKKNI Nomor 18 Tahun 2024"
+   },
+   {
+    "kode": "R.93PWD01.003.2",
+    "judul": "Mengidentifikasi Kondisi Titik Penyelaman Sesuai dengan Klasifikasinya",
+    "standar": "SKKNI Nomor 18 Tahun 2024"
+   }
+  ],
+  "dasar": [
+   "Foto copy sertifikat pelatihan berbasis kompetensi Open Water Scuba Diver yang dikeluarkan oleh BPVP atau BPVP Binaannya, atau",
+   "Surat keterangan telah lulus pelatihan yang dikeluarkan oleh BPVP atau BPVP Binaannya, atau",
+   "Foto copy sertifikat pelatihan Upskilling/Reskilling bidang Open Water Scuba Diver berbasis kompetensi yang dikeluarkan oleh BPVP atau BPVP Binaannya"
+  ],
+  "administratif": [
+   "Foto copy KTP",
+   "Pas Foto terbaru 3 x 4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Open Water SCUBA Diver",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "R.93PWD01.001.2",
+    "judul": "Mempresentasikan keterampilan dasar selam",
+    "elemen": [
+     {
+      "judul": "Mendeskripsikan Dasar-Dasar Penyelaman",
+      "kuk": [
+       "Jenis, fungsi, dan penggunaan peralatan selam diidentifikasi sesuai standar selam rekreasi",
+       "Pengaruh hukum fisika pada penyelaman diidentifikasi sesuai teori penyelaman",
+       "Jenis, penyebab, dan penanganan penyakit penyelaman disampaikan sesuai dengan teori penyelaman",
+       "Pengetahuan dasar lingkungan selam disampaikan berdasarkan kondisi titik penyelaman",
+       "Komunikasi dengan hand signal didemonstrasikan sesuai standar",
+       "Perencanaan penyelaman yang aman dengan tabel selam dan dive computer disampaikan sesuai standar",
+       "Pengelolaan pemakaian udara secara aman disampaikan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Mengaplikasikan Pengetahuan Dasar Selam pada Kegiatan Penyelaman",
+      "kuk": [
+       "Saluran pernapasan di dalam air dikendalikan sesuai prosedur",
+       "Situasi darurat kehabisan udara ditangani sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menerapkan Keterampilan Dasar Selam",
+      "kuk": [
+       "Prosedur pre-dive safety check diterapkan sesuai standar",
+       "Teknik masuk ke dalam air didemonstrasikan sesuai prosedur",
+       "Teknik keluar dari air didemonstrasikan sesuai prosedur",
+       "Teknik turun ke kedalaman air dilakukan sesuai prosedur",
+       "Teknik naik ke permukaan air dilakukan sesuai prosedur",
+       "Situasi darurat kehabisan udara di dalam air ditangani sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Memelihara Peralatan Selam",
+      "kuk": [
+       "Peralatan selam diperiksa secara teratur sesuai anjuran pabrikan",
+       "Peralatan selam dirawat secara teratur sesuai standar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "R.93PWD01.002.3",
+    "judul": "Menilai perlengkapan untuk keselamatan penyelaman dan keadaan darurat",
+    "elemen": [
+     {
+      "judul": "Mengaplikasikan Tahapan untuk Mengurangi Risiko Kecelakaan Penyelaman",
+      "kuk": [
+       "Fungsi peralatan selam sebelum penyelaman diperiksa sesuai prosedur",
+       "Jumlah pemberat wisatawan digunakan sesuai prosedur",
+       "Perbaikan dasar peralatan selam dilakukan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menangani Keadaan Darurat yang Berkaitan dengan Suplai Udara",
+      "kuk": [
+       "Keadaan darurat dalam situasi kurang udara di bawah air ditangani secara aman sesuai prosedur",
+       "Keadaan darurat dalam situasi habis udara di bawah air ditangani secara aman sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menangani Keadaan Darurat yang Berkaitan dengan Lingkungan Alam Spesifik",
+      "kuk": [
+       "Potensi darurat titik selam diidentifikasi sesuai prosedur",
+       "Keadaan darurat titik selam ditangani sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "R.93PWD01.003.2",
+    "judul": "Mengidentifikasi kondisi titik penyelaman sesuai dengan klasifikasinya",
+    "elemen": [
+     {
+      "judul": "Menentukan Lokasi Penyelaman",
+      "kuk": [
+       "Titik koordinat penyelaman diidentifikasi sesuai standar",
+       "Titik koordinat penyelaman diinformasikan sesuai prosedur",
+       "Tingkat kesulitan lokasi penyelaman diinformasikan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menetapkan potensi bahaya dari setiap lokasi penyelaman",
+      "kuk": [
+       "Informasi potensi bahaya dikumpulkan",
+       "Potensi bahaya di lokasi penyelaman diidentifikasi sesuai prosedur",
+       "Daftar pengendalian potensi bahaya disusun sesuai prosedur"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

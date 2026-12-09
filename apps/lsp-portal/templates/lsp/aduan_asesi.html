@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block title %}Banding & Keluhan{% endblock %}{% block content %}
+<h4>Banding & Keluhan</h4>
+<div class="row g-4"><div class="col-lg-6"><div class="card p-3"><h6>Ajukan</h6>
+<p class="sub">Banding: bila Anda tidak setuju dengan keputusan sertifikasi. Keluhan: atas layanan, proses, atau personel LSP.
+ Ditangani oleh personel yang tidak terlibat dalam asesmen Anda.</p>
+<form method="post">{% csrf_token %}{% for e in form.non_field_errors %}<div class="alert alert-danger py-2">{{ e }}</div>{% endfor %}
+ {% for f in form %}<div class="mb-2"><label class="form-label fw-semibold">{{ f.label }}</label>{{ f }}{% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endfor %}
+ <button class="btn btn-lsp">Kirim</button></form></div></div>
+<div class="col-lg-6"><div class="card p-3"><h6>Riwayat</h6>
+ {% for a in aduan %}<div class="border-bottom py-2"><b>{{ a.get_jenis_display }}</b> · {{ a.dibuat|date:"d M Y" }}
+  <span class="badge bg-secondary">{{ a.get_status_display }}</span><div class="small">{{ a.isi|truncatechars:160 }}</div>
+  {% if a.tanggapan %}<div class="small mt-1 p-2 bg-light"><b>Tanggapan LSP:</b> {{ a.tanggapan|linebreaksbr }}</div>{% endif %}</div>
+ {% empty %}<p class="sub">Belum ada.</p>{% endfor %}</div></div></div>
+{% endblock %}

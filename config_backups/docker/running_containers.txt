@@ -1,9 +1,15 @@
-NAMES                                   IMAGE                                PORTS
-9router                                 decolua/9router:latest               0.0.0.0:20128->20128/tcp, [::]:20128->20128/tcp
-n8n-direct                              docker.n8n.io/n8nio/n8n:latest       0.0.0.0:5678->5678/tcp, [::]:5678->5678/tcp
-coolify-sentinel                        coollabsio/sentinel:1.0.1            
-task-runners-fhxvbddaua6u7qvwu68dziub   n8nio/runners:2.10.2                 5680/tcp
-coolify                                 coollabsio/coolify:latest            8000/tcp, 8443/tcp, 9000/tcp, 0.0.0.0:8000->8080/tcp, [::]:8000->8080/tcp
-coolify-db                              postgres:15-alpine                   5432/tcp
-coolify-redis                           redis:7-alpine                       6379/tcp
-coolify-realtime                        coollabsio/coolify-realtime:1.0.17   0.0.0.0:6001-6002->6001-6002/tcp, [::]:6001-6002->6001-6002/tcp
+NAMES                                   IMAGE                            STATUS                  PORTS
+rocky-portal-web-1                      rocky/portal-lsp                 Up About an hour        127.0.0.1:18830->8000/tcp
+coolify-sentinel                        coollabsio/sentinel:1.1.10       Up 5 days (healthy)     
+coolify                                 coollabsio/coolify:4.7.10        Up 7 days (healthy)     8000/tcp, 8443/tcp, 0.0.0.0:6001-6002->6001-6002/tcp, [::]:6001-6002->6001-6002/tcp, 9000/tcp, 0.0.0.0:8000->8080/tcp, [::]:8000->8080/tcp
+coolify-db                              postgres:15-alpine               Up 7 days (healthy)     5432/tcp
+coolify-redis                           redis:7-alpine                   Up 7 days (healthy)     6379/tcp
+rocky-portal-db-1                       postgres:16-alpine               Up 7 days               5432/tcp
+rocky-lms-cron-1                        rocky/moodle:4.5                 Up 8 days               80/tcp
+rocky-lms-moodle-1                      rocky/moodle:4.5                 Up 8 days               127.0.0.1:18810->80/tcp
+rocky-lms-db-1                          mariadb:11.4                     Up 8 days               3306/tcp
+rocky-lsp-wordpress-1                   wordpress:6-php8.3-apache        Up 8 days               127.0.0.1:18820->80/tcp
+rocky-lsp-db-1                          mariadb:11.4                     Up 8 days               3306/tcp
+9router                                 decolua/9router:latest           Up 12 days              0.0.0.0:20128->20128/tcp, [::]:20128->20128/tcp
+n8n-direct                              docker.n8n.io/n8nio/n8n:latest   Up 4 weeks              0.0.0.0:5678->5678/tcp, [::]:5678->5678/tcp
+task-runners-fhxvbddaua6u7qvwu68dziub   n8nio/runners:2.10.2             Up 2 months (healthy)   5680/tcp

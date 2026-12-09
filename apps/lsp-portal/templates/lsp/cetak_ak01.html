@@ -1,0 +1,48 @@
+{% extends "lsp/_cetak_base.html" %}{% block title %}FR.AK.01{% endblock %}{% block isi %}
+<h1>FR.AK.01. PERSETUJUAN ASESMEN DAN KERAHASIAAN</h1>
+<table>
+ <tr><td colspan="4">Persetujuan Asesmen ini untuk menjamin bahwa Asesi telah diberi arahan secara rinci tentang perencanaan dan proses asesmen</td></tr>
+ <tr><td rowspan="2" style="width:30%">Skema Sertifikasi<br>({{ sk.jenis }})*</td><td style="width:14%">Judul</td><td colspan="2">: {{ sk.nama }}</td></tr>
+ <tr><td>Nomor</td><td colspan="2">: {{ sk.nomor }}</td></tr>
+ <tr><td colspan="2">TUK</td><td colspan="2">: {% if tuk_ak01 %}{% if tuk_ak01.jenis == "sewaktu" %}Sewaktu / <span class="coret">Tempat Kerja</span> / <span class="coret">Mandiri</span>{% elif tuk_ak01.jenis == "tempat_kerja" %}<span class="coret">Sewaktu</span> / Tempat Kerja / <span class="coret">Mandiri</span>{% else %}<span class="coret">Sewaktu</span> / <span class="coret">Tempat Kerja</span> / Mandiri{% endif %}{% else %}Sewaktu / Tempat Kerja / Mandiri{% endif %} *</td></tr>
+ <tr><td colspan="2">Nama Asesor</td><td colspan="2">: {% if p.asesor %}{{ p.asesor }}{% if p.asesor.no_met %} ({{ p.asesor.no_met }}){% endif %}{% endif %}</td></tr>
+ <tr><td colspan="2">Nama Asesi</td><td colspan="2">: {{ a.nama_lengkap }}</td></tr>
+ <tr><td colspan="2" style="vertical-align:top">Bukti yang akan dikumpulkan :</td>
+  <td colspan="2">
+   <table class="plain" style="margin:0;width:100%">
+    <tr>
+     <td style="width:50%"><span class="box">{% if "portofolio" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Verifikasi Portofolio</td>
+     <td style="width:50%"><span class="box">{% if "reviu_produk" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Reviu Produk</td>
+    </tr>
+    <tr>
+     <td><span class="box">{% if "observasi" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Observasi Langsung</td>
+     <td><span class="box">{% if "terstruktur" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Kegiatan Terstruktur</td>
+    </tr>
+    <tr>
+     <td><span class="box">{% if "lisan" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Pertanyaan Lisan</td>
+     <td><span class="box">{% if "tertulis" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Pertanyaan Tertulis</td>
+    </tr>
+    <tr>
+     <td><span class="box">{% if "wawancara" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Hasil Pertanyaan Wawancara</td>
+     <td><span class="box">{% if "lainnya" in p.ak01_bukti %}☑{% else %}☐{% endif %}</span> Lainnya{% if p.ak01_bukti_lain %}: {{ p.ak01_bukti_lain }}{% else %} ……{% endif %}</td>
+    </tr>
+   </table>
+  </td>
+ </tr>
+ <tr><td rowspan="3" style="vertical-align:top">Pelaksanaan asesmen disepakati pada:</td><td>Hari/ Tanggal</td><td colspan="2">: {{ p.ak01_tanggal|default:p.jadwal.mulai|date:"d F Y" }}</td></tr>
+ <tr><td>Waktu</td><td colspan="2">: {{ p.ak01_waktu|default:"……………………" }}</td></tr>
+ <tr><td>TUK</td><td colspan="2">: {% if tuk_ak01 %}{{ tuk_ak01 }}{% endif %}</td></tr>
+ <tr><td colspan="4"><b>Asesi :</b><br>{% if p.ak01_asesi_banding %}☑ {% endif %}Bahwa saya telah mendapatkan penjelasan terkait hak dan prosedur banding asesmen dari asesor.</td></tr>
+ <tr><td colspan="4"><b>Asesor :</b><br>{% if p.ak01_asesor_setuju %}☑ {% endif %}Menyatakan tidak akan membuka hasil pekerjaan yang saya peroleh karena penugasan saya sebagai Asesor dalam pekerjaan Asesmen kepada siapapun atau organisasi apapun selain kepada pihak yang berwenang sehubungan dengan kewajiban saya sebagai Asesor yang ditugaskan oleh LSP.</td></tr>
+ <tr><td colspan="4"><b>Asesi :</b><br>{% if p.ak01_asesi_setuju %}☑ {% endif %}Saya setuju mengikuti asesmen dengan pemahaman bahwa informasi yang dikumpulkan hanya digunakan untuk pengembangan profesional dan hanya dapat diakses oleh orang tertentu saja.</td></tr>
+ <tr>
+  <td colspan="2"><b>Tanda tangan Asesor :</b><br>
+   <div class="ttd" style="margin-top:4px">{% if p.ak01_asesor_setuju %}Disetujui elektronik oleh {{ p.asesor }}<br>Tanggal : {{ p.ak01_tgl_asesor|date:"d F Y H:i" }} WIB{% else %}……………………………<br>Tanggal : ……………………{% endif %}</div>
+  </td>
+  <td colspan="2"><b>Tanda tangan Asesi :</b><br>
+   <div class="ttd" style="margin-top:4px">{% if p.ak01_asesi_setuju %}Disetujui elektronik oleh {{ a.nama_lengkap }}<br>Tanggal : {{ p.ak01_tgl_asesi|date:"d F Y H:i" }} WIB{% else %}……………………………<br>Tanggal : ……………………{% endif %}</div>
+  </td>
+ </tr>
+</table>
+<p style="font-size:8.5pt;margin-top:4px">* Coret yang tidak perlu</p>
+{% endblock %}

@@ -1,0 +1,230 @@
+{
+ "skema": "Pembuatan Sistem Informasi Pariwisata Berbasis Website",
+ "sumber": "17. Pelayanan dan Interpretasi Wisata Lokal < 14.MUK PRL DAN PENYESUAIAN < PENGAJUAN PRL 2026; 3. Menyediakan Layanan Front Office < 14.MUK PRL DAN PENYESUAIAN < PENGAJUAN PRL 2026; APL-01: DOKUMEN MUK/Pembuatan Sistem Informasi Pariwisata Berbasis W",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [
+  "J.620100.010.01"
+ ],
+ "apl01": {
+  "judul": "PEMBUATAN SISTEM INFORMASI PARIWISATA BERBASIS WEBSITE",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "J.620100.005.02",
+    "judul": "Mengimplementasikan User Interface",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "J.620100.010.01",
+    "judul": "Menerapkan Perintah Eksekusi Bahasa Pemrograman Berbasis Teks, Grafik, dan Multimedia",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "J.620100.019.02",
+    "judul": "Menggunakan Library atau Komponen Pre-existing",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan Kesiapan Informasi Pemandu Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.55HDR00.151.3",
+    "judul": "Memperbaharuai Pengetahuan Lokal",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "I.55HDR00.257.3",
+    "judul": "Menyajikan Informasi",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "Bukti–Bukti(KinerjaProduk,Portofolio,dan/atauPengetahuan)diidentifikasiberdasarkankriteriaunjukkerjadanpendekatanasesmen)",
+    "judul": "Jenis Bukti",
+    "standar": "Metode dan Perangkat Asesmen CL (Ceklis Observasi), DIT (Daftar Instruksi Terstruktur), DPL (Daftar Pertanyaa Lisan). DPT (Daftar Pertanyaan Tertulis), VPK (Verifikasi Pihak Ketiga), CVP (Ceklis Verifikasi Portofoliio), CRP (Ceklis Reviu Produk), PW (Pertanyaan Wawancara)"
+   },
+   {
+    "kode": "Hasilobservasidantanyajawabtentangmelakukanpemanduandiobjekwisata",
+    "judul": "L",
+    "standar": "Metode dan Perangkat Asesmen CL (Ceklis Observasi), DIT (Daftar Instruksi Terstruktur), DPL (Daftar Pertanyaa Lisan). DPT (Daftar Pertanyaan Tertulis), VPK (Verifikasi Pihak Ketiga), CVP (Ceklis Verifikasi Portofoliio), CRP (Ceklis Reviu Produk), PW (Pertanyaan Wawancara)"
+   },
+   {
+    "kode": "Hasilobservasidantanyajawabtentangmelakukaninterpretasidalampemanduanwisata",
+    "judul": "L",
+    "standar": "Metode dan Perangkat Asesmen CL (Ceklis Observasi), DIT (Daftar Instruksi Terstruktur), DPL (Daftar Pertanyaa Lisan). DPT (Daftar Pertanyaan Tertulis), VPK (Verifikasi Pihak Ketiga), CVP (Ceklis Verifikasi Portofoliio), CRP (Ceklis Reviu Produk), PW (Pertanyaan Wawancara)"
+   },
+   {
+    "kode": "Hasilobservasidantanyajawabtentangmengikutiprosedurkesehatan,keselamatandankeamananditempatkerja",
+    "judul": "L",
+    "standar": "Metode dan Perangkat Asesmen CL (Ceklis Observasi), DIT (Daftar Instruksi Terstruktur), DPL (Daftar Pertanyaa Lisan). DPT (Daftar Pertanyaan Tertulis), VPK (Verifikasi Pihak Ketiga), CVP (Ceklis Verifikasi Portofoliio), CRP (Ceklis Reviu Produk), PW (Pertanyaan Wawancara)"
+   },
+   {
+    "kode": "Ya",
+    "judul": "Tidak",
+    "standar": ""
+   },
+   {
+    "kode": "ApayangAndaketahuitentangtugasseorangTourGuide?",
+    "judul": "",
+    "standar": ""
+   },
+   {
+    "kode": "ApayangdimaksuddenganItinerary?",
+    "judul": "",
+    "standar": ""
+   },
+   {
+    "kode": "Apayangharusdilakukanketikamenjemputwisatawan?",
+    "judul": "",
+    "standar": ""
+   },
+   {
+    "kode": "TandaTanganAsesor",
+    "judul": "Nama & Tanda Tangan Supervisor (Jika ada)",
+    "standar": ""
+   },
+   {
+    "kode": "INSTRUMENASESMEN",
+    "judul": "Potensi Asesi **",
+    "standar": ""
+   }
+  ],
+  "dasar": [
+   "Foto Copy sertifikat pelatihan Pembuatan Sistem Informasi Wisata berbasis Website atau surat keterangan lulus pelatihan berbasis kompetensi Pembuatan Sistem Informasi Wisata berbasis Website yang dikeluarkan oleh BLK dan BLK Binaannya atau",
+   "Foto Copy sertifikat pelatihan atau surat keterangan lulus Upskilling / Re-skilling bidang Pembuatan Sistem Informasi Wisata berbasis Website berbasis kompetensi yang dikeluarkan oleh BLK dan BLK Binaannya"
+  ],
+  "administratif": [
+   "Foto Copy KTP",
+   "Pas Foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pembuatan Sistem Informasi Pariwisata Berbasis Website",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.151.3",
+    "judul": "Memperbaharui pengetahuan lokal",
+    "elemen": [
+     {
+      "judul": "Mengembangkan pengetahuan lokal",
+      "kuk": [
+       "Sumber-sumber informasi mengenai area lokal diidentifikasi dan diakses secara benar",
+       "Informasi dicatat dan diarsipkan untuk penggunaan selanjutnya",
+       "Informasi yang secara umum diminta oleh tamu diidentifikasi dan diperoleh secara benar"
+      ]
+     },
+     {
+      "judul": "Memperbaharui pengetahuan lokal",
+      "kuk": [
+       "Riset informasi formal dan informal digunakan untuk memperbaharui pengetahuan lokal",
+       "Pengetahuan yang telah diperbaharui disampaikan kepada tamu dan rekan kerja secara tepat dan digunakan untuk kepentingan aktivitas sehari-hari"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.157.3",
+    "judul": "Menyajikan informasi",
+    "elemen": [
+     {
+      "judul": "Mencari informasi",
+      "kuk": [
+       "Mengidentifikasi jenis sumber informasi yang ada dan uang akurat harus secara benar",
+       "Mengakses dan menilai sumber informasi atas relevansinya dan berlakunya",
+       "Memperoleh informasi dalam alur"
+      ]
+     },
+     {
+      "judul": "Menyiapkan dan menyajikan informasi",
+      "kuk": [
+       "Meninjau kembali dan memilih informasi sesuai dengan kebutuhan tertentu",
+       "Membuarkan draft bila perlu teks yang meliputi seluruh informasi yang sesuai",
+       "Menyediakan, menstrukturkan dan menyatakan jenis informasi dengan cara yang singkat dan jelas",
+       "Menyajikan informasi dengan cara yang profesional sesuai dengan keadaannya",
+       "Menyediakan informasi bagi orang yang tepat dalam alur waktu yang sudah ditentukan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.620100.005.02",
+    "judul": "Mengimplementasikan user interface",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi keunggulan berdasarkan jenis destinasi wisata",
+      "kuk": [
+       "Mengidentifikasi rancangan user interface sesuai kebutuhan",
+       "Mengidentifikasi komponen user interface dialog sesuai konteks rancangan proses",
+       "Menjelaskan urutan dari akses komponen user interface dialog",
+       "Membuat simulasi (mock-up) daari aplikasi yang akan dikembangkan"
+      ]
+     },
+     {
+      "judul": "Melakukan implementasi rancangan user interface",
+      "kuk": [
+       "Menerapkan menu program sesuai dengan rancangan program",
+       "Mengatur penempatan user interface dialog ecara sekuensial",
+       "Menyesuaikan setting aktif pasif komponen user interfcae dialog dengan urutan alur proses",
+       "Menentukan bentuk style dari komponen user interface",
+       "Menjadikan penerapan simulasi suatu proses yang sesungguhnya"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "J.620100.019.02",
+    "judul": "Menggunakan library atau komponen pre-existing",
+    "elemen": [
+     {
+      "judul": "Melakukan pemilihan unit-unit reuse yang potensial",
+      "kuk": [
+       "Mengidentifikasi class unit-unit reuse (dari aplikasi lain) yang sesuai",
+       "Menghitung keuntungan efisiensi dari pemanfaatan komponen reuse",
+       "Tidak melanggar lisensi, hak cipta dan ahak paten dalam pemanfaatan komponen reuse tersebut"
+      ]
+     },
+     {
+      "judul": "Melakukan integrasi library atau komponen pre-existing dengan source code yang ada",
+      "kuk": [
+       "Mengidentifikasi ketergantungan anatar unit",
+       "Menghindari penggunaan komponen yang sudah obsolete",
+       "Menerapkan program yang telah dihubungkan dengan library"
+      ]
+     },
+     {
+      "judul": "Melakukan pembaharuan library atau komponen pre-existing yang digunakan",
+      "kuk": [
+       "Mengidentifikasi cara-cara pembaharuan library atau komponen pre-existing",
+       "Melakukan pembaharuan library atau komponen pre-existing berhasil"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.79JPR21.002.2",
+    "judul": "Mengorganisasikan kesiapan informasi pemanduan wisata",
+    "elemen": [
+     {
+      "judul": "Menyusun informasi umum destinasi wisata",
+      "kuk": [
+       "Informasi umum diidentifikasi berdasarkan karakteristik wisata",
+       "Informasi umum disusun sesuai dengan karakter wisatawan",
+       "Berbagai jenis informasi umum yang tersusun didokumentasikan sesuai dengan paket wisata"
+      ]
+     },
+     {
+      "judul": "Menyusun informasi lokal destinasi wisata",
+      "kuk": [
+       "Informasi lokal ditentukan sesuai dengan tujuan wisata",
+       "Informasi praktis wisata lokal dirancang untuk pilihan destinasi wisata",
+       "Informasi wisata lokal berdasarkan profil wisatawan disusun dalam berbagai paket wisata yang menarik",
+       "Informasi lokal terkait berbagai jenis wisata didokumentasikan untuk infomasi yang berkualitas"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{% extends "base.html" %}{% block title %}Akun asesor{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+ <h4 class="m-0">Akun Asesor</h4>
+ <a class="btn btn-sm btn-lsp" href="{% url 'asesor_buat' %}">+ Tambah Asesor</a>
+</div>
+<p class="sub">Asesor masuk portal dengan <b>Google</b> memakai email yang tercatat di sini. Untuk asesor yang belum punya email
+di data, ada dua cara:</p>
+<ol class="sub">
+ <li><b>Isi email</b> bila Anda tahu alamat Gmail-nya. Asesor langsung bisa masuk dengan Google.</li>
+ <li><b>Tautkan akun</b> bila asesor sudah <b>mendaftar sendiri</b> di portal (otomatis tercatat sebagai asesi). Pilih akunnya,
+ dan akun itu berubah menjadi akun asesor. No. MET dan skema ikut terbawa.</li>
+</ol>
+
+<div class="card p-3 mb-4"><h5>Belum bisa masuk — belum ada email ({{ tanpa_email|length }})</h5>
+<div class="table-responsive"><table class="table table-sm align-middle m-0">
+<tr><th>Nama</th><th>No. MET</th><th style="min-width:260px">Isi email</th><th style="min-width:320px">atau tautkan akun yang daftar sendiri</th><th class="text-end">Aksi</th></tr>
+{% for a in tanpa_email %}<tr>
+ <td>{{ a }}</td><td class="small">{{ a.no_met|default:"—" }}</td>
+ <td><form method="post" class="d-flex gap-1">{% csrf_token %}<input type="hidden" name="aksi" value="email"><input type="hidden" name="profil" value="{{ a.pk }}">
+  <input type="email" name="email" class="form-control form-control-sm" placeholder="nama@gmail.com" required><button class="btn btn-sm btn-lsp">Simpan</button></form></td>
+ <td>{% if calon %}<form method="post" class="d-flex gap-1" onsubmit="return confirm('Tautkan akun ini sebagai asesor {{ a|escapejs }}? Akun tersebut tidak lagi berperan sebagai asesi.')">{% csrf_token %}
+  <input type="hidden" name="aksi" value="tautkan"><input type="hidden" name="profil" value="{{ a.pk }}">
+  <select name="akun" class="form-select form-select-sm" required><option value="">— pilih akun —</option>
+  {% for u in calon %}<option value="{{ u.pk }}">{{ u.email }}{% if u.asesi %} — {{ u.asesi.nama_lengkap }}{% elif u.get_full_name %} — {{ u.get_full_name }}{% endif %} ({{ u.date_joined|date:"d/m/Y" }})</option>{% endfor %}
+  </select><button class="btn btn-sm btn-outline-secondary">Tautkan</button></form>
+  {% else %}<span class="sub small">Belum ada akun yang mendaftar sendiri.</span>{% endif %}</td>
+ <td class="text-end text-nowrap">
+  <a class="small" href="{% url 'asesor_ubah' a.pk %}">Ubah</a>
+  <form method="post" action="{% url 'asesor_hapus' a.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus asesor {{ a|escapejs }}?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>
+ </td></tr>
+{% empty %}<tr><td colspan="5" class="sub">Semua asesor sudah punya email.</td></tr>{% endfor %}
+</table></div></div>
+
+<div class="card p-3"><h5>Sudah punya email ({{ dengan_email|length }})</h5>
+<div class="table-responsive"><table class="table table-sm align-middle m-0">
+<tr><th>Nama</th><th>Email</th><th>No. MET</th><th>Askom berlaku s.d.</th><th>Skema</th><th>Terakhir masuk</th><th class="text-end">Aksi</th></tr>
+{% for a in dengan_email %}<tr>
+ <td>{{ a }}</td><td class="small">{{ a.user.email }}</td><td class="small">{{ a.no_met|default:"—" }}</td>
+ <td class="small">{% if a.berlaku_sampai %}<span class="{% if a.berlaku_sampai < hari_ini %}text-danger{% endif %}">{{ a.berlaku_sampai|date:"d/m/Y" }}</span>{% else %}—{% endif %}</td>
+ <td class="small">{{ a.skema.all|length }}</td><td class="small">{{ a.user.last_login|date:"d/m/Y H:i"|default:"belum pernah" }}</td>
+ <td class="text-end text-nowrap">
+  <a class="small" href="{% url 'asesor_ubah' a.pk %}">Ubah</a>
+  <form method="post" action="{% url 'asesor_hapus' a.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus asesor {{ a|escapejs }}?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>
+  <details class="d-inline-block ms-1 text-start"><summary class="small">email</summary><form method="post" class="d-flex gap-1 mt-1">{% csrf_token %}<input type="hidden" name="aksi" value="email"><input type="hidden" name="profil" value="{{ a.pk }}">
+   <input type="email" name="email" class="form-control form-control-sm" value="{{ a.user.email }}" required><button class="btn btn-sm btn-lsp">Simpan</button></form></details>
+ </td></tr>
+{% endfor %}</table></div>
+<p class="sub small mt-2 mb-0">Gunakan tombol <b>+ Tambah Asesor</b> atau <b>Ubah</b> untuk mengatur nama, email Google, No. MET, masa berlaku, dan daftar skema kompetensi.</p></div>
+{% endblock %}

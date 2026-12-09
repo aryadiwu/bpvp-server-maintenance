@@ -1,0 +1,38 @@
+# LMS Kejuruan TIK (Moodle 4.5 LTS). Rahasia di .env (chmod 600, tidak di git). Hanya terbuka ke nginx host (127.0.0.1).
+name: rocky-lms
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci", "--innodb-file-per-table=1"]
+    environment:
+      MARIADB_DATABASE: moodle
+      MARIADB_USER: moodle
+      MARIADB_PASSWORD: ${MOODLE_DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes: [db:/var/lib/mysql]
+  moodle:
+    build: .
+    image: rocky/moodle:4.5
+    restart: unless-stopped
+    depends_on: [db]
+    environment:
+      MOODLE_DB_PASSWORD: ${MOODLE_DB_PASSWORD}
+    volumes:
+      - moodledata:/var/www/moodledata
+      - ./config.php:/var/www/html/config.php:ro
+    ports: ["127.0.0.1:18810:80"]
+  cron:
+    image: rocky/moodle:4.5
+    restart: unless-stopped
+    depends_on: [moodle]
+    user: www-data
+    environment:
+      MOODLE_DB_PASSWORD: ${MOODLE_DB_PASSWORD}
+    volumes:
+      - moodledata:/var/www/moodledata
+      - ./config.php:/var/www/html/config.php:ro
+    entrypoint: ["sh", "-c", "while true; do php /var/www/html/admin/cli/cron.php >/dev/null 2>&1; sleep 60; done"]
+volumes:
+  db:
+  moodledata:

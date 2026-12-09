@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% load socialaccount %}{% block title %}Masuk{% endblock %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-md-6 col-lg-5">
+<div class="card p-4">
+ <div class="d-flex align-items-center gap-3 mb-3">
+  <img src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="Logo LSP" width="44" height="44" style="object-fit:contain;border-radius:10px;background:rgba(255,255,255,.88);padding:4px;border:1px solid rgba(255,255,255,.9)">
+  <div>
+   <h4 class="mb-0">Masuk ke Portal Sertifikasi</h4>
+   <p class="sub mb-0">Pendaftaran uji kompetensi LSP P2 BPVP Belitung</p>
+  </div>
+ </div>
+ <a class="btn w-100 py-2 mb-3" style="background:rgba(255,255,255,.78);border:1.5px solid rgba(255,255,255,.95)" href="{% provider_login_url 'google' %}">
+  <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18" class="me-2" alt="">Masuk dengan Google (asesi)</a>
+ <div class="text-center sub my-2">atau dengan email / username</div>
+ <form method="post" action="{% url 'account_login' %}">{% csrf_token %}
+  {% if form.errors %}<div class="alert alert-danger py-2 small">{% for e in form.non_field_errors %}{{ e }} {% endfor %}{% for f in form %}{% for e in f.errors %}{{ e }} {% endfor %}{% endfor %}</div>{% endif %}
+  <input class="form-control mb-2" type="text" name="login" placeholder="Email atau username" required>
+  <input class="form-control mb-3" type="password" name="password" placeholder="Kata sandi" required>
+  <button class="btn btn-lsp w-100">Masuk</button>
+ </form>
+ <p class="sub mt-3 mb-0">Belum punya akun? <a href="{% url 'account_signup' %}">Daftar sebagai asesi</a>.<br>Asesor &amp; petugas LSP: akun dibuat oleh admin.</p>
+</div></div></div>
+{% endblock %}

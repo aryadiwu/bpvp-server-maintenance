@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<h4>Penugasan Asesor</h4>{% if prof %}<p class="sub">No. MET {{ prof.no_met|default:"—" }}{% if prof.berlaku_sampai %} · berlaku s.d. {{ prof.berlaku_sampai|date:"d M Y" }}{% endif %}</p>{% endif %}
+{% if not prof %}<div class="alert alert-warning">Profil asesor belum dibuat oleh admin.</div>{% endif %}
+<div class="card p-3 mb-3"><h5>Jadwal</h5>{% for j in jadwal %}<div class="border-bottom py-2 d-flex justify-content-between align-items-center flex-wrap gap-2"><div><b>{{ j.skema }}</b> · {{ j.mulai|date:"d M Y" }} · {{ j.tuk|default:"TUK menyusul" }} · {{ j.n }} pendaftar</div><div class="d-flex gap-2 small"><a href="{% url 'jadwal_ak05' j.pk %}">Isi FR.AK.05</a> · <a target="_blank" href="{% url 'jadwal_cetak' j.pk 'hadir' %}">Daftar Hadir</a> · <a target="_blank" href="{% url 'jadwal_cetak' j.pk 'surat-tugas' %}">Surat Tugas</a></div></div>{% empty %}<p class="sub">Belum ada penugasan.</p>{% endfor %}</div>
+<div class="card p-3"><h5>Asesi yang ditugaskan</h5><table class="table table-sm"><tr><th>Asesi</th><th>Skema</th><th>Status</th><th>Rekomendasi</th><th></th></tr>
+{% for p in asesi %}<tr><td>{{ p.asesi }}</td><td>{{ p.jadwal.skema }}</td><td>{{ p.get_status_display }}</td><td>{{ p.get_rekomendasi_apl02_display|default:"—" }}</td><td><a href="{% url 'pendaftaran_detail' p.pk %}">Buka</a>{% if p.status == "diterima" or p.status == "asesmen" %} · <a href="{% url 'asesmen' p.pk %}">{% if p.rekomendasi_akhir %}Ubah asesmen{% else %}Isi asesmen{% endif %}</a>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="5" class="sub">Belum ada asesi.</td></tr>{% endfor %}</table></div>
+{% endblock %}

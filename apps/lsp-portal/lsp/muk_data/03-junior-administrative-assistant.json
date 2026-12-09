@@ -1,0 +1,253 @@
+{
+ "skema": "Junior Administrative Assistant",
+ "sumber": "APL-01: DOKUMEN MUK/JUNIOR ADMINISTRATIVE ASSISTANT/MUK JAA.pdf; DOKUMEN MUK/JUNIOR ADMINISTRATIVE ASSISTANT/MUK JAA.pdf (PDF)",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [
+  "BHS.IS02.002.01",
+  "BHS.IS02.004.01",
+  "BHS.IS02.009.01"
+ ],
+ "apl01": {
+  "judul": "Junior Administrative Assistant",
+  "nomor": "",
+  "units": [],
+  "dasar": [
+   "Foto copy Sertifikat Pelatihan Junior Administrative Assistant, atau",
+   "Foto copy Sertifikat Upskilling/Re-skilling bidang Junior Administrative Assistant"
+  ],
+  "administratif": []
+ },
+ "apl02": {
+  "judul": "Junior Administrative Assistant",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "BHS.IS01.004.01",
+    "judul": "Melakukan panggilan telepon / Making telephone calls",
+    "elemen": [
+     {
+      "judul": "Melakukan penggilan telepon",
+      "kuk": [
+       "Salam diungkapkan dengan benar. Identitas diri dan institusi diungkapkan",
+       "Orang atau departemen yang dituju disebutkan dengan jelas",
+       "Alasan menelepon disampaikan dengan tepat"
+      ]
+     },
+     {
+      "judul": "Mengakhiri dan menutup pembicaraan telepon",
+      "kuk": [
+       "Kalimat-kalimat penutup pembicaraan telepon diungkapkan",
+       "Salam penutup diucapkan dengan sopan Menjelaskan Tentang Profil Institusi/Describing The Institution Profile"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS01.005.01",
+    "judul": "Menjelaskan tentang profil institusi / Describing the institution profile",
+    "elemen": [
+     {
+      "judul": "Menjelaskan kegiatan institusi secara umum",
+      "kuk": [
+       "Spesifikasi produk/jasa dijelaskan",
+       "Fungsi personal dalam organisasi dijelaskan"
+      ]
+     },
+     {
+      "judul": "Menjelaskan kegiatan institusi sesuai dengan permintaan pelanggan",
+      "kuk": [
+       "Pertanyaan pelanggan mengenai kegiatan institusi dijawab dengan tata bahasa dan perbendaharaan kata yang baik dan benar",
+       "Pertanyaan pelanggan dijawab melalui telepon, faksimile dan e-mail. Meninggalkan Pesan Melalui Telepon/Leaving Messages By Telephone"
+      ]
+     },
+     {
+      "judul": "Menghubungi orang/departemen yang dituju",
+      "kuk": [
+       "Orang yang dituju ditelepon",
+       "Alasan menelepon diungkapkan",
+       "Keinginan meninggalkan pesan diungkapkan"
+      ]
+     },
+     {
+      "judul": "Meninggalkan pesan",
+      "kuk": [
+       "Pesan disampaikan secara singkat dan jelas termasuk identitas diri dan nama instansi/ perusahaan",
+       "Isi pesan diulang agar lebih jelas",
+       "Ejaan internasional disampaikan jika diperlukan"
+      ]
+     },
+     {
+      "judul": "Mengakhiri percakapan telepon",
+      "kuk": [
+       "Ucapan terima kasih diungkapkan kepada penerima pesan",
+       "Salam perpisahan diungkapkan"
+      ]
+     },
+     {
+      "judul": "Menyapa tamu",
+      "kuk": [
+       "Ungkapan salam diucapkan. Bantuan ditawarkan",
+       "Identitas dan kebutuhan tamu ditanyakan",
+       "Percakpapan ringan (small talk) dilakukan"
+      ]
+     },
+     {
+      "judul": "Mengantar tamu",
+      "kuk": [
+       "Tamu diantar ke tempat yang dituju",
+       "Tamu dipertemukan dengan orang yang dituju"
+      ]
+     },
+     {
+      "judul": "Melepas tamu mengakhiri kunjungannya",
+      "kuk": [
+       "Ungkapan terima kasih untuk kunjungan tamu diucapkan",
+       "Percakapan ringan dengan tamu dilakukan",
+       "Salam perpisahan diucapkan",
+       "Semua percakapan dilakukan dengan menggunakan intonasi yang sopan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS01.006.01",
+    "judul": "Melakukan percakapan sehari-hari tingkat dasar di tempat kerja / Basic daily conversations at work",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi rutin dengan rekan kerja mengenai hal-hal yang berkaitan dengan kegiatan sehari-hari di tempat kerja",
+      "kuk": [
+       "Saran dan pendapat dikemukakan Penjelasan disampaikan",
+       "Penjelasan ulang diminta"
+      ]
+     },
+     {
+      "judul": "Melakukan komunikasi rutin dengan pelanggan mengenai hal-hal yang berkaitan dengan kegiatan institusi",
+      "kuk": [
+       "Bantuan ditawarkan",
+       "Permintaan maaf diungkapkan Penjelasan diberikan Informasi diberikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS02.005.01",
+    "judul": "Menyebutkan dan menjelaskan peralatan kantor / Describing office equipment",
+    "elemen": [
+     {
+      "judul": "Menyebutkan peralatan kantor",
+      "kuk": [
+       "Nama-nama peralatan kantor diidentifikasi Permintaan maaf diungkapkan",
+       "Jenis peralatan kantor disebutkan."
+      ]
+     },
+     {
+      "judul": "Menjelaskan kegunaan dan cara kerja peralatan kantor",
+      "kuk": [
+       "Kegunaan peralatan kantora dijelaskan",
+       "Cara penggunaan peralatan kantor dijelaskan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS02.006.01",
+    "judul": "Menangani surat masuk dan keluar / Mail handling",
+    "elemen": [
+     {
+      "judul": "Menangani Surat masuk",
+      "kuk": [
+       "Surat yang diterima, dibaca untuk dipilah",
+       "Surat yang diklasifikasikan penting atau rahasia dicatat secara baik dan benar dalam buku ekspedisi"
+      ]
+     },
+     {
+      "judul": "Menangani Surat keluar",
+      "kuk": [
+       "Surat yang dikirim diperiksa kelengkapannya",
+       "Tujuan surat dipastikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS02.007.01",
+    "judul": "Menggunakan istilah-istilah komputer / Using computer terminology",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi bagian1bagian desktop komputer",
+      "kuk": [
+       "Bagian-bagian perangkat keras /hardware desktop komputer disebutkan. Misal: LCD monitor, CD/DVD-ROM drive atau mouse",
+       "Bagian-bagian perangkat lunak/ software desktop komputer disebutkan. Misal: Corel1Graphic, atau desktop publishing, Microsoft Office"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan komputer untuk menunjang pekerjaan",
+      "kuk": [
+       "Komputer dioperasikan dengan tepat",
+       "Data diakses melalui internet"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IS02.008.01",
+    "judul": "Membuat janji temu / Making appointments",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi untuk membuat janji temu",
+      "kuk": [
+       "Pihak yang akan ditemui dihubungi dengan menerapkan tatacara berkomunikasi yang baik",
+       "Maksud pertemuan diutarakan dengan baik dan benar"
+      ]
+     },
+     {
+      "judul": "Mencatat jadual dan tujuan pertemuan",
+      "kuk": [
+       "Jadual dan tujuan pertemuan serta nama orang yang akan ditemui dicatat di buku agenda",
+       "Pencatatan dilakukan sesuai dengan kaidah penulisan yang benar"
+      ]
+     },
+     {
+      "judul": "Mengkonfirmasikan rencana pertemuan",
+      "kuk": [
+       "Surat konfirmasi ditulis dan dikirim kepada pihak yang akan ditemui",
+       "Pihak yang akan ditemui dihubungi kembali melalui telepon untuk menanyakan kepastian pertemuan"
+      ]
+     },
+     {
+      "judul": "Menjelaskan perubahan rencana pertemuan",
+      "kuk": [
+       "Permintaan maaf diucapkan jika perubahan rencana pertemuan dilakukan oleh pihak kita, disertai penjelasan perubahan",
+       "Perubahan rencana pertemuan, alasan serta perubahan waktu dan tempat dicatat",
+       "Hasil pembicaraan di telepon disampaikan kepada atasan"
+      ]
+     },
+     {
+      "judul": "Menerapkan aturan umum tentang korespondensi niaga tingkat dasar",
+      "kuk": [
+       "Jenis surat diidentifikasi dan dipilih pada tingkat ini adalah surat permohonan (Letter of Inquiry), surat penawaran (Letter of Offer), surat pemesanan (Letter of Order) surat permintaan (Letter of Request)",
+       "Format surat, termasuk bagian-bagian surat, dikenali dan dipilih."
+      ]
+     },
+     {
+      "judul": "Membuat berbagai surat niaga",
+      "kuk": [
+       "Surat ditulis sesuai dengan jenis surat yang dikehendaki dan menggunakan format yang benar.",
+       "Bahasa Inggris yang digunakan sesuai dengan jenis surat.",
+       "Isi surat diperiksa dan diperbaiki sesuai dengan keperluan dan aturan surat menyurat dalam Bahasa Inggris",
+       "Bahasa surat diteliti untuk dipastikan baik dan benar, termasuk ejaan, tata bahasa, susunan kalimat dan tanda-tanda baca, juga tidak ada kata-kata atau kalimat yang janggal;surat harus jelas, padat, ringkas, sopan dan betul bahasanya (5C : Clear, Complete, Concise, Courteous, Correct)",
+       "Lampiran disertakan bilamana perlu, dan dinyatakan di akhir surat setelah kata cc, bila ada"
+      ]
+     },
+     {
+      "judul": "Membaca dan menjawab surat yang diterima",
+      "kuk": [
+       "Surat yang diterima, dibaca dengan seksama (previewing, scanning, skimming, guessing word meaning, making inferences) dan dipilah berdasarkan surat internal atau eksternal dan apakah perlu dijawab atau tidak",
+       "Format, isi dan bahasa surat jawaban diteliti dan diperbaiki sehingga isinya jelas dan bahasa yang digunakan adalah Bahasa Inggris yang baik dan benar, mengikuti prinsip 5C di atas"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

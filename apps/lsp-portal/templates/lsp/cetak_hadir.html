@@ -1,0 +1,49 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Daftar Hadir Uji Kompetensi — {{ sk.nama }}</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Arial,Helvetica,sans-serif;font-size:10.5pt;color:#000;margin:0}
+.wrap{max-width:180mm;margin:0 auto;padding:10px}
+h1{font-size:12.5pt;margin:0 0 8px}h2{font-size:11pt;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse;margin-bottom:8px}tr{page-break-inside:avoid}
+td,th{border:1px solid #000;padding:4px 6px;vertical-align:top;text-align:left}th{background:#e8e8e8}
+.c{text-align:center}.w-l{width:30%}.w-t{width:2%}
+.kop{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #000;padding-bottom:4px;margin-bottom:10px;font-size:9pt}
+.ttd{font-size:8.5pt;color:#222}
+.aksi{position:sticky;top:0;background:#f4f6f8;padding:8px;text-align:right;border-bottom:1px solid #ccc}
+.aksi button{background:#2C4C63;color:#fff;border:0;padding:7px 14px;border-radius:5px;cursor:pointer}
+@media print{.aksi{display:none}.wrap{padding:0}}
+</style></head><body>
+<div class="aksi">Simpan sebagai PDF: pilih <i>Simpan sebagai PDF</i> pada jendela cetak. <button onclick="window.print()">Cetak / Simpan PDF</button></div>
+<div class="wrap"><div class="kop"><b>LSP P2 BPVP BELITUNG</b><span>Desa Keciput, Kec. Sijuk, Kab. Belitung · dicetak {% now "d/m/Y H:i" %}</span></div>
+
+<h1>DAFTAR HADIR PESERTA &amp; ASESOR UJI KOMPETENSI</h1>
+<table>
+ <tr><td class="w-l">Skema Sertifikasi</td><td class="w-t">:</td><td><b>{{ sk.nama }}</b> ({{ sk.jenis }})</td></tr>
+ <tr><td>Tempat Uji Kompetensi (TUK)</td><td>:</td><td>{{ tuk|default:"—" }}</td></tr>
+ <tr><td>Hari / Tanggal</td><td>:</td><td>{{ j.mulai|date:"d F Y" }}{% if j.selesai != j.mulai %} s.d. {{ j.selesai|date:"d F Y" }}{% endif %}</td></tr>
+</table>
+<h2>A. Daftar Hadir Peserta (Asesi)</h2>
+<table>
+ <thead><tr><th style="width:5%">No</th><th style="width:16%">No. Peserta</th><th style="width:30%">Nama Lengkap</th><th style="width:27%">Asal Pelatihan / Instansi</th><th style="width:22%">Tanda Tangan</th></tr></thead>
+ <tbody>
+  {% for p in peserta %}
+  <tr>
+   <td class="c">{{ forloop.counter }}</td>
+   <td>UJK-{{ j.pk|stringformat:"03d" }}-{{ p.pk|stringformat:"04d" }}</td>
+   <td>{{ p.asesi.nama_lengkap }}</td>
+   <td>{{ p.asal_pelatihan|default:p.asesi.institusi|default:"BPVP Belitung" }}</td>
+   <td style="height:26px">{{ forloop.counter }}.</td>
+  </tr>
+  {% empty %}<tr><td colspan="5">Belum ada peserta terdaftar.</td></tr>{% endfor %}
+ </tbody>
+</table>
+<h2>B. Daftar Hadir Asesor Kompetensi</h2>
+<table>
+ <thead><tr><th style="width:5%">No</th><th style="width:40%">Nama Asesor</th><th style="width:33%">No. Registrasi (MET)</th><th style="width:22%">Tanda Tangan</th></tr></thead>
+ <tbody>
+  {% for a in asesor_list %}
+  <tr><td class="c">{{ forloop.counter }}</td><td>{{ a }}</td><td>{{ a.no_met|default:"—" }}</td><td style="height:26px">{{ forloop.counter }}.</td></tr>
+  {% empty %}<tr><td colspan="4">Belum ada asesor ditugaskan.</td></tr>{% endfor %}
+ </tbody>
+</table>
+</div></body></html>

@@ -1,0 +1,381 @@
+{
+ "skema": "Petugas Keselamatan dan Kesehatan Kerja",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/10. Petugas K3",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "PETUGAS KESELAMATAN DAN KESEHATAN KERJA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.71KKK01.001.1",
+    "judul": "Merancang Strategi Pengendalian Risiko K3 di Tempat Kerja",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.002.1",
+    "judul": "Merancang Sistem Tanggap Darurat",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.003.1",
+    "judul": "Melakukan Komunikasi K3",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.004.1",
+    "judul": "Mengawasi Pelaksanaan Izin Kerja",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.005.1",
+    "judul": "Melakukan Pengukuran Faktor Bahaya di Tempat Kerja",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.007.1",
+    "judul": "Mengelola Tindakan Tanggap Darurat",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.008.1",
+    "judul": "Mengelola Alat Pelindung Diri (APD) di Tempat Kerja",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.010.1",
+    "judul": "Mengelola Sistem Dokumentasi K3",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   },
+   {
+    "kode": "M.71KKK01.013.1",
+    "judul": "Melakukan Investigasi Kecelakaan Kerja",
+    "standar": "SKKNI Nomor 38 Tahun 2019"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi Petugas Keselamatan dan kesehatan Kerja atau surat keterangan lulus pelatihan berbasis kompetensi Petugas Keselamatan dan kesehatan Kerja yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas Foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "PETUGAS KESELAMATAN DAN KESEHATAN KERJA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.71KKK01.001.1",
+    "judul": "Merancang Strategi Pengendalian Risiko K3 di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Merencanakan pengendalian risiko K3 di tempat kerja",
+      "kuk": [
+       "Hasil identifikasi faktor bahaya dianalisis pada setiap lokasi di tempat kerja",
+       "Faktor bahaya dinilai sesuai metode penilaian risiko K3 yang ditentukan"
+      ]
+     },
+     {
+      "judul": "Merancang pengendalian risiko K3 di tempat kerja sesuai hirarki",
+      "kuk": [
+       "Hasil penilaian risiko ditetapkan sesuai tingkat risiko K3",
+       "Pengendalian risiko K3 dirancang sesuai skala prioritas dan hirarki pengendalian"
+      ]
+     },
+     {
+      "judul": "Meninjau rancangan pengendalian kembali risiko K3 di tempat kerja",
+      "kuk": [
+       "Rancangan pengendalian risiko K3 dikomunikasikan kepada pihak-pihak terkait",
+       "Dokumen rancangan pengendalian risiko K3 diperbaiki sesuai hasil komunikasi"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil rancangan pengendalian risiko K3",
+      "kuk": [
+       "Rancangan pengendalian risiko K3 dikomunikasikan kepada pihak-pihak terkait",
+       "Dokumen hasil rancangan pengendalian risiko K3 dilaporkan pada atasan dan pihak terkait",
+       "Dokumen hasil rancangan pengendalian risiko K3 didokumentasikan sesuai Prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.002.1",
+    "judul": "Merancang Sistem Tanggap Darurat",
+    "elemen": [
+     {
+      "judul": "Merencanakan sistem tanggap darurat",
+      "kuk": [
+       "Potensi situasi dan kondisi darurat di tempat kerja diidentifikasi sesuai aktivitas kerja dan peraturan perundang undangan yang berlaku",
+       "Sumber daya berkaitan dengan tanggap darurat diidentifikasi berdasarkan ketersediaan dan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Membuat rancangan sistem tanggap darurat di tempat kerja",
+      "kuk": [
+       "Sistem tanggap darurat dibuat sesuai hasil identifikasi potensi situasi dan kondisi darurat",
+       "Sumber daya tanggap darurat ditetapkan pada lokasi sesuai kebutuhan dalam sistem tanggap darurat",
+       "Tim tanggap darurat ditentukan sesuai tanggung jawab dan wewenangnya"
+      ]
+     },
+     {
+      "judul": "Meninjau kembali rancangan sistem tanggap darurat",
+      "kuk": [
+       "Rancangan sistem tanggap darurat dikomunikasikan kepada pihak-pihak terkait di internal dan eksternal perusahaan",
+       "Dokumen rancangan sistem tanggap darurat disempurnakan sesuai hasil komunikasi"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil rancangan sistem tanggap darurat",
+      "kuk": [
+       "Hasil penyempurnaan rancangan sistem tanggap darurat disusun sesuai format",
+       "Dokumen hasil rancangan sistem tanggap darurat dilaporkan pada atasan dan pihak terkait",
+       "Dokumen hasil rancangan sistem tanggap darurat didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.004.1",
+    "judul": "Mengawasi Pelaksanaan Izin Kerja",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan ixzin kerja",
+      "kuk": [
+       "Jenis izin kerja diidentifikasi sesuai dengan aktivitas kerja",
+       "Prosedur izin kerja diidentifikasi sesuai ketentuan K3"
+      ]
+     },
+     {
+      "judul": "Mengawasi penerapan izin kerja di tempat kerja",
+      "kuk": [
+       "Pelaksanaan prosedur kerja dipantau sesuai izin kerja",
+       "Penyimpangan terhadap persyaratan izin kerja diidentifikasi sesuai peraturan yang berlaku"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil pengawasan izin kerja",
+      "kuk": [
+       "Penutupan izin kerja dilaporkan setelah pekerjaan selesai atau batas waktu yang ditentukan sesuai dengan prosedur",
+       "Laporan didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.005.1",
+    "judul": "Melakukan Pengukuran Faktor Bahaya di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan pengukuran faktor bahaya di tempat kerja",
+      "kuk": [
+       "Faktor bahaya di tempat kerja dikelompokkan sesuai hasil identifikasi",
+       "Formulir disiapkan untuk pengukuran faktor bahaya di tempat kerja",
+       "Sarana pengukuran disiapkan untuk mengambil data bahaya di tempat kerja"
+      ]
+     },
+     {
+      "judul": "Melaksanakan pengukuran faktor bahaya di tempat kerja",
+      "kuk": [
+       "Metode pengukuran faktor bahaya di tempat kerja ditentukan sesuai strategi sampling",
+       "Alat Pelindung Diri (APD) digunakan sesuai faktor bahaya di lingkungan kerja",
+       "Pengukuran faktor bahaya di tempat kerja dilakukan sesuai standar dan pemetaan titik sampling",
+       "Alat ukur faktor bahaya K3 digunakan sesuai prosedur",
+       "Hasil pengukuran dibandingkan dengan peraturan perundang-undangan atau standar yang berlaku"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil pengukuran bahaya ditempat kerja",
+      "kuk": [
+       "Laporan hasil pengukuran disusun sesuai format yang berlaku",
+       "Laporan disampaikan kepada atasan langsung",
+       "Laporan didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.007.1",
+    "judul": "Mengelola Tindakan Tanggap Darurat",
+    "elemen": [
+     {
+      "judul": "Merencanakan pelaksanaan tanggap darurat di tempat kerja",
+      "kuk": [
+       "Program, petugas dan peralatan tanggap darurat serta perlengkapannya diperiksa sesuai persyaratan K3",
+       "Sistem dan sarana komunikasi untuk tanggap darurat dipastikan masih berfungsi dengan baik"
+      ]
+     },
+     {
+      "judul": "Melaksanakan tanggap darurat di tempat kerja",
+      "kuk": [
+       "Program dan prosedur tanggap darurat diterapkan sesuai kondisi darurat yang terjadi",
+       "Tim tanggap darurat dipastikan menjalankan peran dan tugasnya",
+       "Peralatan tanggap darurat serta perlengkapannya digunakan sesuai kondisi darurat yang terjadi",
+       "Sistem dan sarana komunikasi tanggap darurat digunakan sesuai kondisi darurat yang terjadi"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi hasil pelaksanaan tanggap darurat di tempat kerja",
+      "kuk": [
+       "Pelaksanaan tanggap darurat dievaluasi sesuai dengan prosedur yang berlaku",
+       "Laporan hasil evaluasi disusun sesuai dengan format yang berlaku",
+       "Hasil evaluasi dilaporkan kepada pihak terkait di tempat kerja",
+       "Laporan hasil evaluasi didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.013.1",
+    "judul": "Melakukan Investigasi Kecelakaan Kerja",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan kegiatan investigasi kecelakaan kerja",
+      "kuk": [
+       "Tingkat keparahan dan keseringan diidentifikasi sesuai kejadian",
+       "Area/lokasi terjadinya kecelakaan diidentifikasi sesuai jenis kejadian",
+       "Sarana dan prasarana investigasi diinventarisir sesuai jenis kejadian",
+       "Personil dalam tim investigasi ditentukan sesuai peran dan tanggung jawab",
+       "Dokumen yang terkait investigasi disiapkan sesuai kebutuhan investigasi"
+      ]
+     },
+     {
+      "judul": "Melaksanakan kegiatan investigasi Kecelakaan kerja",
+      "kuk": [
+       "Lokasi kejadian diamankan sesuai dengan prosedur investigasi. i",
+       "Kondisi kejadian akibat kecelakaan didokumentasikan sesuai kebutuhan investigasi",
+       "Personil yang terkait kecelakaan ditentukan sesuai kejadian",
+       "Pencarian penyebab dan sub penyebab kecelakaan dilakukan dengan metode 5 W, dan 1 H",
+       "Rekomendasi atau tindakan perbaikan dibuat sesuai hasil investigasi"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil kegiatan investigasi kecelakaan kerja",
+      "kuk": [
+       "Laporan hasil investigasi kecelakaan disusun sesuai format peraturan perundang-undangan yang berlaku",
+       "Laporan hasil investigasi disampaikan ke pihak yang terkait",
+       "Laporan hasil investigasi didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.003.1",
+    "judul": "Melakukan Komunikasi K3",
+    "elemen": [
+     {
+      "judul": "Merencanakan proses kegiatan komunikasi K3",
+      "kuk": [
+       "Permasalahan K3 yang terjadi di tempat kerja diidentifikasi berdasarkan masukan dari pekerja",
+       "Permasalahan K3 yang terjadi di luar perusahaan dipertimbangkan sebagai masukan",
+       "Petugas K3 yang menangani komunikasi ditentukan tugas dan tanggung jawabnya",
+       "Sumber dan cara akses informasi diidentifikasi sesuai permasalahan K3"
+      ]
+     },
+     {
+      "judul": "Melaksanakan proses komunikasi K3",
+      "kuk": [
+       "Informasi tentang efektifitas pencegahan bahaya di tempat kerja dikomunikasikan kepada tenaga kerja sebagai masukan internal. Hasil pemeriksaan kebocoran dicatat sesuai dengan ketentuan",
+       "Informasi K3 yang membutuhkan kerjasama secara eksternal dikonsultasikan dengan pihak pemangku kepentingan",
+       "Informasi dan masukan secara internal dan eksternal dicatat sebagai bahan penanganan masalah K3 ditempat kerja",
+       "Informasi dan masukan secara internal dan eksternal tentang penanganan masalah K3 dikonfirmasikan dengan rekan kerja",
+       "Bahan komunikasi K3 dibuat sesuai hasil pembicaraan dengan rekan kerja",
+       "Metode komunikasi K3 dibuat sesuai dengan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Memonitor pelaksanaan tindak lanjut hasil komunikasi K3",
+      "kuk": [
+       "Bahan komunikasi K3 didistribusikan ke pihak terkait sesuai pengendalian permasalahan K3 di tempat kerja",
+       "Status penyebaran informasi dan penerapannya dipastikan sudah dilakukan oleh pihak terkait"
+      ]
+     },
+     {
+      "judul": "Melaporkan kegiatan komunikasi K3",
+      "kuk": [
+       "Laporan hasil komunikasi K3 disusun sesuai format yang berlaku",
+       "Laporan hasil komunikasi K3 disampaikan ke atasan dan pihak terkait",
+       "Laporan hasil komunikasi didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.008.1",
+    "judul": "Mengelola Alat Pelindung Diri (APD) di Tempat Kerja",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan APD yang diperlukan di tempat kerja",
+      "kuk": [
+       "Jenis dan spesifikasi APD ditentukan sesuai faktor bahaya di tempat kerja",
+       "Jumlah dan ketersediaan APD diidentifikasi sesuai kebutuhan di tempat kerja",
+       "Prosedur penyimpanan, penggunaan, pemeriksaan dan pemusnahan dipersiapkan sesuai dengan standar yang berlaku"
+      ]
+     },
+     {
+      "judul": "Memeriksa kondisi APD di tempat kerja",
+      "kuk": [
+       "Kelayakan fisik APD diperiksa sesuai dengan prosedur",
+       "Kelayakan fungsi APD diperiksa sesuai dengan prosedur",
+       "Kondisi APD yang tidak layak dipastikan tidak digunakan, diganti dan dimusnahkan sesuai peraturan perundang-undangan atau standar yang berlaku"
+      ]
+     },
+     {
+      "judul": "Kelayakan fisik APD diperiksa sesuai dengan prosedur",
+      "kuk": [
+       "Kelayakan fungsi APD diperiksa sesuai dengan prosedur",
+       "Kondisi APD yang tidak layak dipastikan tidak digunakan, diganti dan dimusnahkan sesuai peraturan perundang-undangan atau standar yang berlaku"
+      ]
+     },
+     {
+      "judul": "Melaporkan hasil pengelolaan APD",
+      "kuk": [
+       "Laporan hasil pengelolaan APD disusun sesuai format yang berlaku",
+       "Laporan hasil pengelolaan APD disampaikan ke pihak terkait",
+       "Laporan hasil pengelolaan APD didokumentasikan sesuai prosedur yang berlaku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.71KKK01.010.1",
+    "judul": "Mengelola Sistem Dokumentasi K3",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan sistem dokumentasi K3 yang dibutuhkan di tempat kerja",
+      "kuk": [
+       "Sumber dokumentasi K3 diidentifikasi berdasarkan kebutuhan aktivitas kerja",
+       "Pihak yang terkait diidentifikasi sesuai kebutuhan aktivitas kerja",
+       "Jenis media dokumentasi K3 diidentifikasi sesuai kebutuhan aktivitas kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pemenuhan sistem dokumentasi K3",
+      "kuk": [
+       "Prosedur pengendalian dokumen K3 dibuat berdasarkan kebutuhan aktivitas kerja",
+       "Jenis dan media penyebaran dokumen K3 diklasifikasikan berdasarkan kebutuhan aktivitas kerja",
+       "Dokumen K3 didistribusikan kepada pihak yang terkait"
+      ]
+     },
+     {
+      "judul": "Mempersiapkan sistem dokumentasi K3 yang dibutuhkan di tempat kerja",
+      "kuk": [
+       "Ketersediaan dokumen K3 ditinjau berdasarkan potensi bahaya dan tingkat risiko",
+       "Dokumen K3 dipastikan mudah diakses",
+       "Dokumen K3 dilakukan pemutakhiran sesuai peraturan perundang-undangan K3 dan perkembangan yang berlaku"
+      ]
+     },
+     {
+      "judul": "Mempersiapkan sistem dokumentasi K3 yang dibutuhkan di tempat kerja",
+      "kuk": [
+       "Laporan hasil evaluasi dokumen K3 disusun sesuai format yang berlaku",
+       "Laporan hasil evaluasi disampaikan kepada pihak terkait",
+       "Laporan didokumentasikan sesuai prosedur"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

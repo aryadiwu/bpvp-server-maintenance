@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}
+<div class="row g-4"><div class="col-lg-5"><div class="card p-3"><h5>Unggah Dokumen</h5>
+ <p class="sub">Wajib: {{ wajib|join:", " }}. Format JPG/PNG/PDF, maks. 5 MB.</p>
+ <form method="post" enctype="multipart/form-data">{% csrf_token %}{{ form.jenis }}<div class="my-2">{{ form.berkas }}</div>
+  {% for e in form.berkas.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+  <button class="btn btn-lsp">Unggah</button></form></div></div>
+<div class="col-lg-7"><div class="card p-3"><h5>Dokumen Saya</h5>
+ {% for d in dok %}<div class="border-bottom py-2 d-flex justify-content-between"><div><b>{{ d.get_jenis_display }}</b>
+  <div class="sub">{{ d.nama_asli }} · {{ d.diunggah|date:"d M Y H:i" }}</div>{% if d.catatan %}<div class="small text-danger">{{ d.catatan }}</div>{% endif %}</div>
+  <div class="text-end"><span class="badge {% if d.status == 'sah' %}bg-success{% elif d.status == 'tolak' %}bg-danger{% else %}bg-secondary{% endif %}">{{ d.get_status_display }}</span><br>
+  <a class="small" href="{% url 'berkas' d.pk %}">Lihat</a></div></div>
+ {% empty %}<p class="sub">Belum ada dokumen.</p>{% endfor %}
+ <a class="btn btn-outline-secondary btn-sm mt-3" href="{% url 'asesi_beranda' %}">Kembali ke beranda</a>
+</div></div></div>
+{% endblock %}

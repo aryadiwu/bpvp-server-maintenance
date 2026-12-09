@@ -1,0 +1,185 @@
+{
+ "skema": "Desainer Grafis Muda",
+ "sumber": "APL-01: MUK Desainer Grafis Muda < TIK _ PBL < 15. MUK PRL dan PENYESUAIAN / 1. FR.APL.01. PERMOHONAN SERTIFIKASI KOMPETENSI_DGM.docx; DOKUMEN MUK/_kopi/FULL MUK DGM.pdf (PDF) (isi = versi Word)",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "DESAINER GRAFIS MUDA",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.74DKV13.002.3",
+    "judul": "Menerapkan Prinsip Desain",
+    "standar": "SKKNI No 126 Tahun 2023"
+   },
+   {
+    "kode": "M.74DKV13.003.3",
+    "judul": "Menerapkan Prinsip Komunikasi",
+    "standar": "SKKNI No 126 Tahun 2023"
+   },
+   {
+    "kode": "M.74DKV13.006.3",
+    "judul": "Menyusun Design Brief",
+    "standar": "SKKNI No 126 Tahun 2023"
+   },
+   {
+    "kode": "M.74DKV13.010.3",
+    "judul": "Mengoperasikan Perangkat Lunak Desain",
+    "standar": "SKKNI No 126 Tahun 2023"
+   },
+   {
+    "kode": "M.74DKV13.012.2",
+    "judul": "Menciptakan Karya Desain",
+    "standar": "SKKNI No 126 Tahun 2023"
+   }
+  ],
+  "dasar": [
+   "Memiliki sertifikat pelatihan Desainer Grafis berbasis kompetensi atau Surat keterangan lulus pelatihan yang diterbitkan oleh BPVP/ Binaannya atau",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Desain Grafis berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya."
+  ],
+  "administratif": [
+   "Copy KTP atau KK",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Desainer Grafis Muda",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.74DKV13.002.3",
+    "judul": "Menerapkan prinsip desain",
+    "elemen": [
+     {
+      "judul": "Menguraikan pengertian prinsip desain pada pekerjaan mendesain",
+      "kuk": [
+       "Prinsip kebaruan diidentifikasi contohnya dari hasil pekerjaan yang pernah dilakukan",
+       "Prinsip keberlanjutan diidentifikasi contohnya dari hasil pekerjaan yang pernah dilakukan",
+       "Pengertian prinsip desain disimpulkan dari contoh hasil pekerjaan yang pernah dilakukan"
+      ]
+     },
+     {
+      "judul": "Menggambarkan penerapan prinsip desain pada proses dan hasil desain",
+      "kuk": [
+       "Proses kerja mendesain yang berprinsip desain diperagakan penerapannya pada suatu contoh masalah",
+       "Hasil kerja mendesain yang berprinsip desain dikreasikan penerapannya pada suatu contoh masalah"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.74DKV13.003.3",
+    "judul": "Menerapkan prinsip komunikasi",
+    "elemen": [
+     {
+      "judul": "Menguraikan prinsip komunikasi pada suatu program komunikasi",
+      "kuk": [
+       "Unsur komunikasi diidentifikas bagian-bagiannya dari suatu contoh komunikasi visual",
+       "Makna dan manfaat komunikasi diidentifikasi keberadaannya dalam suatu contoh komunikasi visual"
+      ]
+     },
+     {
+      "judul": "Menggambarkan penerapan prinsip komunikasi pada proses Desain Komunikasi Visual/Desain Grafis",
+      "kuk": [
+       "Prinsip komunikasi diuraikan penerapannya melalui pembuatan karya Desain Komunikasi Visual/Desain Grafis",
+       "Penerapan prinsip komunikasi disimpulkan peranannya dalam peningkatan daya tarik karya Desain Komunikasi Visual/Desain Grafis yang dibuat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.74DKV13.006.3",
+    "judul": "Menyusun design brief",
+    "elemen": [
+     {
+      "judul": "Merencanakan Design Brief",
+      "kuk": [
+       "Informasi dari Project Brief disimpulkan untuk menyusun kerangka isi Design Brief",
+       "Informasi untuk penyusunan Design Brief dikumpulkan agar menghasilkan acuan mendesain yang jelas"
+      ]
+     },
+     {
+      "judul": "Menguraikan Design Brief",
+      "kuk": [
+       "Informasi mengenai maksud, tujuan, serta hasil dari proyek dirinci secara ringkas",
+       "Khalayak sasaran dan analisis kondisi kompetisi pasar ditentukan sebagai pertimbangan target dari hasil desain",
+       "Jenis media untuk menyampaikan informasi ditentukan sesuai tujuan desain",
+       "Tugas/mandatori dan kriteria dalam membuat karya desain ditentukan sesuai tujuan proyek",
+       "Konsep dan pesan inti ditetapkan untuk menjadi acuan pengembangan konten dan visual",
+       "Tahapan dan jangka waktu pengerjaan desain ditetapkan untuk menjadi pertimbangan proses mendesain"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.74DKV13.010.3",
+    "judul": "Mengoperasikan perangkat lunak desain",
+    "elemen": [
+     {
+      "judul": "Memilih jenis perangkat lunak desain yang tepat",
+      "kuk": [
+       "Jenis-jenis perangkat lunak yang lazim digunakan dalam proses mendesain dikategorikan berdasarkan kegunaannya masing-masing",
+       "Keunggulan, kekurangan dan manfaat dari tiap jenis perangkat lunak yang digunakan didemonstrasikan secara komprehensif melalui contoh karya",
+       "Perangkat lunak yang paling sesuai ditentukan berdasarkan kebutuhan proyek"
+      ]
+     },
+     {
+      "judul": "Memperagakan potensi perangkat lunak desain secara efektif dan efisien",
+      "kuk": [
+       "Proses pembuatan dokumen karya dioperasionalkan secara urut mulai dari membuat, memberi nama dan merekam dokumen sesuai arahan",
+       "Pembuatan karya digital berdasarkan sketsa karya dirancang mempergunakan perangkat lunak sesuai arahan",
+       "Fitur-fitur dalam perangkat lunak didemonstrasikan sesuai kebutuhan pembuatan karya",
+       "Hasil karya dari perangkat lunak dipastikan sesuai dengan kualitas yang optimal untuk layar atau cetakan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "M.74DKV13.012.2",
+    "judul": "Menciptakan karya desain",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi design brief dan konsep desain",
+      "kuk": [
+       "Informasi dalam design brief ditelaah sebagai landasan dalam mengarahkan konsep desain",
+       "Konsep desain ditelaah sebagai dasar dari pengembangan karya desain",
+       "Pendekatan visual ditetapkan dari hasil penilaian mengenai Design Brief dan konsep desain",
+       "Karakter/mood visual dikembangkan berdasarkan visual kunci"
+      ]
+     },
+     {
+      "judul": "Membuat sketsa karya desain",
+      "kuk": [
+       "Sketsa kasar/ thumbnail dikembangkan dalam alternatif karakter/mood visual dan arahan konsep desain",
+       "Sketsa komprehensif diwujudkan berdasarkan hasil penilaian terhadap sketsa kasar yang sesuai konsep desain"
+      ]
+     },
+     {
+      "judul": "Merancang karya desain komprehensif",
+      "kuk": [
+       "Media perwujudan karya ditentukan sesuai Design Brief dan pesan yang ingin disampaikan",
+       "Elemen visual dibuat sesuai kebutuhan sketsa komprehensif untuk membentuk karya desain yang komprehensif",
+       "Karya desain komprehensif dikembangkan dalam beberapa alternatif sesuai dengan prinsip desain, prinsip komposisi visual dan arahan konsep desain",
+       "Alternatif karya desain komprehensif dirumuskan menjadi beberapa alternatif yang lebih fokus untuk diwjudkan dalam purwarupa/ dummy"
+      ]
+     },
+     {
+      "judul": "Menciptakan purwapura/ dummy karya desain",
+      "kuk": [
+       "Material untuk purwarupa/ dummy ditentukan sesuai kebutuhan karya desain komprehensif",
+       "Teknik pembuatan purwarupa ditentukan sesuai kebutuhan karya desain komprehensif",
+       "Purwarupa/ dummy dirancang sesuai dengan arahan karya desain komprehensif"
+      ]
+     },
+     {
+      "judul": "Menentukan karya desain akhir",
+      "kuk": [
+       "Alternatif purwarupa/ dummy desain komprehensif dinilai kesesuainnya dengan konsep desain",
+       "Wujud karya desain akhir ditetapkan berdasarkan hasil penilaian kesesuaian dengan konsep drama"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

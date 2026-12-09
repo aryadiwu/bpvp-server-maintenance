@@ -1,0 +1,120 @@
+{
+ "skema": "Plate Welder SMAW 3G-UP/PF",
+ "sumber": "APL-01: Las/Plate Welder/FULL MUK PLATE WELDER SMAW 3G UPPF.pdf; DOKUMEN MUK/Las/Fillet Welder/FULL MUK FILLET WELDER SMAW 3FPF.docx; DOKUMEN MUK/Las/Plate Welder/FULL MUK PLATE WELDER SMAW 3G UPPF.pdf (PDF)",
+ "perlu_diperiksa": true,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Plate Welder SMAW 3G-UP/PF",
+  "nomor": "",
+  "units": [],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan Plate Welder SMAW 3G-UP/PF berbasis kompetensi atau surat keterangan lulus pelatihan yang diterbitkan oleh BPVP / Binaanya, atau;",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Plate Welder SMAW 3G-UP/PF berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya."
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Plate Welder SMAW 3G-UP/PF",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.24LAS01.001.1",
+    "judul": "Melaksanakan persiapan tempat kerja",
+    "elemen": [
+     {
+      "judul": "Melakukan persiapan pekerjaan",
+      "kuk": [
+       "Gambar kerja (production drawing) diidentifikasi",
+       "Tools dan alat bantu yang dibutuhkan dalam setiap desain diidentifikasi",
+       "Tempat penyimpanan tools, alat bantu,dan General Assembly (GA) drawing diidentifikasi",
+       "Schedule produksi diidentifikasi",
+       "Prosedur penandaan barangdiidentifikasi",
+       "Kegiatan pada unit kompetensi ini merujuk pada prosedur K3"
+      ]
+     },
+     {
+      "judul": "Memastikan barang yang tidak digunakan dipindahkan",
+      "kuk": [
+       "Barang yang tidak terpakai dipindahkan sesuai dengan prosedur",
+       "Material terpakai atau dapat digunakan kembali, dikumpulkan, disortir, dan dipelihara sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menyusun barang dan mesin di tempat kerja",
+      "kuk": [
+       "Mesin-mesin ditata sesuai dengan kebutuhan pekerjaan",
+       "Barang-barang yang masih terpakai disusun sesuai prosedur/perintah kerja",
+       "Barang-barang di tempat kerja dipastikan memiliki label identitas dengan jelas sebagai penanda barang",
+       "Peralatan safety dan jalur evakuasi dipastikan bebas dari hambatan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.24LAS01.026.1",
+    "judul": "Memperbaiki hasil pengelasan",
+    "elemen": [
+     {
+      "judul": "Melakukan persiapan perbaikan",
+      "kuk": [
+       "Kegiatan pengelasan dilakukan sesuai prosedur K3",
+       "Jenis cacat/welding defect diidentifikasi Prosedurperbaikanhasilpengelasan diidentifikasi",
+       "Standar criteria penilaian (acceptance criteria) diidentifikasi",
+       "Mesinlasdipastikankesiapannyasesuai prosedur repair",
+       "Alat bantu dipastikan kesiapannya sesuai jenis cacat/welding defect",
+       "Bahantambah(consumable)untukrepair dipastikan kesiapannya sesuai prosedur",
+       "Benda kerja yang akan diperbaiki disiapkan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan prosedur perbaikan",
+      "kuk": [
+       "Benda kerja ditempatkan sesuai prosedur",
+       "Penggunaan alat bantu proses perbaikan (repair) diidentifikasi",
+       "Bahan tambah (consumable) diidentifikasi",
+       "Hasil perbaikan dipastikan kualitasnya sesuai standar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.24LAS01.029.1",
+    "judul": "Membuat sambungan las kampuh (groove) sesuai WPS untuk pengelasan pelat ke pelat, dan sesuai dengan proses yang digunakan",
+    "elemen": [
+     {
+      "judul": "Melakukan persiapan pengelasan las kampuh (groove) pelat ke pelat",
+      "kuk": [
+       "Kegiatan pengelasan dilakukan sesuai prosedur K3.",
+       "Gambar teknis diidentifikasi. WPS diidentifikasi.",
+       "Mesin las dipastikan kesiapannya sesuai WPS.",
+       "Peralatan bantu dipastikan kesiapannya sesuai prosedur.",
+       "Material induk pelat dipastikan kesiapannya sesuai WPS.",
+       "Bahan tambah (Consumable) dipastikan kesiapannya sesuai WPS.",
+       "Root Gap dan Root Face pelat dipastikan sesuai WPS.",
+       "Permukaan bidang lasan dipastikan bebas kotoran dan karat.",
+       "Setting parameter las pada mesin las dilakukan sesuai WPS.",
+       "Tack welding (las cantum) dilakukan sesuai prosedur."
+      ]
+     },
+     {
+      "judul": "Melakukan proses pengelasan las kampuh (groove) pelat ke pelat",
+      "kuk": [
+       "Tack welding (las cantum) dihilangkan sesuai prosedur.",
+       "Arah pergerakan las dipastikan sesuai prosedur.",
+       "Arc (busur las) dijaga kestabilannya sesuai prosedur pada posisi kualifikasi las kampuh (groove) pelat ke pelat.",
+       "Sudut pengelasan dijaga kestabilannya sesuai prosedur pada posisi kualifikasi las kampuh (groove) pelat ke pelat.",
+       "Slag (kotoran) dibersihkan.",
+       "Sambungan lasan pada start stop dipastikan bebas dari cacat las.",
+       "Interpass temperature dijaga sesuai prosedur.",
+       "Ukuran penetrasi (root) dan reinforcement (cap) lasan dipastikan sesuai acceptance criteria pada prosedur.",
+       "Hasil lasan dipastikan sesuai acceptance criteria pada prosedur."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

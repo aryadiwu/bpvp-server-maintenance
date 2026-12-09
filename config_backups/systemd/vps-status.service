@@ -1,3 +1,4 @@
+# /etc/systemd/system/vps-status.service
 [Unit]
 Description=VPS Status Web & API
 After=network.target

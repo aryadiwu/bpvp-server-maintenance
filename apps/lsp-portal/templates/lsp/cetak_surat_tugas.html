@@ -1,0 +1,44 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Surat Tugas Asesor — {{ sk.nama }}</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Arial,Helvetica,sans-serif;font-size:10.5pt;color:#000;margin:0}
+.wrap{max-width:180mm;margin:0 auto;padding:10px}
+h1{font-size:12.5pt;margin:0 0 8px}h2{font-size:11pt;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse;margin-bottom:8px}tr{page-break-inside:avoid}
+td,th{border:1px solid #000;padding:4px 6px;vertical-align:top;text-align:left}th{background:#e8e8e8}
+.c{text-align:center}.w-l{width:30%}.w-t{width:2%}
+.kop{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #000;padding-bottom:4px;margin-bottom:10px;font-size:9pt}
+.ttd{font-size:8.5pt;color:#222}
+.aksi{position:sticky;top:0;background:#f4f6f8;padding:8px;text-align:right;border-bottom:1px solid #ccc}
+.aksi button{background:#2C4C63;color:#fff;border:0;padding:7px 14px;border-radius:5px;cursor:pointer}
+@media print{.aksi{display:none}.wrap{padding:0}}
+</style></head><body>
+<div class="aksi">Simpan sebagai PDF: pilih <i>Simpan sebagai PDF</i> pada jendela cetak. <button onclick="window.print()">Cetak / Simpan PDF</button></div>
+<div class="wrap"><div class="kop"><b>LSP P2 BPVP BELITUNG</b><span>Desa Keciput, Kec. Sijuk, Kab. Belitung · dicetak {% now "d/m/Y H:i" %}</span></div>
+
+<div style="text-align:center;margin-bottom:14px">
+ <h1 style="margin:0;text-decoration:underline">SURAT TUGAS ASESOR KOMPETENSI</h1>
+ <div style="font-size:10pt;margin-top:3px">Nomor: {{ no_surat }}</div>
+</div>
+<p>Ketua Lembaga Sertifikasi Profesi Pihak Kedua (LSP P2) BPVP Belitung menugaskan kepada nama-nama Asesor Kompetensi berikut untuk melaksanakan asesmen uji kompetensi:</p>
+<table>
+ <thead><tr><th style="width:6%">No</th><th style="width:44%">Nama Asesor</th><th style="width:30%">No. Registrasi MET</th><th style="width:20%">Peran</th></tr></thead>
+ <tbody>
+  {% for a in asesor_list %}
+  <tr><td class="c">{{ forloop.counter }}</td><td><b>{{ a }}</b></td><td>{{ a.no_met|default:"—" }}</td><td>Asesor Penguji</td></tr>
+  {% empty %}<tr><td colspan="4">Belum ada asesor ditugaskan pada jadwal ini.</td></tr>{% endfor %}
+ </tbody>
+</table>
+<table>
+ <tr><td class="w-l">Skema Sertifikasi</td><td class="w-t">:</td><td><b>{{ sk.nama }}</b> ({{ sk.jenis }}){% if sk.nomor %} · {{ sk.nomor }}{% endif %}</td></tr>
+ <tr><td>Tanggal Pelaksanaan</td><td>:</td><td>{{ j.mulai|date:"d F Y" }}{% if j.selesai != j.mulai %} s.d. {{ j.selesai|date:"d F Y" }}{% endif %}</td></tr>
+ <tr><td>Tempat Uji Kompetensi</td><td>:</td><td>{{ tuk|default:"BPVP Belitung, Kec. Sijuk, Kab. Belitung" }}</td></tr>
+ <tr><td>Jumlah Asesi Terdaftar</td><td>:</td><td>{{ peserta|length }} orang</td></tr>
+</table>
+<p>Demikian surat tugas ini diterbitkan untuk dilaksanakan dengan penuh tanggung jawab sesuai pedoman BNSP dan prinsip ketidakberpihakan.</p>
+<div style="width:45%;margin-left:auto;margin-top:24px">
+ <div>Sijuk, {{ j.mulai|date:"d F Y" }}<br><b>Ketua LSP P2 BPVP Belitung</b></div>
+ <div style="height:48px"></div>
+ <div><b>Nina Ester Parhusip, S.Par.</b></div>
+</div>
+</div></body></html>

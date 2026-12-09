@@ -1,3 +1,4 @@
+# /etc/systemd/system/lms.service
 [Unit]
 Description=LMS Agentic AI (Node.js port 3000)
 After=network.target

@@ -1,0 +1,78 @@
+{% extends "base.html" %}{% block content %}
+{% include "lsp/_pendaftaran_nav.html" %}
+<div class="row g-4">
+<div class="col-lg-12">
+ <div class="card p-3 mb-3">
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+   <div class="small">
+    <b>Hasil Verifikasi 1 (Admin LSP · FR.APL.01):</b>
+    {% if p.rekomendasi_lsp %}<span class="badge {% if p.rekomendasi_lsp == 'diterima' %}bg-success{% else %}bg-danger{% endif %}">{{ p.get_rekomendasi_lsp_display }}</span>{% else %}<span class="badge bg-warning text-dark">Belum diverifikasi Admin</span>{% endif %}
+    {% if p.nama_admin_apl01 or p.admin_apl01 %} · Admin: <b>{{ p.nama_admin_apl01|default:p.admin_apl01.email }}</b>{% endif %}
+    {% if p.asesor %} · Asesor ditugaskan: <b>{{ p.asesor }}</b>{% endif %}
+   </div>
+   <a class="btn btn-sm btn-outline-secondary" href="{% url 'pendaftaran_apl01' p.pk %}">← Kembali ke FR.APL.01</a>
+  </div>
+ </div>
+
+ <div class="card p-3 mb-3"><h6>FR.APL.02 · Asesmen Mandiri Pemohon</h6>
+  {% if per_elemen %}
+  {% for u, rows, au in apl02_unit %}<div class="small fw-semibold mt-2">{{ u.kode }} — {{ u.judul }}</div>
+   <table class="table table-sm small mb-1"><tr><th>Elemen</th><th style="width:55px">Diri</th><th style="width:35%">Bukti yang relevan</th></tr>
+   {% for e, j in rows %}<tr><td>{{ forloop.counter }}. {{ e.judul }}</td><td>{% if j %}{% if j.kompeten %}K{% else %}<b class="text-danger">BK</b>{% endif %}{% else %}—{% endif %}</td><td>{% if j.dokumen %}<a href="{% url 'berkas' j.dokumen.pk %}" target="_blank">{{ j.bukti }}</a>{% else %}{{ j.bukti }}{% endif %}</td></tr>
+   {% empty %}<tr><td><i>(dinilai per unit)</i></td><td>{% if au %}{% if au.kompeten %}K{% else %}<b class="text-danger">BK</b>{% endif %}{% else %}—{% endif %}</td><td>{% if au.dokumen %}<a href="{% url 'berkas' au.dokumen.pk %}" target="_blank">{{ au.bukti }}</a>{% else %}{{ au.bukti }}{% endif %}</td></tr>{% endfor %}</table>
+  {% endfor %}
+  {% else %}
+  <table class="table table-sm"><tr><th>Unit</th><th>Penilaian</th><th>Bukti</th></tr>
+  {% for a in apl02|default:p.apl02.all %}<tr><td><small>{{ a.unit.kode }}</small><br>{{ a.unit.judul }}</td><td>{% if a.kompeten %}K{% else %}BK{% endif %}</td><td><small>{{ a.bukti }}</small></td></tr>
+  {% empty %}<tr><td colspan="3" class="sub">Belum diisi.</td></tr>{% endfor %}</table>
+  {% endif %}
+  {% if p.ttd_asesi %}<div class="small sub mt-2">Pernyataan pemohon: {{ p.ttd_asesi|date:"d M Y H:i" }} WIB</div>{% endif %}
+ </div>
+
+ <div class="card p-3 mb-3">
+  <div class="d-flex justify-content-between align-items-center mb-2">
+   <h6 class="mb-0">Verifikasi Asesor Penguji (FR.APL.02)</h6>
+   {% if p.rekomendasi_apl02 == "lanjut" %}<span class="badge bg-success">{{ p.get_rekomendasi_apl02_display }}</span>
+   {% elif p.rekomendasi_apl02 == "belum" %}<span class="badge bg-danger">{{ p.get_rekomendasi_apl02_display }}</span>
+   {% else %}<span class="badge bg-secondary">Menunggu rekomendasi Asesor</span>{% endif %}
+  </div>
+  <div class="small sub mb-2">
+   Asesor Penguji: <b>{% if p.asesor %}{{ p.asesor }}{% if p.asesor.no_met %} ({{ p.asesor.no_met }}){% endif %}{% else %}Belum ditugaskan Admin LSP{% endif %}</b>
+   {% if p.ttd_asesor_apl02 %}<br>Ditinjau pada {{ p.ttd_asesor_apl02|date:"d M Y H:i" }} WIB{% endif %}
+   {% if p.catatan_asesor and not form_asesor %}<div class="text-dark mt-1">Catatan Asesor: {{ p.catatan_asesor }}</div>{% endif %}
+   {% if peran_halaman == "admin" and p.asesor and not p.asesor.user.email %}<div class="alert alert-warning py-1 px-2 mt-2 mb-0 small">Asesor ini belum memiliki email Google untuk login Portal. Atur lewat menu <a href="{% url 'asesor_akun' %}">Asesor</a> agar dapat mengisi rekomendasi FR.APL.02.</div>{% endif %}
+  </div>
+  {% if form_asesor %}
+   {% if peran_halaman == "admin" %}<div class="alert alert-info py-2 small mb-2">Akun Admin LSP dapat langsung mengisi verifikasi FR.APL.02 ini sebagai Asesor Penguji.</div>{% endif %}
+   <form method="post" class="border-top pt-2">{% csrf_token %}{% for f in form_asesor %}<div class="mb-2"><label class="form-label fw-semibold">{{ f.label }}</label>{{ f }}
+    {% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endfor %}
+    <div class="d-flex gap-2 flex-wrap mt-3">
+     <button class="btn btn-lsp">Simpan Verifikasi Asesor &amp; Lanjut ke FR.AK.01 →</button>
+     <a class="btn btn-outline-secondary" href="{% url 'pendaftaran_ak01' p.pk %}">Lihat FR.AK.01</a>
+    </div>
+   </form>
+  {% else %}
+   <div class="d-flex gap-2 flex-wrap mt-2">
+    <a class="btn btn-sm btn-lsp" href="{% url 'pendaftaran_ak01' p.pk %}">Lanjut ke Halaman 3: FR.AK.01 →</a>
+    {% if peran_halaman == "asesi" %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'asesi_beranda' %}">Beranda Asesi</a>{% endif %}
+   </div>
+  {% endif %}
+ </div>
+
+ {% if p.rekomendasi_akhir %}
+ <div class="card p-3 mb-3"><h6>Rekaman Asesmen (FR.AK.02)</h6>
+  <p class="sub mb-1">Tanggal {{ p.tanggal_asesmen|date:"d M Y" }} · asesor {{ p.asesor|default:"—" }} · rekomendasi akhir <b>{{ p.get_rekomendasi_akhir_display }}</b></p>
+  <table class="table table-sm"><tr><th>Unit</th><th>Metode</th><th>Hasil</th><th>Catatan</th></tr>
+  {% for a in p.asesmen.all %}<tr><td><small>{{ a.unit.kode }}</small></td><td>{{ a.get_metode_display }}</td><td>{{ a.hasil }}</td><td><small>{{ a.catatan }}</small></td></tr>{% endfor %}</table>
+  {% for b in p.bukti.all %}<div class="small"><a href="{% url 'berkas_asesmen' 'bukti' b.pk %}" target="_blank">📎 {{ b.keterangan }}</a></div>{% endfor %}
+  {% if p.keputusan %}<div class="alert alert-light border mt-2 mb-0"><b>Keputusan sertifikasi: {{ p.keputusan.get_hasil_display }}</b> ({{ p.keputusan.tanggal|date:"d M Y" }}{% if p.keputusan.diputuskan_oleh %}, {{ p.keputusan.diputuskan_oleh.email }}{% endif %}){% if p.keputusan.no_sertifikat %} · No. {{ p.keputusan.no_sertifikat }}{% endif %}
+   {% if p.keputusan.berkas_sertifikat and peran_halaman != "asesor" and peran_halaman != "pimpinan" %} · <a href="{% url 'berkas_asesmen' 'sertifikat' p.keputusan.pk %}">sertifikat</a>{% endif %}</div>{% endif %}
+  {% if peran_halaman == "admin" or peran_halaman == "manajer" %}<a class="btn btn-aksen btn-sm mt-2" href="{% url 'keputusan' p.pk %}">{% if p.keputusan %}Ubah keputusan / unggah sertifikat{% else %}Ambil keputusan sertifikasi{% endif %}</a>{% endif %}
+  {% if peran_halaman == "asesor" and not p.keputusan %}<a class="btn btn-sm btn-outline-secondary mt-2" href="{% url 'asesmen' p.pk %}">Ubah rekaman asesmen</a>{% endif %}
+ </div>
+ {% elif peran_halaman == "asesor" and p.status == "diterima" %}
+  <a class="btn btn-aksen mb-3" href="{% url 'asesmen' p.pk %}">Isi Rekaman Asesmen</a>
+ {% endif %}
+</div>
+</div>
+{% endblock %}

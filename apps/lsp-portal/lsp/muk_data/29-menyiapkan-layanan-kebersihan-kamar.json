@@ -1,0 +1,532 @@
+{
+ "skema": "Menyiapkan Layanan Kebersihan Kamar",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/4. Menyiapkan Layanan Kebersihan Kamar",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "MENYIAPKAN LAYANAN KEBERSIHAN KAMAR",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.005.3",
+    "judul": "Melaksanakan Standar Administrasi Umum",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.016.3",
+    "judul": "Menyediakan Layanan Housekeeping untuk Tamu",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.017.3",
+    "judul": "Menyiapkan dan Membersihkan Kamar untuk Tamu",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.148.3",
+    "judul": "Melakukan Kerja dalam Lingkungan Sosial yang Beragam",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti Standar Keselamatan dan Kesehatan Kerja",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan Pengetahuan tentang Industri Perhotelan",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.151.3",
+    "judul": "Memperbaharui Pengetahuan Lokal",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.152.3",
+    "judul": "Menangani Situasi Konflik",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan Pertolongan Pertama",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.168.3",
+    "judul": "Melakukan komunikasi Secara Lisan dalam Bahasa Inggris pada Tingkat Operasional Dasar",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.171.3",
+    "judul": "Mengembangkan Lingkungan yang Aman Bagi Anak-Anak di Destinasi Pariwisata",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.022.3",
+    "judul": "Menyediakan Fasilitas Kehilangan dan Penemuan Barang Tamu",
+    "standar": "SKKNI 125 Tahun 2024"
+   },
+   {
+    "kode": "I.55HDR00.177.3",
+    "judul": "Mencari dan Mendapatkan Data Komputer",
+    "standar": "SKKNI 125 Tahun 2024"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan Menyiapkan Layanan Kebersihan Kamar berbasis kompetensi atau surat keterangan lulus pelatihan yang diterbitkan oleh BPVP / Binaanya, atau;",
+   "Telah memiliki sertifikat pelatihan Upskilling / Reskilling atau surat keterangan lulus pelatihan bidang Menyiapkan Layanan Kebersihan Kamar berbasis kompetensi yang diterbitkan oleh BPVP / Binaanya.",
+   "Copy ijazah terakhir sebanyak 2 lembar"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "MENYIAPKAN LAYANAN KEBERSIHAN KAMAR",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "I.55HDR00.005.3",
+    "judul": "Melaksanakan Standar Administrasi Umum",
+    "elemen": [
+     {
+      "judul": "Memproses dokumen kantor",
+      "kuk": [
+       "Dokumen dipersiapkan dan diproses sesuai dengan standar dalam batas waktu yang telah ditentukan",
+       "Perlengkapan kantor untuk memproses dokumen digunakan secara benar sesuai dengan standar",
+       "Perlengkapan kantor yang tidak berfungsi diidentifikasi dan dilaporkan sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Membuat draf sederhana korespondensi",
+      "kuk": [
+       "Teks ditulis dengan menggunakan bahasa yang jelas dan ringkas",
+       "Ejaan, tanda baca, dan tata bahasa digunakan sesuai Kamus Besar Bahasa Indonesia",
+       "Teks korespondensi disampaikan kepada penerima dengan jelas",
+       "Informasi diperiksa keakurasiannya sebelum dikirim"
+      ]
+     },
+     {
+      "judul": "Memelihara sistem dokumen",
+      "kuk": [
+       "Dokumen diarsipkan sesuai dengan standar perusahaan",
+       "Sistem referensi dan indeks dimodifikasi dan disesuaikan dengan standar perusahaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.016.3",
+    "judul": "Menyediakan Layanan Housekeeping untuk Tamu",
+    "elemen": [
+     {
+      "judul": "Menangani permintaan housekeeping",
+      "kuk": [
+       "Permintaan ditangani dengan cara yang sopan sesuai dengan standar perusahaan",
+       "Tamu disapa dengan menyebut namanya jika memungkinkan",
+       "Rincian permintaan dikonfirmasikan dan dicatat sesuai dengan standar perusahaan",
+       "Permintaan maaf dilakukan ketika barang rusak saat pelaksanaan room service",
+       "Persetujuan jangka waktu untuk memenuhi permintaan tamu dicatat",
+       "Barang-barang yang diminta diantarkan ke tamu dan diletakkan segera dalam jangka waktu yang disetujui",
+       "Barang-barang yang telah dipergunakan diambil kembali sesuai jangka waktu yang disetujui",
+       "Perlengkapan untuk tamu disusun ketika diperlukan"
+      ]
+     },
+     {
+      "judul": "Memberi saran tamu mengenai perlengkapan Housekeeping",
+      "kuk": [
+       "Tamu diberi saran dengan sopan tentang penggunaan peralatan yang benar",
+       "Masalah dan kerusakan dilaporkan secepatnya sesuai dengan standar perusahaan dan bila memungkinkan pengaturan alternatif diinformasikan untuk memenuhi kebutuhan tamu"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.017.3",
+    "judul": "Menyiapkan dan Membersihkan Kamar untuk Tamu",
+    "elemen": [
+     {
+      "judul": "Menata perlengkapan dan trolley",
+      "kuk": [
+       "Perlengkapan yang dibutuhkan untuk pelayanan kamar dipilih secara benar dan disiapkan untuk kemudian",
+       "Persediaan untuk trolley diidentifikasi secara teliti dan dipilih atau dipesan dalam jumlah yang memadai sesuai dengan standar perusahaan",
+       "Persediaan yang memadai dimuat dengan aman pada trolley sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Mengakses kamar untuk pelayanan",
+      "kuk": [
+       "Kamar yang membutuhkan pelayanan diidentifikasi secara benar dari informasi yang diberikan sesuai dengan standar perusahaan",
+       "Kamar dimasuki sesuai dengan standar kesehatan dan keselamatan tamu"
+      ]
+     },
+     {
+      "judul": "Membersihkan tempat tidur",
+      "kuk": [
+       "Tempat tidur dibersihkan, sarung bantal dan linen diganti",
+       "Seprai kotor dikumpulkan dan yang terkena noda dipisahkan sesuai dengan standar perusahaan",
+       "Seprai tempat tidur diganti sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan merapikan kamar",
+      "kuk": [
+       "Kamar dibersihkan dengan susunan yang benar sesuai dengan standar perusahaan tanpa mengganggu tamu",
+       "Seluruh perabotan dan perlengkapan dibersihkan dan didisinfektan pada setiap area kamar sesuai dengan standar perusahaan",
+       "Seluruh barang-barang ditata kembali sesuai dengan standar perusahaan",
+       "Persediaan perlengkapan kamar diperiksa dan diganti sesuai dengan standar perusahaan",
+       "Rayap dan hama diidentifikasi secepatnya dan tindakan yang tepat diambil sesuai dengan standar keselamatan perusahaan",
+       "Kerusakan di dalam kamar diperiksa dan dilaporkan secara akurat sesuai dengan standar perusahaan",
+       "Barang-barang atau kejadian yang luar biasa atau mencurigakan secepatnya dilaporkan sesuai dengan standar perusahaan",
+       "Barang-barang tamu yang ketinggalan dalam kamar dikumpulkan dan disimpan sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Membersihkan dan menyimpan trolley dan perlengkapan",
+      "kuk": [
+       "Trolley dan perlengkapan dibersihkan setelah digunakan sesuai dengan standar perusahaan",
+       "Barang-barang disimpan secara benar sesuai dengan standar perusahaan",
+       "Barang-barang diganti dan ditata kembali sesuai dengan standar perusahaan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.147.3",
+    "judul": "Melakukan Kerjasama dengan Kolega dan Tamu",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dengan kolega dan tamu menggunakan intonasi dan bahasa tubuh yang sopan dilaksanakan secara profesional",
+       "Komunikasi dua arah dilaksanakan secara aktif dan efektif",
+       "Konflik dan potensi konflik diidentifikasi dengan bantuan dari kolega untuk penyelesaiannya"
+      ]
+     },
+     {
+      "judul": "Memberikan bantuan untuk tamu internal dan eksternal",
+      "kuk": [
+       "Kebutuhan dan harapan tamu, termasuk kebutuhan tertentu diidentifikasi sesuai dengan standar perusahaan",
+       "Kebutuhan dan permintaan tamu dipenuhi dalam jangka waktu yang cepat sesuai prosedur perusahaan",
+       "Keluhan tamu diidentifikasi dan ditangani secara profesional untuk penyelesaiannya sesuai prosedur perusahaan"
+      ]
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi persona",
+      "kuk": [
+       "Standar kerja digunakan dalam melakukan pekerjaan yang berhubungan dengan tamu dan kolega",
+       "Standar kebersihan, kesehatan dan kelestarian lingkungan diterapkan dalam meningkatkan kinerja sesuai prosedur",
+       "Pakaian yang sopan digunakan dalam menunjang kinerja sesuai dengan standar perusahaan"
+      ]
+     },
+     {
+      "judul": "Melakukan kerja dalam tim",
+      "kuk": [
+       "Kepercayaan, dukungan dan toleransi dilaksanakan dalam aktivitas sehari-hari untuk mencapai tujuan kerja tim",
+       "Tujuan kerja tim secara bersama diidentifikasi",
+       "Tanggung jawab serta tugas individu diidentifikasi dan diselesaikan sesuai prioritas dalam waktu yang ditentukan",
+       "Bantuan diminta dan ditawarkan dari dan kepada anggota tim untuk memenuhi tujuan kerja",
+       "Umpan balik dan informasi dari anggota tim lain diterima",
+       "Perubahan tanggung jawab dari anggota tim didiskusikan untuk memenuhi tujuan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.148.3",
+    "judul": "Melakukan Kerja dalam Lingkungan Sosial yang Beragam",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi dengan tamu dan kolega dari latar belakang yang beragam",
+      "kuk": [
+       "Tamu dan kolega dengan latar belakang budaya yang berbeda diperlakukan dengan hormat",
+       "Keberagaman budaya dipertimbangkan dalam melakukan komunikasi lisan dan nonlisan",
+       "Penggunaan bahasa isyarat dan kata-kata sederhana digunakan dalam melakukan komunikasi dengan tamu dan kolega jika terjadi hambatan bahasa",
+       "Sumber-sumber informasi terkait budaya diperoleh dari kolega untuk tujuan komunikasi yang efektif"
+      ]
+     },
+     {
+      "judul": "Menangani kesalahpahaman antar budaya",
+      "kuk": [
+       "Kesalahpahaman terkait keberagaman budaya di tempat kerja diidentifikasi",
+       "Kesulitan dan kesalahpahaman yang timbul karena keberagaman budaya disampaikan dan dicari bantuan pada pihak yang tepat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.149.3",
+    "judul": "Mengikuti Prosedur Keselamatan dan Kesehatan Kerja",
+    "elemen": [
+     {
+      "judul": "Melaksanakan prosedur keselamatan dan kesehatan di tempat kerja",
+      "kuk": [
+       "Prosedur keselamatan dan kesehatan kerja diikuti secara benar sesuai dengan prosedur",
+       "Pelanggaran prosedur keselamatan dan kesehatan diproses dengan segera",
+       "Sikap dan kejadian yang mencurigakan dilaporkan segera kepada pihak yang tepat"
+      ]
+     },
+     {
+      "judul": "Menangani situasi darurat",
+      "kuk": [
+       "Potensi situasi darurat segera ditindak lanjuti dalam ruang lingkup tanggung jawab individu",
+       "Prosedur keadaan darurat dipatuhi sesuai standar",
+       "Bantuan dicari dengan segera dari kolega",
+       "Rincian situasi darurat secara akurat dilaporkan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Menjaga standar kinerja presentasi persona",
+      "kuk": [
+       "Penampilan diri yang pantas dan dijaga sesuai dengan prosedur keselamatan dan kesehatan kerja",
+       "Sikap yang profesional ditampilkan sesuai dengan prosedur keselamatan dan kesehatan kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.150.3",
+    "judul": "Mengembangkan Pengetahuan tentang Industri Perhotelan",
+    "elemen": [
+     {
+      "judul": "Mencari informasi tentang industri perhotelan",
+      "kuk": [
+       "Sumber informasi diakses dan ditingkatkan secara benar",
+       "Informasi tentang industri digunakan dengan benar pada aktivitas kerja harian"
+      ]
+     },
+     {
+      "judul": "Menangani situasi darurat",
+      "kuk": [
+       "Informasi industri perhotelan diperbaharui melalui riset secara formal atau nonformal",
+       "Informasi terbaru aktivitas kerja harian disampaikan kepada kolega terkait"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.151.3",
+    "judul": "Memperbaharui Pengetahuan Lokal",
+    "elemen": [
+     {
+      "judul": "Mengembangkan pengetahuan lokal",
+      "kuk": [
+       "Sumber-sumber informasi mengenai area lokal diidentifikasi dan diakses secara benar",
+       "Informasi dicatat dan diarsipkan untuk penggunaan selanjutnya",
+       "Informasi yang secara umum diminta oleh tamu diidentifikasi dan diperoleh secara benar"
+      ]
+     },
+     {
+      "judul": "Memperbaharui pengetahuan lokal",
+      "kuk": [
+       "Riset informasi formal dan informal digunakan untuk memperbaharui pengetahuan lokal",
+       "Pengetahuan yang telah diperbaharui disampaikan kepada tamu dan rekan kerja secara tepat dan digunakan untuk kepentingan aktivitas sehari-hari"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.152.3",
+    "judul": "Menangani Situasi Konflik",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi situasi konflik",
+      "kuk": [
+       "Potensi konflik diidentifikasi dan diambil tindakan penyelesaian sesuai standar perusahaan",
+       "Keselamatan tamu diidentifikasi secara cepat sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Memecahkan situasi konflik",
+      "kuk": [
+       "Solusi konflik diambil dalam ruang lingkup tanggung jawab individu",
+       "Komunikasi efektif digunakan untuk membantu dalam penanganan konflik",
+       "Teknik pemecahan konflik dilaksanakan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Memberi tanggapan terhadap keluhan tamu yang berpotensi menjadi konflik",
+      "kuk": [
+       "Keluhan tamu ditangani secara profesional sesuai prosedur",
+       "Tanggung jawab diambil untuk memecahkan masalah keluhan",
+       "Keluhan dikonfirmasi kepada tamu",
+       "Dokumen keluhan yang dilengkapi secara akurat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.155.3",
+    "judul": "Menyediakan Pertolongan Pertama",
+    "elemen": [
+     {
+      "judul": "Memilih dan menata peralatan",
+      "kuk": [
+       "Situasi darurat dikenali secara cepat dan benar",
+       "Situasi dinilai secara cepat untuk tindakan yang dibutuhkan",
+       "Bantuan layanan darurat dari kolega dan tamu diorganisir"
+      ]
+     },
+     {
+      "judul": "Memberikan perawatan yang tepat",
+      "kuk": [
+       "Kondisi fisik pasien dinilai dari tanda-tanda vital yang dapat dilihat",
+       "Pertolongan pertama diberikan untuk kondisi fisik dan mental kolega dan tamu sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Memonitor situasi",
+      "kuk": [
+       "Peralatan dibersihkan setelah digunakan sesuai dengan standar",
+       "Informasi tentang kondisi kolega dan tamu disampaikan secara jelas pada pelayan kesehatan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan laporan insiden",
+      "kuk": [
+       "Situasi darurat didokumentasikan sesuai dengan prosedur perusahaan",
+       "Laporan dibuat secara jelas dan akurat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.168.3",
+    "judul": "Melakukan Komunikasi Secara Lisan dalam Bahasa Inggris pada Tingkat Operasional Dasar",
+    "elemen": [
+     {
+      "judul": "Berpartisipasi dalam percakapan sederhana dengan rekan kerja",
+      "kuk": [
+       "Kalimat pembuka percakapan dalam Bahasa Inggris digunakan dan ditanggapi dengan tepat",
+       "Topik pembicaraan umum dikomentari",
+       "Kegiatan operasional sebelumnya dibicarakan dengan rekan kerja",
+       "Kalimat penutup yang tepat digunakan untuk mengakhiri percakapan"
+      ]
+     },
+     {
+      "judul": "Menanggapi permintaan dan instruksi verbal",
+      "kuk": [
+       "Permintaan dan instruksi atasan dipahami dan dikonfirmasi",
+       "Pengulangan dan klarifikasi terhadap permintaan dan instruksi diminta kepada yang memberi instruksi"
+      ]
+     },
+     {
+      "judul": "Membuat permintaan sederhana",
+      "kuk": [
+       "Kalimat permintaan yang sopan digunakan dengan benar",
+       "Ucapan terima kasih disampaikan dengan sopan dan benar",
+       "Permintaan yang tidak direspons diterima dan ditanggapi dengan baik"
+      ]
+     },
+     {
+      "judul": "Menjelaskan prosedur rutin",
+      "kuk": [
+       "Tahapan dalam pekerjaan rutin dijelaskan dengan tepat sesuai urutannya",
+       "Pengecualian dalam tahapan pekerjaan rutin dijelaskan dengan tepat",
+       "Saran untuk meningkatkan layanan prosedur rutin disampaikan"
+      ]
+     },
+     {
+      "judul": "Mengidentifikasi bentuk ekspresi dalam bahasa Inggris",
+      "kuk": [
+       "Kalimat formal dibuat digunakan sesuai dengan tata bahasa Inggris",
+       "Kalimat pertanyaan terbuka dan tertutup dibedakan dengan jelas",
+       "Bentuk ungkapan informal dalam bahasa Inggris diidentifikasi dengan tepat"
+      ]
+     },
+     {
+      "judul": "Mengungkapkan kesukaan",
+      "kuk": [
+       "Topik suka dan tidak suka dibicarakan dengan rekan kerja",
+       "Preferensi dan alasannya didiskusikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.171.3",
+    "judul": "Mengembangkan Lingkungan yang Aman Bagi Anak- Anak di Destinasi Pariwisata",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi kebutuhan hotel yang aman terhadap anak",
+      "kuk": [
+       "Kebutuhan lingkungan Hotel yang aman terhadap anak diidentifikasi sesuai prosedur",
+       "Upaya pemenuhan kebutuhan lingkungan Hotel yang aman terhadap anak dikembangkan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Mengevaluasi upaya pemenuhan kebutuhan lingkungan Hotel yang aman terhadap anak",
+      "kuk": [
+       "Upaya-upaya yang tidak efektif diidentifikasi sesuai prosedur",
+       "Upaya-upaya yang tidak efektifkan diperbaiki sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.022.3",
+    "judul": "Menyediakan Fasilitas Kehilangan dan Penemuan Barang Tamu",
+    "elemen": [
+     {
+      "judul": "Mengikuti standar kehilangan dan penemuan",
+      "kuk": [
+       "Barang ditemukan atau yang hilang dicatat lokasi, tanggal, dan waktunya",
+       "Catatan disimpan dan didokumentasikan"
+      ]
+     },
+     {
+      "judul": "Melengkapi dokumentasi kehilangan dan penemuan",
+      "kuk": [
+       "Keterangan barang dan rincian dicatat dalam buku atau daftar kehilangan dan penemuan",
+       "Barang yang ditemukan diberi label dan disimpan sesuai dengan susunan tanggal di lokasi yang tepat"
+      ]
+     },
+     {
+      "judul": "Mengikuti standar barang yang ditagih",
+      "kuk": [
+       "Barang yang diklaim ditandai dan diberi tanggal",
+       "Tamu yang mengklaim barang diperiksa identitasnya",
+       "Data penagihan barang dicatat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "I.55HDR00.177.3",
+    "judul": "Mencari dan Mendapatkan Data Komputer",
+    "elemen": [
+     {
+      "judul": "Membuka berkas",
+      "kuk": [
+       "Komputer dihidupkan sesuai prosedur",
+       "Aplikasi yang sesuai dipilih",
+       "Berkas dibuka sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Mengambil dan mengubah data",
+      "kuk": [
+       "Data yang diambil di tempatkan di dalam berkas",
+       "Kebutuhan pengeditan diidentifikasi sesuai kebutuhan",
+       "Data disimpan sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Menutup dan mengeluarkan berkas",
+      "kuk": [
+       "Berkas ditutup sesuai dengan prosedur",
+       "Komputer dimatikan sesuai prosedur"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

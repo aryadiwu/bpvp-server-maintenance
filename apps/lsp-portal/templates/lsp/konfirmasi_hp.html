@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% block title %}Konfirmasi Pendaftaran{% endblock %}{% block content %}
+<div class="mx-auto" style="max-width:640px">
+{% if galat %}<div class="alert alert-warning">{{ galat }}</div>
+{% elif selesai %}<div class="card p-4 text-center"><h4 class="text-success">✓ Terkonfirmasi</h4>
+ <p>Pendaftaran Anda telah diajukan ke LSP P2 BPVP Belitung. Halaman di komputer akan berpindah otomatis. Anda boleh menutup halaman ini.</p></div>
+{% else %}
+<div class="card p-3"><h5 class="mb-1">Periksa ulang pendaftaran Anda</h5>
+<p class="sub mb-2">{{ p.asesi.nama_lengkap }} · {{ p.jadwal.skema }} · {{ p.jadwal.mulai|date:"d F Y" }}</p>
+<h6 class="mt-2">FR.APL.01 — bukti</h6><ul class="small mb-2">{% for d in dok %}<li>{{ d.get_jenis_display }}: {{ d.nama_asli }}</li>{% endfor %}</ul>
+<h6>FR.APL.02 — asesmen mandiri</h6>
+{% for u, rows, au in apl02_unit %}<div class="small mt-1"><b>{{ u.kode }}</b> {{ u.judul }}</div>
+ <ul class="small mb-1">{% for e, j in rows %}<li>{{ e.judul }} — {% if j %}{% if j.kompeten %}<b>K</b>{% else %}<b class="text-danger">BK</b>{% endif %}{% if j.bukti %} · <i>{{ j.bukti }}</i>{% endif %}{% else %}<span class="text-danger">belum diisi</span>{% endif %}</li>
+ {% empty %}<li>{% if au %}{% if au.kompeten %}<b>K</b>{% else %}<b class="text-danger">BK</b>{% endif %}{% if au.bukti %} · <i>{{ au.bukti }}</i>{% endif %}{% else %}<span class="text-danger">belum diisi</span>{% endif %}</li>{% endfor %}</ul>
+{% endfor %}
+<form method="post" class="mt-3">{% csrf_token %}
+ <div class="form-check"><input class="form-check-input" type="checkbox" name="cek" id="cek"><label class="form-check-label" for="cek">
+ Saya telah memeriksa ulang data FR.APL.01 dan penilaian diri FR.APL.02 di atas, dan menyatakan semuanya benar.</label></div>
+ {% if perlu_cek %}<div class="text-danger small">Centang pernyataan terlebih dahulu.</div>{% endif %}
+ <button class="btn btn-lsp w-100 mt-3 py-2">Konfirmasi & ajukan</button></form>
+<p class="sub small mt-2 mb-0">Bila ada yang salah, jangan konfirmasi — perbaiki dulu di komputer.</p></div>
+{% endif %}</div>
+{% endblock %}

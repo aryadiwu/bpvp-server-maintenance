@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block title %}Master TUK{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <div><a class="small" href="{% url 'jadwal_daftar' %}">← Kembali ke Jadwal</a><h4 class="m-0">Tempat Uji Kompetensi (TUK)</h4></div>
+ <a class="btn btn-sm btn-lsp" href="{% url 'tuk_buat' %}">+ Tambah TUK</a>
+</div>
+<div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle m-0">
+ <tr><th>Nama TUK</th><th>Jenis</th><th>Alamat / Lokasi</th><th class="text-end">Jadwal</th><th class="text-end">Aksi</th></tr>
+ {% for t in tuks %}<tr>
+  <td class="fw-semibold">{{ t.nama }}</td>
+  <td>{{ t.get_jenis_display }}</td>
+  <td class="small">{{ t.alamat|default:"—" }}</td>
+  <td class="text-end">{{ t.n_jadwal }}</td>
+  <td class="text-end text-nowrap">
+   <a class="btn btn-sm btn-outline-primary" href="{% url 'tuk_ubah' t.pk %}">Ubah</a>
+   <form method="post" action="{% url 'tuk_hapus' t.pk %}" class="d-inline" onsubmit="return confirm('Hapus TUK {{ t.nama|escapejs }}?')">{% csrf_token %}<button class="btn btn-sm btn-outline-danger">Hapus</button></form>
+  </td>
+ </tr>{% empty %}<tr><td colspan="5" class="sub">Belum ada TUK.</td></tr>{% endfor %}
+</table></div></div>
+{% endblock %}

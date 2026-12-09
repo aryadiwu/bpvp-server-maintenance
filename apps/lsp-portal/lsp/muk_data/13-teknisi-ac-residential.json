@@ -1,0 +1,494 @@
+{
+ "skema": "Teknisi AC Residential",
+ "sumber": "APL-01: DOKUMEN MUK/TEKNISI AC/MUK TEKNISI AC RESIDENTIAL__x/MUK TEKNISI AC RESIDENTIAL/WORD/01 FR.APL-01 Permohonan Sertifikasi Kompetensi + Bukti ; DOKUMEN MUK/TEKNISI AC/MUK TEKNISI AC RESIDENTIAL__x/MUK TEKNISI AC RESIDENTIAL/WORD/02 FR.APL.02. A",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Teknisi AC Residential",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3-LH)",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.002.1",
+    "judul": "Menerapkan Komunikasi di Tempat Kerja",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.003.1",
+    "judul": "Menerapkan Kerjasama di Tempat Kerja",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.006.1",
+    "judul": "Merangkai Sistem Kelistrikan Sederhana",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.007.1",
+    "judul": "Merangkai Sistem Pemipaan Sederhana",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan Alat Ukur Refrigerasi dan Tata Udara",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.010.1",
+    "judul": "Memeriksa Kebocoran Refrigeran",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.012.1",
+    "judul": "Mengevakuasi Sistem Refrigerasi dan Tata Udara",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.013.1",
+    "judul": "Melakukan Proses Pengisian Refrigeran",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.014.1",
+    "judul": "Melakukan Recovery Refrigeran",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.021.1",
+    "judul": "Memasang Unit Tata Udara Rumah Tangga/Residential",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "F.43RAC01.024.1",
+    "judul": "Memperbaiki Unit dan Sistem Refrigerasi dan Tata Udara",
+    "standar": "SKKNI 41 Tahun 2019"
+   },
+   {
+    "kode": "C.281930.056.01",
+    "judul": "Membersihkan AC Indoor dan Outdoor",
+    "standar": "SKKNI 126 Tahun 2016"
+   }
+  ],
+  "dasar": [
+   "Fotokopi sertifikat pelatihan berbasis kompetensi Teknisi AC Residential Level III yang dikeluarkan oleh BLK atau BLK Binaannya, atau"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas Foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Teknisi AC Residential",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "F.43RAC01.001.1",
+    "judul": "Menerapkan keselamatan dan kesehatan kerja dan lingkungan hidup (K3-LH)",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi potensi dan risiko di tempat kerja",
+      "kuk": [
+       "Peraturan terkait K3-LH disiapkan sesuai dengan kebutuhan",
+       "Sumber bahaya, potensi, dan risiko di tempat dan lingkungan kerja diidentifikasi sesuai dengan prosedur",
+       "Peralatan pelindung diri yang tepat ditentukan sesuai dengan jenis bahaya"
+      ]
+     },
+     {
+      "judul": "Mengendalikan bahaya dan risiko di tempat kerja",
+      "kuk": [
+       "Alat pelindung diri dan alat pengamankerja digunakan sesuai dengan ketentuan",
+       "Sumber bahaya di tempat kerja diberi proteksi atau disingkirkan untuk meminimisasi risiko",
+       "Prosedur K3-LH diterapkan untuk pengendalian bahaya dan risiko kerja secara konsisten"
+      ]
+     },
+     {
+      "judul": "Melaporkan pelaksanaan K3-LH",
+      "kuk": [
+       "Informasi hasil identifikasi potensi dansumber bahaya, penilaian dan pengendalian risiko di tempat kerja dilaporkan sesuai dengan ketentuan",
+       "Panduan yang berhubungan dengan K3-LH diterapkan sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.002.1",
+    "judul": "Menerapkan komunikasi di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Menetapkan Strategi Komunikasi",
+      "kuk": [
+       "Tujuan komunikasi ditetapkan sesuai kebutuhan ataupun tanggung jawab wewenangnya",
+       "Metode dan media yang tepat ditetapkan dalam menerima dan menyampaikan informasi",
+       "Peralatan dan perlengkapan disiapkan sesuai metode dan media yang ditetapkan"
+      ]
+     },
+     {
+      "judul": "Menerapkan teknik komunikasi di tempat kerja",
+      "kuk": [
+       "Komunikasi dilakukan berdasarkan metode dan media yang ditetapkan",
+       "Jalur komunikasi internal maupun eksternal dikendalikan sesuai dengan ketentuan",
+       "Hasil komunikasi dicatat sebagai bahan tindak lanjut"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.003.1",
+    "judul": "Menerapkan kerja sama di tempat kerja",
+    "elemen": [
+     {
+      "judul": "Menerjemahkan peran dan tujuan pekerjaan secara pribadi atau dalam kelompok kerja",
+      "kuk": [
+       "Tujuan dan peran pekerjaan perorangan dan kelompok kerja diidentifikasi sesuai dengan kewenangan dan tanggung jawab perorangan atau kelompok kerja",
+       "Tujuan dan peran pekerjaan dikoordinasikan dengan kelompok kerja"
+      ]
+     },
+     {
+      "judul": "Melaksanakan Tugas sesuai dengan peran kerja",
+      "kuk": [
+       "Kontribusi terhadap tugas dan tanggung jawab dilaksanakan sesuai dengan peran kerja yang telah disepakati",
+       "Laporan pelaksanaan tugas dibuat sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.006.1",
+    "judul": "Merangkai sistem kelistrikan sederhana",
+    "elemen": [
+     {
+      "judul": "Menentukan komponen kelistrikan",
+      "kuk": [
+       "Komponen kelistrikan diidentifikasi sesuai dengan ketentuan",
+       "Komponen kelistrikan dipilih sesuai dengan spesifikasi produk",
+       "Komponen kelistrikan diukur sesuai dengan ketentuan"
+      ]
+     },
+     {
+      "judul": "Merangkai komponen",
+      "kuk": [
+       "Komponen disiapkan sesuai dengan diagram kelistrikan",
+       "Komponen dipasang sesuai dengan ketentuan",
+       "Rangkaian komponen diujicoba untuk memastikan fungsi bekerja sesuai dengan ketentuan",
+       "Hasil merangkai komponen didokumentasikan sesuai ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.007.1",
+    "judul": "Merangkai sistem pemipaan sederhana",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan pekerjaan pemipaan",
+      "kuk": [
+       "Gambar rangkaian pemipaan diidentifikasi sesuai dengan ketentuan",
+       "Dimensi gambar diterjemahkan sebagai dasar menentukan kebutuhan material",
+       "Pipa dipilih berdasarkan identifikasi kebutuhan sesuai dengan gambar yang diberikan",
+       "Panjang pipa yang dibutuhkan diidentifikasi berdasarkan gambar yang disediakan",
+       "Peralatan pemipaan dipersiapkan sesuai dengan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Memotong pipa tembaga sesuai dengan ukuran",
+      "kuk": [
+       "Diameter dan tebal pipa tembaga diidentifikasi sesuai dengan gambar kerja",
+       "Titik potong pipa tembaga diukur sesuai dengan kebutuhan",
+       "Pipa tembaga dipotong sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Membuat tekukan sesuai dengan ukuran",
+      "kuk": [
+       "Pipa tembaga diukur sesuai dengan kebutuhan",
+       "Pipa tembaga ditekuk sesuai dengan jarak radius yang diperlukan"
+      ]
+     },
+     {
+      "judul": "Membuat sambungan pipa sesuai dengan tipe dan ukuran",
+      "kuk": [
+       "Flare nut dimasukan ke dalam pipa sesuai dengan ukuran",
+       "Pipa dimasukan ke dalam alat jepit sesuai dengan ketentuan",
+       "Flaring dilakukan sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Menyusun sistem pemipaan",
+      "kuk": [
+       "Seluruh bagian pemipaan diidentifikasi sesuai dengan kebutuhan",
+       "Keseluruhan bagian pemipaan dirangkai sesuai dengan gambar"
+      ]
+     },
+     {
+      "judul": "Hasil rangkaian pemipaan didokumentasikan sesuai dengan ketentuan",
+      "kuk": []
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.008.1",
+    "judul": "Menggunakan alat ukur refrigerasi dan tata udara",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan Alat Ukur",
+      "kuk": [
+       "Alat ukur diidentifikasi sesuai dengan kebutuhan",
+       "Alat ukur diperiksa sesuai dengan ketentuan",
+       "Aspek-aspek keamanan dilakukan sesuai dengan petunjuk kerja"
+      ]
+     },
+     {
+      "judul": "Melakukan pengukuran pada sIstem refrigerasi dan tata udara",
+      "kuk": [
+       "Tahanan isolasi pada motor dan perlengkapan listrik diukur menggunakan insulation tester sesuai dengan prosedur",
+       "Tegangan sumber listrik diukur menggunakan peralatan dan metode yang sesuai",
+       "Tekanan sistem diukur menggunakan manifold gauge",
+       "Arus listrik diukur dengan menggunakan tang ampere sesuai dengan prosedur",
+       "Digital thermometer digunakan sesuai dengan prosedur dan manual pabrikan"
+      ]
+     },
+     {
+      "judul": "Memelihara alat ukur",
+      "kuk": [
+       "Alat ukur dibersihkan dari kotoran yang menempel",
+       "Semua alat ukur disimpan sesuai dengan prosedur petunjuk manual"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.010.1",
+    "judul": "Memeriksa kebocoran refrigeran",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan pemeriksaan kebocoran refrigeran",
+      "kuk": [
+       "Tempat kerja diperiksa sesuai petunjuk keselamatan kerja",
+       "Potensi bahaya yang mungkin terjadi diidentifikasi sesuai dengan prosedur",
+       "Metode pemeriksaan kebocoran ditentukan sesuai dengan kondisi peralatan dan mesin refrigerasi dan tata udara",
+       "Alat pelindung diri digunakan sesuai dengan metode pemeriksaan kebocoran yang telah ditentukan"
+      ]
+     },
+     {
+      "judul": "Melakukan pemeriksaan kebocoran refrigeran",
+      "kuk": [
+       "Kebocoran refrigeran diperiksa sesuai dengan metode yang ditentukan",
+       "Hasil pemeriksaan kebocoran dicatat sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.012.1",
+    "judul": "Mengevakuasi sistem refrigerasi dan tata udara",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan evakuasi",
+      "kuk": [
+       "Peralatan yang diperlukan untuk pekerjaan evakuasi diperiksa sesuai dengan ketentuan",
+       "Alat kerja diperiksa kenormalan kondisi dan fungsinya sesuai standar",
+       "Potensi bahaya yang akan terjadi diidentifikasi sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Melakukan flushing pembersihan kontaminan di dalam sistem pemipaan refrigeran",
+      "kuk": []
+     },
+     {
+      "judul": "Regulator nitrogen dipasang pada tabung nitrogen sesuai dengan prosedur",
+      "kuk": [
+       "Sambungan gas nitrogen disambungkan dengan sistem pemipaan sesuai dengan prosedur",
+       "Penyaluran gas nitrogen bertekanan dipastikan cukup untuk membuang kontaminan padat pada pemipaan",
+       "Seluruh kontaminan padat dipastikan keluar dari sistem melalui port pembuangan"
+      ]
+     },
+     {
+      "judul": "Melakukan vakum untuk mengeluarkan udara dan uap air di dalam sistem",
+      "kuk": [
+       "Pompa vakum dipastikan terhubung dengan sistem melalui manifold gauge sesuai dengan koneksinya",
+       "Metode vakum ditentukan sesuai dengan peralatan dan jenis unit",
+       "Micron meter (vacuum gauge) dipastikan terhubung pada port lain di dalam sistem",
+       "Proses vakum dilakukan sesuai dengan metode yang ditentukan",
+       "Sistem tanpa kebocoran dipastikan tetap terjaga pada kondisi vakum sesuai dengan ketentuan",
+       "Tekanan vakum dicatat sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.013.1",
+    "judul": "Melakukan proses pengisian refrigeran",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan pengisian refrigeran",
+      "kuk": [
+       "Peralatan pengisian dan refrigeran yang digunakan diperiksa sesuai dengan ketentuan",
+       "Kondisi unit atau sistem refrigerasi yang akan dilakukan pengisian dipastikan dalam kondisi vakum atau kondisi siap untuk diisi refrigeran",
+       "Potensi bahaya yang akan terjadi diidentifikasi sesuai dengan prosedur",
+       "Petunjuk pengisian dan data refrigeran diidentifikasi sesuai dengan ketentuan",
+       "Metode pengisian refrigeran ditentukan sesuai dengan ketentuan"
+      ]
+     },
+     {
+      "judul": "Mengisi refrigeran ke dalam sistem",
+      "kuk": [
+       "Pengisian refrigeran dilakukan sesuai dengan metode yang ditentukan",
+       "Hasil pengisian refrigeran dicatat sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.014.1",
+    "judul": "Melakukan recovery refrigeran",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan recovery",
+      "kuk": [
+       "Peralatan yang diperlukan untuk pekerjaan recovery diperiksa sesuai dengan ketentuan",
+       "Port untuk akses pada unit atau sistem disiapkan sesuai dengan prosedur",
+       "Data refrigeran yang akan di recovery diidentifikasi",
+       "Potensi bahaya yang akan terjadi diidentifikasi sesuai dengan prosedur"
+      ]
+     },
+     {
+      "judul": "Melakukan proses recovery refrigeran",
+      "kuk": [
+       "Proses/metode recovery diidentifikasi sesuai dengan kebutuhan dan kondisi peralatan"
+      ]
+     },
+     {
+      "judul": "Rangkaian peralatan recovery dipastikan terhubung sesuai dengan metode yang digunakan",
+      "kuk": [
+       "Proses penarikan refrigeran dilakukan sesuai dengan ketentuan",
+       "Proses pengurasan (purging) dilakukan setelah proses penarikan refrigeran selesai"
+      ]
+     },
+     {
+      "judul": "Mengelola hasil refrigeran yang telah di recovery",
+      "kuk": [
+       "Tabung recovery hasil dari pekerjaan recovery diidentifikasi sesuai dengan ketentuan",
+       "Tabung recovery disimpan pada tempat penyimpanan yang sesuai dengan persyaratan",
+       "Refrigeran dipisahkan dari pelumasnya sesuai dengan ketentuan (recycle)",
+       "Jumlah refrigeran yang direcovery dicatat sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.021.1",
+    "judul": "Memasang unit tata udara rumah",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pemasangan unit tata udara",
+      "kuk": [
+       "Luasan, fungsi dan kondisi ruangan serta kapasitas unit diidentifikasi sesuai dengan ketentuan",
+       "Peralatan dan perlengkapan yang dibutuhkan disiapkan sesuai dengan ketentuan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan proses pemasangan unit indoor dan outdoor",
+      "kuk": [
+       "Dudukan/gantungan unit (bracket) dipasang pada tempatnya dengan posisi lurus sejajar",
+       "Unit tata udara dipasang sesuai prosedur",
+       "Lubang/jalur pemipaan dengan ukuran sesuai standar dibuat pada sisi bawah dudukan/gantungan unit (bracket)"
+      ]
+     },
+     {
+      "judul": "Melakukan instalasi pemipaan dan kelistrikan sistem tata udara indoor dan outdoor",
+      "kuk": [
+       "Instalasi kelistrikan pada sistem tata udara dipasang sesuai standar dan prosedur",
+       "Ujung pipa penghubung yang telah dipotong, dikembangkan (flaring) sesuai dengan ketentuan",
+       "Ujung pipa penghubung dipastikan tersambung pada unit indoor dan outdoor dan tidak terjadi kebocoran",
+       "Evakuasi sistem dilakukan sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Melakukan test dan comissioning",
+      "kuk": [
+       "Sistem pembuangan air pada indoor dipastikan terpasang sesuai standar",
+       "Refrigeran dialirkan dari outdoor unit ke indoor unit",
+       "Unit dipastikan bekerja secara normal sesuai standar spesifikasi"
+      ]
+     },
+     {
+      "judul": "Mendokumentasikan hasil kegiatan",
+      "kuk": [
+       "Catatan pelaksanaan proses pengetesan unit dibuat dengan menggunakan format dan prosedur yang sesuai",
+       "Laporan hasil pemasangan unit dilaporkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "F.43RAC01.024.1",
+    "judul": "Memperbaiki unit dan sistem refrigerasi dan tata udara",
+    "elemen": [
+     {
+      "judul": "Melakukan penilaian operasi (kerja) unit dan sistem",
+      "kuk": [
+       "Fungsi dan kinerja unit dan sistem diperiksa sesuai standar dan prosedur",
+       "Kerusakan unit dan sistem diidentifikasi sesaui dengan ketentuan",
+       "Penyebab kerusakan dianalisis untuk menentukan tindakan perbaikan"
+      ]
+     },
+     {
+      "judul": "Melakukan perbaikan sistem refrigerasi dan tata udara",
+      "kuk": [
+       "Recovery refrigeran atau pump down dilakukan sesuai dengan standar",
+       "Komponen yang rusak diperbaiki atau diganti sesuai dengan prosedur",
+       "Kebocoran pada sistem refrigerasi diperbaiki sesuai dengan standar",
+       "Uji tekan dilakukan sesuai dengan standar",
+       "Evakuasi dilakukan sesuai dengan standar",
+       "Refrigeran diisi sesuai dengan standar"
+      ]
+     },
+     {
+      "judul": "Menyusun laporan",
+      "kuk": [
+       "Hasil perbaikan dicatat sesuai dengan ketentuan",
+       "Hasil perbaikan dilaporkan sesuai dengan ketentuan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.281930.056.01",
+    "judul": "Membersihkan AC indoor dan outdoor",
+    "elemen": [
+     {
+      "judul": "Melakukan persiapan pembersihan unit indoor dan outdoor AC",
+      "kuk": [
+       "Peralatan diidentifikasi sesuai kebutuhan",
+       "Kinerja unit indoor dan outdoor diperiksa fungsi dan performance"
+      ]
+     },
+     {
+      "judul": "Melakukan pembersihan unit indoor dan outdoor AC",
+      "kuk": [
+       "Casing unit indoor dan outdoor dilepas sesuai prosedur",
+       "Plastik casing pembuangan air dipasang sesuai prosedur",
+       "Pompa steam di-setting sesuai kebutuhan",
+       "Unit dibersihkan dengan pompa steam sesuai prosedur",
+       "Casing unit indoor dan outdoor dipasang kembali sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Melakukan pemeriksaan hasil perawatan AC unit indoor dan outdoor AC",
+      "kuk": [
+       "Suhu ruangan dipastikan sesuai dengan sistem kontrol AC",
+       "Tekanan refrigerant diukur sesuai standar",
+       "Sistem kelistrikan AC diukur sesuai prosedur",
+       "Kinerja unit indoor dan outdoor diperiksa kembali fungsi dan performance-nya",
+       "Hasil perawatan dan penjadwalan perawatan kembali dicatat dalam kartu servis"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

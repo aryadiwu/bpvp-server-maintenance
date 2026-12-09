@@ -1,0 +1,293 @@
+{
+ "skema": "Pemeliharaan Kendaraan Ringan Sistem Injeksi",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/9. Pemeliharaan Kendaraan Ringan Sistem Injeksi",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pemeliharaan Kendaraan Ringan Sistem Injeksi",
+  "nomor": "…………………………………………………",
+  "units": [
+   {
+    "kode": "G.45OTO01.001.2",
+    "judul": "Melaksanakan Keselamatan dan Kesehatan Kerja",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.007.2",
+    "judul": "Membaca Gambar Teknik",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.008.2",
+    "judul": "Menggunakan Alat Ukur",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.026.2",
+    "judul": "Memelihara Sistem Bahan Bakar Bensin",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.032.2",
+    "judul": "Memelihara Sistem Kontrol Emisi",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.077.2",
+    "judul": "Memperbaiki Sistem Pengapian",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.065.2",
+    "judul": "Memelihara Baterai",
+    "standar": "SKKNI No 97 Tahun 2018"
+   },
+   {
+    "kode": "G.45OTO01.078.2",
+    "judul": "Memperbaiki Sistem Manajemen Engine Manajemen",
+    "standar": "SKKNI No 97 Tahun 2018"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki Sertifikat Pelatihan Pemeliharaan Kendaraan Ringan Sistem Injeksi atau Surat Keterangan Lulus Berbasis Kompetensi yang dikeluarkan oleh BLK dan BLK binaannya, atau",
+   "Telah memiliki Sertifikat Pelatihan atau Surat Keterangan Lulus Upskilling / Re-skilling bidang Pemeliharaan Kendaraan Ringan Sistem Injeksi Berbasis Kompetensi yang dikeluarkan oleh BLK dan BLK binaannya"
+  ],
+  "administratif": [
+   "Copy KTP atau Kartu Keluarga",
+   "Pas foto terbaru 3x4 cm latar merah, 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Pemeliharaan Kendaraan Ringan Sistem Injeksi",
+  "nomor": "…………………………………………………",
+  "units": [
+   {
+    "kode": "G.45OTO01.001.2",
+    "judul": "Melaksanakan Keselamatan dan Kesehatan Kerja",
+    "elemen": [
+     {
+      "judul": "Menyiapkan prosedur keselamatan dan kesehatan kerja",
+      "kuk": [
+       "Potensi bahaya pada area kerja diidentifikasi",
+       "APD disiapkan di tempat kerja"
+      ]
+     },
+     {
+      "judul": "Melaksanakan prosedur keselamatan dan kesehatan kerja",
+      "kuk": [
+       "APD digunakan sesuai prosedur",
+       "Prosedur kesehatan dan keselamatan kerja dilaksanakan di tempat kerja",
+       "Pencegahan bahaya Keselamatan dan Kesehatan Kerja dilakukan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.007.2",
+    "judul": "Membaca Gambar Teknik",
+    "elemen": [
+     {
+      "judul": "Menyiapkan gambar teknik",
+      "kuk": [
+       "Gambar teknik diidentifikasi sesuai kebutuhan",
+       "Gambar teknik disiapkan"
+      ]
+     },
+     {
+      "judul": "Membaca gambar teknik",
+      "kuk": [
+       "Simbol dan kode gambar teknik diidentifikasi",
+       "Gambar teknik dijelaskan sesuai fungsi dan cara kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.008.2",
+    "judul": "Menggunakan Alat Ukur",
+    "elemen": [
+     {
+      "judul": "Menyiapkan alat ukur dan komponen",
+      "kuk": [
+       "Jenis alat ukur dan komponen diidentifikasi",
+       "Alat ukur yang sesuai disiapkan di tempat kerja",
+       "Alat ukur dikalibrasi sebelum digunakan"
+      ]
+     },
+     {
+      "judul": "Menggunakan alat ukur",
+      "kuk": [
+       "Alat ukur digunakan sesuai prosedur",
+       "Alat ukur digunakan sesuai fungsi dan jenis alat ukur",
+       "Hasil pengukuran didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.026.2",
+    "judul": "Memelihara Sistem Bahan Bakar Bensin",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pemeliharaan sistem bahan bakar bensin",
+      "kuk": [
+       "Nama komponen, jenis, spesifikasi, fungsi, prinsip kerja dan sistem bahan bakar bensin diidentifikasi sesuai prosedur",
+       "Peralatan dan bahan disiapkan di meja kerja sesuai prosedur",
+       "Manual pemeliharaan sistem bahan bakar bensin disiapkan di meja kerja sesuai prosedur",
+       "Riwayat pemeliharaan pada sistem bahan bakar bensin diidentifikasi sesuai prosedur",
+       "Kebutuhan pemeliharaan sistem bahan bakar bensin diidentifikasi sesuai dengan data riwayat perbaikan kendaraan sesuai prosedur",
+       "Prosedur pemeliharaan sistem bahan bakar bensin diidentifikasi sesuai prosedur",
+       "Kendaraan yang akan dilakukan pemeliharaan pada sistem bahan bakar bensin disiapkan di area kerja sesuai prosedur sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Melaksanakan pemeriksaan sistem bahan bakar bensin",
+      "kuk": [
+       "Kondisi sistem bahan bakar bensin diperiksa sesuai prosedur",
+       "Pemeliharaan sistem bahan bakar bensin dilakukan sesuai dengan prosedur",
+       "Hasil pemeliharaan sistem bahan bakar bensin diperiksa sesuai standar spesifikasi",
+       "Hasil pemeriksaan sistem bahan bakar bensin ditindaklanjuti sesuai dengan kondisi",
+       "Dokumen pemeliharaan sistem bahan bakar bensin diisi sesuai hasil pelaksanaan pemeliharaan",
+       "Hasil pemeliharaan Sistem pelumasan dilaporkan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.032.2",
+    "judul": "Memelihara Sistem Kontrol Emisi",
+    "elemen": [
+     {
+      "judul": "Menyiapkan Pemeliharaan Sistem Kontrol Emisi",
+      "kuk": [
+       "Nama komponen, jenis, spesifikasi, fungsi, prinsip kerja dan sistem kontrol emisi diidentifikasi sesuai prosedur",
+       "Peralatan dan bahan disiapkan di meja kerja sesuai prosedur",
+       "Manual pemeliharaan sistem kontrol emisi disiapkan di meja kerja sesuai prosedur",
+       "Riwayat pemeliharaan pada sistem kontrol emisi diidentifikasi sesuai prosedur",
+       "Kebutuhan pemeliharaan sistem kontrol emisi diidentifikasi sesuai dengan data riwayat perbaikan kendaraan sesuai prosedur",
+       "Prosedur pemeliharaan sistem kontrol emisi diidentifikasi sesuai prosedur",
+       "Kendaraan yang akan dilakukan pemeliharaan pada sistem kontrol emisi disiapkan di area kerja sesuai prosedur"
+      ]
+     },
+     {
+      "judul": "Melaksanakan Pemeliharaan Sistem Kontrol Emisi",
+      "kuk": [
+       "Kondisi sistem kontrol emisi diperiksa sesuai prosedur",
+       "Pemeliharaan sistem kontrol emisi dilakukan sesuai dengan prosedur",
+       "Hasil pemeliharaan sistem kontrol emisi diperiksa sesuai standar spesifikasi",
+       "Hasil pemeriksaan ditindak lanjuti sesuai dengan prosedur",
+       "Dokumen pemeliharaan emisi gas buang diisi sesuai hasil pelaksanaan pemeliharaan",
+       "Hasil pemeliharaan sistem kontrol emisi dilaporkan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.077.2",
+    "judul": "Memperbaiki Sistem Pengapian",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perbaikan sistem pengapian",
+      "kuk": [
+       "Manual perbaikan memperbaiki sistem pengapian disiapkan sesuai prosedur",
+       "Peralatan dan bahan serta perangkat kerja lain diperiksa atas kondisi dankelayakan pakai berdasarkan kebutuhan kerja",
+       "Sistem pengapian yang akan diperbaiki disiapkan di tempat kerja sesuai prosedur",
+       "Perlengkapan pelindung kendaraandipasang berdasarkan prosedur ditempat kerja"
+      ]
+     },
+     {
+      "judul": "Memeriksa sistem pengapian",
+      "kuk": [
+       "Sistem pengapian diperiksa denganmenggunakan diagnostic tool untuk memudahkan mengetahui kerusakan pada sistem pengapian",
+       "Sistem pengapian dasar dan elektronis diperiksa untuk mengetahui kerusakan atau kesalahan sesuai prosedur",
+       "Pemeriksaan komponen system pengapian dilakukan sesuai manual perbaikan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan perbaikan sistem pengapian",
+      "kuk": [
+       "Perbaikan sistem pengapian dilakukan sesuai dengan manual perbaikan dan hasil pemeriksaan serta menggunakan peralatan yang sesuai dengan manual perbaikan",
+       "Perbaikan sistem pengapian dilakukan dengan menggunakan peralatan dan bahan yang sesuai, berdasarkan manual perbaikan",
+       "Hasil perbaikan sistem pengapian diuji untuk memastikan sistem pengapian berfungsi dengan baik sesuai dengan manual perbaikan dan prosedur",
+       "Hasil perbaikan sistem pengapian dicatat dan dilaporkan sesuai prosedur yang berlaku"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.065.2",
+    "judul": "Memelihara Baterai",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pemeliharaan baterai kendaraan ringan",
+      "kuk": [
+       "Manual perbaikan dan pemeliharaan baterai yang digunakan disiapkan",
+       "Peralatan dan perangkat kerja pendukung diperiksa atas kondisi dan kelayakan pakai berdasarkan kebutuhan pemeliharaan",
+       "Baterai yang digunakan disiapkan untuk menentukan proses pemeliharaan",
+       "Level cairan elektrolit diperiksa dan disesuaikan pada level yang tepat berdasarkan manual perbaikan. (Hanya berlaku untuk baterai basah)",
+       "Perlengkapan pelindung kendaraan dipasang berdasarkan prosedur di tempat kerja"
+      ]
+     },
+     {
+      "judul": "Melaksanakan pemeliharaan baterai",
+      "kuk": [
+       "Kondisi rumah atau casing baterai, terminal baterai dan koneksi ke kabel kendaraan diperiksa sesuai manual perbaikan",
+       "Tegangan baterai diperiksa dengan menggunakan alat ukur yang sesuai dengan manual perbaikan",
+       "Berat jenis air baterai diperiksa menggunakan alat ukur yang sesuai dengan manual perbaikan",
+       "Baterai dan terminal dibersihkan sesuai dengan manual perbaikan",
+       "Dokumen pemeriksaan baterai diisi sesuai dengan hasil pelaksanaan pemeriksaan baterai"
+      ]
+     },
+     {
+      "judul": "Menguji baterai pada kendaraan",
+      "kuk": [
+       "Baterai di uji dengan menggunakan diagnostic tool sesuai dengan manual perbaikan",
+       "Hasil pekerjaan menguji baterai didokumentasikan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "G.45OTO01.078.2",
+    "judul": "Memperbaiki Sistem Manajemen Engine Manajemen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan perbaikan sistem manajemen engine",
+      "kuk": [
+       "Manual perbaikan memperbaiki sistem manajemen engine disiapkan sesuai prosedur",
+       "Peralatan dan bahan serta perangkat kerja lain diperiksa atas kondisi dan kelayakan pakai berdasarkan kebutuhan kerja",
+       "Perlengkapan pelindung kendaraan dipasang berdasarkan prosedur di tempat kerja",
+       "Sistem manajemen engine"
+      ]
+     },
+     {
+      "judul": "Mendiagnosa sistem manajemen engine",
+      "kuk": [
+       "Sistem manajemen engine dasar dan elektronis diperiksa menggunakan diagnostic tool untuk mengetahui kerusakan atau kesalahan sesuai prosedur",
+       "Sistem Manajemen engine diperiksa secara visual untuk mengetahui kemungkinan terjadi kerusakan yang tidak bisa diketahui"
+      ]
+     },
+     {
+      "judul": "Melaksanakan perbaikan sistem engine",
+      "kuk": [
+       "Sistem manajemen engine diperbaiki berdasarkan manual perbaikan",
+       "Peralatan, teknik dan bahan yang sesuai digunakan berdasarkan manual perbaikan",
+       "Hasil perbaikan diuji dengan menggunakan diagnostic tool sesuai manual perbaikan",
+       "Dokumen perbaikan sistem manajemen engine diisi sesuai hasil perbaikan dan dilaporkan sesuai prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "Bukti-Bukti",
+    "judul": "(Kinerja, Produk, Portofolio, dan / atau Hafalan) diidentifikasi berdasarkan Kriteria Unjuk Kerja dan Pendekatan Asesmen.",
+    "elemen": []
+   },
+   {
+    "kode": "Observasi",
+    "judul": "Demonstrasi",
+    "elemen": []
+   }
+  ]
+ }
+}

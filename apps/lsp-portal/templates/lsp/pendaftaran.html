@@ -1,0 +1,69 @@
+{% extends "base.html" %}{% block content %}
+{% include "lsp/_pendaftaran_nav.html" %}
+<div class="row g-4">
+<div class="col-lg-5">
+ <div class="card p-3 mb-3"><h6>Data Asesi (FR.APL.01 Bagian 1)</h6>
+  <table class="table table-sm mb-0">
+   <tr><td>NIK</td><td>{% if peran_halaman == "admin" or peran_halaman == "manajer" or peran_halaman == "asesi" %}{{ p.asesi.nik }}{% else %}{{ p.asesi.nik_tersamar }}{% endif %}</td></tr>
+   <tr><td>TTL</td><td>{{ p.asesi.tempat_lahir }}, {{ p.asesi.tanggal_lahir|date:"d M Y" }}</td></tr>
+   <tr><td>Jenis kelamin</td><td>{{ p.asesi.get_jenis_kelamin_display }}</td></tr>
+   <tr><td>Telepon</td><td>{{ p.asesi.telepon }}</td></tr>
+   <tr><td>Alamat</td><td>{{ p.asesi.alamat }}</td></tr>
+   <tr><td>Pendidikan</td><td>{{ p.asesi.pendidikan }}</td></tr>
+   <tr><td>Pekerjaan</td><td>{{ p.asesi.pekerjaan|default:"—" }}</td></tr>
+  </table>
+ </div>
+ <div class="card p-3"><h6>Dokumen Pendukung Pemohon</h6>
+  {% for d in p.asesi.dokumen.all %}<div class="border-bottom py-2"><a href="{% url 'berkas' d.pk %}" target="_blank">{{ d.get_jenis_display }}</a>
+   {% if form_admin %}<select class="form-select form-select-sm mt-1" name="dok_{{ d.pk }}" form="fver">
+    <option value="menunggu" {% if d.status == "menunggu" %}selected{% endif %}>Menunggu</option>
+    <option value="sah" {% if d.status == "sah" %}selected{% endif %}>Sah</option>
+    <option value="tolak" {% if d.status == "tolak" %}selected{% endif %}>Perlu diganti</option></select>
+    <input class="form-control form-control-sm mt-1" name="cat_{{ d.pk }}" form="fver" value="{{ d.catatan }}" placeholder="catatan">
+   {% else %}<span class="badge bg-light text-dark">{{ d.get_status_display }}</span>{% endif %}</div>
+  {% empty %}<p class="sub">Tidak ada dokumen.</p>{% endfor %}
+ </div>
+</div>
+
+<div class="col-lg-7">
+ {% if p.persyaratan.exists %}<div class="card p-3 mb-3"><h6>FR.APL.01 Bagian 3 · Bukti Kelengkapan Pemohon</h6>
+  <table class="table table-sm small"><tr><th>Bukti</th><th>Pemohon</th><th style="width:38%">{% if form_admin %}Penilaian Admin LSP{% else %}Penilaian LSP{% endif %}</th></tr>
+  {% for x in p.persyaratan.all %}{% ifchanged x.persyaratan.jenis %}<tr><td colspan="3" class="fw-semibold">{{ x.persyaratan.get_jenis_display }}</td></tr>{% endifchanged %}
+  <tr><td>{{ x.persyaratan.teks }}</td><td>{% if x.ada %}Ada{% else %}—{% endif %}{% if x.dokumen %}<br><a href="{% url 'berkas' x.dokumen.pk %}" target="_blank">{{ x.dokumen.get_jenis_display }}</a>{% endif %}</td>
+  <td>{% if form_admin %}<select class="form-select form-select-sm" name="ps_{{ x.pk }}" form="fver">
+    <option value="" {% if not x.hasil %}selected{% endif %}>— belum dinilai —</option>
+    {% for v, l in x.HASIL %}<option value="{{ v }}" {% if x.hasil == v %}selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+   {% else %}{{ x.get_hasil_display|default:"—" }}{% endif %}</td></tr>{% endfor %}</table>
+ </div>{% endif %}
+
+ <div class="card p-3 mb-3">
+  <div class="d-flex justify-content-between align-items-center mb-2">
+   <h6 class="mb-0">Verifikasi Admin LSP (FR.APL.01)</h6>
+   {% if p.rekomendasi_lsp == "diterima" %}<span class="badge bg-success">{{ p.get_rekomendasi_lsp_display }}</span>
+   {% elif p.rekomendasi_lsp == "tidak_diterima" %}<span class="badge bg-danger">{{ p.get_rekomendasi_lsp_display }}</span>
+   {% else %}<span class="badge bg-warning text-dark">Menunggu verifikasi Admin LSP</span>{% endif %}
+  </div>
+  <div class="small sub mb-2">
+   {% if nama_admin_tampil %}Dicek oleh Admin LSP: <b>{{ nama_admin_tampil }}</b>{% if p.no_reg_admin_apl01 %} ({{ p.no_reg_admin_apl01 }}){% endif %}{% if p.tgl_apl01 %} · {{ p.tgl_apl01|date:"d M Y H:i" }} WIB{% endif %}{% else %}Belum diverifikasi oleh Admin LSP.{% endif %}
+   {% if p.asesor %}<br>Asesor Penguji: <b>{{ p.asesor }}</b>{% endif %}
+   {% if p.catatan_admin and not form_admin %}<div class="text-dark mt-1">Catatan Admin: {{ p.catatan_admin }}</div>{% endif %}
+  </div>
+  {% if form_admin %}
+   <form method="post" id="fver" class="border-top pt-2">{% csrf_token %}
+    {% for f in form_admin %}<div class="mb-2"><label class="form-label fw-semibold">{{ f.label }}</label>{{ f }}
+     {% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endfor %}
+    <div class="d-flex gap-2 flex-wrap mt-3">
+     <button class="btn btn-lsp">Simpan Verifikasi Admin &amp; Lanjut ke FR.APL.02 →</button>
+     <a class="btn btn-outline-secondary" href="{% url 'pendaftaran_apl02' p.pk %}">Lihat FR.APL.02</a>
+    </div>
+   </form>
+  {% else %}
+   <div class="d-flex gap-2 flex-wrap mt-2">
+    <a class="btn btn-sm btn-lsp" href="{% url 'pendaftaran_apl02' p.pk %}">Lanjut ke Halaman 2: FR.APL.02 →</a>
+    {% if baca %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'asesi_beranda' %}">Kembali</a>{% endif %}
+   </div>
+  {% endif %}
+ </div>
+</div>
+</div>
+{% endblock %}

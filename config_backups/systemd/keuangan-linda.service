@@ -1,0 +1,16 @@
+# /etc/systemd/system/keuangan-linda.service
+[Unit]
+Description=Keuangan Linda - Pencatatan Keuangan (Node.js port 18801)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/.openclaw/workspace/keuangan-linda-app
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+Environment=PORT=18801
+
+[Install]
+WantedBy=multi-user.target

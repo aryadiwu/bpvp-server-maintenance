@@ -1,0 +1,551 @@
+{
+ "skema": "Pengelolaan Administrasi Perkantoran",
+ "sumber": "APL-01: DOKUMEN MUK/Las/Master MUK utk UJK siswa Pelatihan/01. FR.APL 01 Permohonan Sertifikasi.docx; DOKUMEN MUK/PAP/02. FR.APL 02 Asesmen Mandiri.docx",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Pengelolaan Administrasi Perkantoran",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.82ADM00.001.3",
+    "judul": "Menangani Penerimaan dan Pengiriman Dokumen",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.003.3",
+    "judul": "Menciptakan Dokumen dan Lembar Kerja Sederhana",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.004.3",
+    "judul": "Memproduksi Dokumen",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.009.3",
+    "judul": "Membuat Materi Presentasi",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.028.3",
+    "judul": "Mengaplikasikan Keterampilan Dasar Komunikasi",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.029.3",
+    "judul": "Melakukan Komunikasi melalui Telepon",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.032.3",
+    "judul": "Melakukan Komunikasi Lisan dalam Bahasa lngqris Tinqkat Operasional Dasar",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.045.3",
+    "judul": "Memberikan Pelayanan kepada Pelanggan",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.053.3",
+    "judul": "Memproduksi Dokumen di Alat Pengolah Data dan Angka",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.057.3",
+    "judul": "Mengoperasikan Aplikasi Perangkat Lunak",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.065.3",
+    "judul": "Mengelola Kas Kecil",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.073.3",
+    "judul": "Menqelola Arsip",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.074.3",
+    "judul": "Mengelola Peralatan Kantor",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   },
+   {
+    "kode": "N.82ADM00.075.3",
+    "judul": "Menerapkan Prosedur Keselamatan dan Kesehatan Keria Perkantoran",
+    "standar": "SKKNI No. 109 Tahun 2024 Bidang Administrasi Profesional"
+   }
+  ],
+  "dasar": [
+   "Copy Sertifikat Pelatihan atau Copy Sertifikat Upskiling/Re-Skiling Pengelolaan Administrasi Perkantoran yang dikeluarkan oleh BPVP Belitung atau BPVP Belitung Binaannya, atau",
+   "Copy Surat Keterangan telah lulus pelatihan atau Upskiling/Re-Skiling Pengelolaan Administrasi Perkantoran yang dikeluarkan oleh BPVP Belitung atau BPVP Belitung Binaannya",
+   "Foto berwarna terbaru berlatar belakang merah ukuran 3x4 cm sebanyak 2 lembar",
+   "Foto copy ijazah terakhir"
+  ],
+  "administratif": [
+   "Foto copy KTP/KTA"
+  ]
+ },
+ "apl02": {
+  "judul": "Pengelola Administrasi Perkantoran",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "N.82ADM00.001.3",
+    "judul": "Menangani penerimaan dan pengiriman dokumen",
+    "elemen": [
+     {
+      "judul": "Memproses pencatatan dokumen termasuk surat elektronik yang masuk dan keluar",
+      "kuk": [
+       "Dokumen yang diterima diidentifkasi sesuai prosedur organisasi",
+       "Dokumen disortir sesuai dengan tujuan",
+       "Berita dalam dokumen termasuk surat elektronik diperiksa keakuratannya",
+       "Lampiran dokumen termasuk surat elektronik diidentifikasi sesuai prosedur organisasi",
+       "Dokumen dicatat sesuai dengan sistem yang ada pada organisasi"
+      ]
+     },
+     {
+      "judul": "Mendistribusikan dokumen",
+      "kuk": [
+       "Daftar distribusi disiapkan sesuai prosedur organisasi",
+       "Pendistribusian surat dan dokumen dilakukan dengan batas waktu",
+       "Salinan surat dan dokumen dibuat sesuai prosedur organisasi",
+       "Pilihan cara pengiriman ditetapkan dengan benar dan yang terbaik sesuai kebutuhan",
+       "Tanda terima surat dan dokumen didokumentasikan sesuai prosedur organisasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.003.3",
+    "judul": "Menciptakan surat dan lembar kerja sederhana",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan lembar kerja sederhana",
+      "kuk": [
+       "Perangkat lunak yang akan dipakai ditentukan sesuai kebutuhan",
+       "Lembar kerja dibuat dengan menggunakan format sesuai yang berlaku di organisasi"
+      ]
+     },
+     {
+      "judul": "Menghasilkan lembar kerja sederhana",
+      "kuk": [
+       "Informasi yang digunakan diperiksa ulang kesesuaiannya",
+       "Input dilakukan secara teliti, cepat dan tepat waktu",
+       "Pedoman digunakan untuk mengatasi masalah dengan desain lembar kerja dan hasilnya",
+       "Lembar kerja diperiksa ulang ketepatannya sesuai permintaan sebelum dicetak",
+       "Lembar kerja disimpan sesuai sistem penyimpanan organisasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.004.3",
+    "judul": "Memproduksi dokumen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan dokumen",
+      "kuk": [
+       "Teknologi dan perangkat lunak dipilih untuk menghasilkan dokumen yang dibutuhkan",
+       "Persyaratan organisasi diidentifikasi untuk menciptakan informasi sesuai rencana"
+      ]
+     },
+     {
+      "judul": "Mendesaian dokumen",
+      "kuk": [
+       "Pointers untuk isi dokumen dibuat sesuai kebutuhan",
+       "Format ditentukan sesuai dengan ketentuan organisasi",
+       "Peralatan dalam membuat dokumen ditentukan sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Memproduksi dokumen",
+      "kuk": [
+       "Waktu untuk memproduksi dokumen ditentukan sesuai dengan persyaratan organisasi",
+       "Dokumen dibuat sesuai format",
+       "Dokumen yang dihasilkan diperiksa redaksionalnya sesuai persyaratan organisasi"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.009.3",
+    "judul": "Membuat materi presentasi",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan materi presentasi",
+      "kuk": [
+       "Kebutuhan materi presentasi diidentifikasi",
+       "Informasi dipilih sesuai kebutuhan",
+       "Format presentasi disesuaikan dengan tujuan dan ruang lingkup presentasi yang akan disajikan",
+       "Kebutuhan perangkat lunak dan kecerdasan buatan diidentifikasi"
+      ]
+     },
+     {
+      "judul": "Menyusun materi presentasi",
+      "kuk": [
+       "Materi presentasi disusun sesuai dengan informasi yang tersedia",
+       "Materi presentasi dibuat secara jelas, komunikatif, dan informatif",
+       "Materi presentasi dikonfirmasi kepada pemberi tugas"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.028.3",
+    "judul": "Mengaplikasikan keterampilan dasar komunikasi",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi proses komunikasi",
+      "kuk": [
+       "Persyaratan minimal komunikasi di tempat kerja diidentifikasi sesuai kebutuhan",
+       "Sarana untuk berkomunikasi dengan pelanggan dan kolega diidentifikasi sesuai standar organisasi di tempat kerja",
+       "Informasi diidentifikasi untuk penyampaiannya sesuai Standar Operasional Prosedur (SOP)"
+      ]
+     },
+     {
+      "judul": "Menangani informasi",
+      "kuk": [
+       "Keterampilan mendengarkan secara aktif digunakan untuk mendapatkan informasi baik verbal maupun nonverbal",
+       "Dokumentasi rutin yang bersifat informasi sederhana di tempat kerja dilengkapi secara akurat dan mudah dipahami",
+       "Informasi dan ide dikomunikasikan menggunakan teknik komunikasi"
+      ]
+     },
+     {
+      "judul": "Membuat konsep komunikasi sebagai informasi",
+      "kuk": [
+       "Prosedur dan format penulisan konsep yang relevan diidentifikasi",
+       "Konsep tulisan dibuat sesuai dengan kebutuhan dan batas waktu",
+       "Bahasa verbal dan nonverbal digunakan dengan tata bahasa sesuai ketentuan"
+      ]
+     },
+     {
+      "judul": "Menggunakan media komunikasi",
+      "kuk": [
+       "Media komunikasi yang akan dipilih diidentifikasi sesuai kebutuhan",
+       "Penggunaan media ditentukan sesuai dengan panduan pemakaian dan Standar Operasional Prosedur (SOP)"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.029.3",
+    "judul": "Melakukan komunikasi melalui telepon",
+    "elemen": [
+     {
+      "judul": "Menjawab telepon",
+      "kuk": [
+       "Panggilan telepon dijawab sesuai dengan Standar Operasional Prosedur (SOP)",
+       "Bantuan ditawarkan kepada penelepon sesuai Standar Operasional Prosedur (SOP)",
+       "Inti pembicaraan diulangi untuk menghindari salah pengertian",
+       "Pertanyaan penelepon dijawab atau meneruskannya kepada orang yang tepat"
+      ]
+     },
+     {
+      "judul": "Melakukan panggilan telepon",
+      "kuk": [
+       "Nomor telepon didapatkan dari sumber yang benar",
+       "Sebelum menelepon tujuan dipastikan dengan tepat",
+       "Nama organisasi dan alasan menelepon disampaikan sesuai Standar Operasional Prosedur (SOP)",
+       "Etika bertelepon sesuai Standar Operasional Prosedur (SOP) diterapkan saat berbicara melalui telepon"
+      ]
+     },
+     {
+      "judul": "Menangani pesan",
+      "kuk": [
+       "Pesan penelepon dicatat secara akurat untuk disampaikan kepada tujuan yang dimaksud",
+       "Pesan disampaikan segera kepada orang yang berhak menerimanya",
+       "Panggilan telepon yang mengancam dan mencurigakan dilaporkan dengan cepat kepada yang berwenang sesuai dengan Standar Operasional Prosedur (SOP)"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.032.3",
+    "judul": "Melakukan komunikasi lisan dalam bahasa Inggris pada tingkat operasional dasar",
+    "elemen": [
+     {
+      "judul": "Melakukan komunikasi sehari-hari di tempat kerja",
+      "kuk": [
+       "Komunikasi timbal balik dengan komunikan dilakukan",
+       "Informasi faktual dan terkini diberikan sesuai SOP organisasi dan kebutuhan pelanggan",
+       "Permintaan atau pernyataan yang bersifat sederhana dijawab",
+       "Bantuan diberikan dalam lingkup tanggung jawabnya",
+       "Saran dan usul diberikan untuk hal tertentu sesuai dengan SOP",
+       "Kebutuhan bantuan yang diperlukan dari orang lain diidentifikasi",
+       "Penjelasan yang mudah dilakukan dengan perlahan-perlahan dan berurutan",
+       "Informasi tambahan diberikan sesuai dengan kebutuhan pelanggan dan kolega"
+      ]
+     },
+     {
+      "judul": "Menggunakan kalimat sesuai SOP organisasi",
+      "kuk": [
+       "Kalimat resmi dan tidak resmi diidentifikasi untuk digunakan",
+       "Sapaan diberikan dengan santun sesuai etika berkomunikasi",
+       "Salam perpisahan diberikan sesuai dengan SOP organisasi",
+       "Permintaan maaf diajukan sesuai dengan SOP organisasi"
+      ]
+     },
+     {
+      "judul": "Melakukan komunikasi melalui telepon",
+      "kuk": [
+       "Salam diberikan termasuk menyebutkan nama organisasi sesuai SOP organisasi",
+       "Bantuan ditawarkan kepada penelepon",
+       "Penelepon diminta untuk menunggu ketika sedang mencari orang yang dikehendaki penelepon",
+       "Permintaan maaf disampaikan kepada penelepon ketika orang yang dikehendaki tidak berada di tempat ataupun tidak mampu memenuhi permintaan penelepon",
+       "Data dan pesan penelepon dicatat secara lengkap"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.045.3",
+    "judul": "Memberikan pelayanan kepada pelanggan",
+    "elemen": [
+     {
+      "judul": "Menerapkan konsep pelayanan prima dan prinsip pelayanan",
+      "kuk": [
+       "Konsep pelayanan diidentifikasi sesuai kebutuhan",
+       "Prinsip pelayanan prima diterapkan sesuai dengan Standar Operasional Prosedur (SOP)"
+      ]
+     },
+     {
+      "judul": "Menerapkan unsur kualitas pelayanan prima",
+      "kuk": [
+       "Unsur kualitas pelayanan prima diterapkan",
+       "Kualitas pelayanan prima ditingkatkan secara efektif dan efisien"
+      ]
+     },
+     {
+      "judul": "Memberikan pelayanan kepada pelanggan",
+      "kuk": [
+       "Kebutuhan pelayanan diidentifikasi sesuai SOP",
+       "Keluhan pelanggan ditangani sesuai dengan prosedur organisasi",
+       "Hubungan dengan pelanggan dibangun untuk memberikan pelayanan yang maksimal sesuai dengan kebutuhan pelanggan",
+       "Bahasa dan sikap yang baik digunakan sesuai SOP"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.053.3",
+    "judul": "Memproduksi dokumen di alat pengolah data dan angka",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan peralatan",
+      "kuk": [
+       "Alat pengolah data dan angka diidentifikasi sesuai dengan Standar Operasional Prosedur (SOP)",
+       "Piranti lunak dipilih melalui menu yang sesuai dengan kebutuhan",
+       "Media penyimpanan diidentifkasi sesuai dengan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Membuat dokumen atau teks langsung",
+      "kuk": [
+       "Input device dioperasikan sesuai SOP",
+       "Konsep dokumen diedit sesuai dengan format standar kerja",
+       "Dokumen pendukung dibuat sesuai kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menyimpan dokumen",
+      "kuk": [
+       "Memastikan nama file dan folder dibuat sesuai kebutuhan",
+       "Salinan file dan dokumen dibuat",
+       "Bahasa verbal dan nonverbal digunakan dengan tata bahasa sesuai ketentuan"
+      ]
+     },
+     {
+      "judul": "Mencetak dokumen",
+      "kuk": [
+       "File dan dokumen diidentifikasi sesuai SOP",
+       "Fitur pencetakan diidentifikasi sesuai kebutuhan",
+       "Dokumen dicetak dengan menggunakan parameter dan urutan pencetakan sesuai prosedur pencetakan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.057.3",
+    "judul": "Mengoperasikan aplikasi perangkat lunak",
+    "elemen": [
+     {
+      "judul": "Mengakses aplikasi piranti lunak",
+      "kuk": [
+       "Pilihan aplikasi diidentifikasi sesuai kebutuhan",
+       "Metode pencarian secara tepat, dipilih untuk penggunaan tipe informasi"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan aplikasi piranti lunak",
+      "kuk": [
+       "Aplikasi piranti lunak dipilih sesuai kebutuhan",
+       "Peranan yang berbeda dan bagian dari aplikasi diidentifikasi untuk fungsi tertentu",
+       "Aplikasi dioperasikan sesuai dengan prosedur"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.065.3",
+    "judul": "Mengelola kas kecil",
+    "elemen": [
+     {
+      "judul": "Mempersiapkan pengajuan dana kembali",
+      "kuk": [
+       "Keperluan kas kecil diidentifikasi",
+       "Pengajuan uang tunai dibuat menggunakan formulir mengikuti Standar Operasional Prosedur (SOP) organisasi yang berlaku",
+       "Pengajuan dana sesuai dengan SOP organisasi yang berlaku",
+       "Semua transaksi di data sesuai dengan SOP organisasi yang berlaku",
+       "Dokumen bukti pengeluaran sebelumnya disertakan bersama dengan formulir pengajuan dana"
+      ]
+     },
+     {
+      "judul": "Mencatat proses penerimaan uang",
+      "kuk": [
+       "Penerimaan uang tunai dicatat ke dalam buku kas",
+       "Kesalahan dan ketidaksesuaian ditindaklanjuti untuk dikoreksi",
+       "Sistem pencatatan dapat dilakukan secara manual atau menggunakan alat pengolah data dan angka"
+      ]
+     },
+     {
+      "judul": "Memonitor kondisi kas kecil",
+      "kuk": [
+       "Pengeluaran uang tunai dikeluarkan sesuai dengan bukti pendukung",
+       "Pembayaran hanya dilakukan yang tercantum pada bukti pendukung sesuai dengan SOP organisasi"
+      ]
+     },
+     {
+      "judul": "Melakukan pembayaran uang tunai melalui kas kecil",
+      "kuk": [
+       "Jenis pembayaran diidentifikasi",
+       "Setiap pengeluaran dana dicatat dan diperiksa sesuai dengan dokumen yang benar",
+       "Pembayaran dilakukan sesuai SOP",
+       "Bukti pembayaran diarsipkan"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.073.3",
+    "judul": "Mengelola arsip",
+    "elemen": [
+     {
+      "judul": "Melakukan penyimpanan dokumen",
+      "kuk": [
+       "Dokumen yang akan diarsipkan dipastikan sudah selesai diproses dan siap untuk disimpan",
+       "Sistem kearsipan diidentifikasi sesuai prosedur organisasi",
+       "Dokumen diindeks dan ditempatkan sesuai sistem kearsipan yang berlaku di masing-masing organisasi untuk memudahkan pencarian"
+      ]
+     },
+     {
+      "judul": "Menjaga sistem kearsipan manual maupun elektronik",
+      "kuk": [
+       "Dokumen disimpan di tempat penyimpanan arsip manual maupun elektronik sesuai sistem yang ditetapkan",
+       "Pemindahan dokumen dimonitor agar mudah dalam pencarian kembali",
+       "Pemantauan pemeliharaan berkala dilakukan terhadap perlengkapan dan peralatan sesuai dengan buku panduan",
+       "Permohonan perbaikan terhadap perlengkapan dan peralatan yang tidak berfungsi segera dilakukan"
+      ]
+     },
+     {
+      "judul": "Melakukan pengendalian dokumen",
+      "kuk": [
+       "Seluruh dokumen yang telah disahkan oleh pejabat yang berwenang diidentifikasi sebelum diterbitkan",
+       "Perubahan dokumen dicantumkan revisi",
+       "Dokumen dikendalikan antara dokumen yang dipakai sebagai acuan kerja dengan tanda terkendali atau hanya bahan bacaan dengan tanda tidak terkendali",
+       "Unit kerja yang menerima distribusi dokumen ditentukan",
+       "Tanda terima dokumen terkendali dicatat dalam daftar penerimaan dokumen",
+       "Dokumen yang telah melewati masa simpan ditarik dan dimusnahkan sesuai ketentuan yang berlaku",
+       "Rekaman dokumen diberi identitas",
+       "Masa simpan dari setiap rekaman ditentukan sesuai Standar Operasional Prosedur (SOP)",
+       "Setiap rekaman diperiksa kondisi keutuhannya secara berkala sesuai SOP mengelola arsip",
+       "Pemantauan pengembalian dokumen yang dipinjam dilaksanakan sesuai SOP mengelola arsip"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.074.3",
+    "judul": "Mengelola peralatan kantor",
+    "elemen": [
+     {
+      "judul": "Menggunakan peralatan kantor sesuai fungsi",
+      "kuk": [
+       "Peralatan kantor disiapkan sesuai kebutuhan",
+       "Peralatan kantor digunakan sesuai fungsinya dan mengacu pada panduan penggunaan peralatan"
+      ]
+     },
+     {
+      "judul": "Memfasilitasi keperluan sarana dan prasarana kantor",
+      "kuk": [
+       "Keperluan sarana dan prasarana kantor diidentifikasi sesuai permintaan",
+       "Sarana dan prasarana kantor disediakan sesuai persetujuan pejabat yang berwenang",
+       "Pencatatan dilakukan terhadap sarana dan prasarana kantor yang digunakan"
+      ]
+     },
+     {
+      "judul": "Memelihara peralatan kantor sesuai dengan SOP mengelola peralatan kantor",
+      "kuk": [
+       "Peralatan kantor yang digunakan diidentifikasi cara pemeliharaanya",
+       "Penempatan dan penyimpanan peralatan kantor disesuaikan dengan tata ruang kantor dan SOP mengelola peralatan kantor",
+       "Pemeliharaan dilakukan sesuai SOP mengelola peralatan kantor",
+       "Pencatatan pemeliharaan dilakukan sesuai SOP mengelola peralatan kantor"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "N.82ADM00.075.3",
+    "judul": "Menerapkan prosedur keselamatan dan kesehatan kerja perkantoran",
+    "elemen": [
+     {
+      "judul": "Menjaga keamanan peralatan dan tempat kerja",
+      "kuk": [
+       "Peralatan dan tempat kerja diidentifikasi",
+       "Seluruh peralatan operasional diperiksa keamanan dan masa kadaluarsanya sebelum digunakan",
+       "Peralatan kerja yang berhubungan dengan listrik dipastikan keamanannya sesuai Standar Operasional Prosedur (SOP) K3 perkantoran",
+       "Peralatan digunakan sesuai petunjuk pemakaian",
+       "Pemeliharaan rutin dilakukan sesuai dengan buku petunjuk penggunaan peralatan",
+       "Peralatan disimpan di tempat yang sesuai dengan kondisi siap pakai",
+       "Kerusakan dilaporkan berdasarkan ketentuan organisasi",
+       "Perlengkapan keselamatan kerja yang sesuai dikenakan untuk menghindari kecelakaan kerja"
+      ]
+     },
+     {
+      "judul": "Menjaga kebersihan peralatan dan tempat kerja",
+      "kuk": [
+       "Seluruh peralatan operasional diperiksa kebersihannya sebelum digunakan",
+       "Peralatan dibersihkan setelah dipakai sesuai dengan buku petunjuk penggunaan peralatan",
+       "Bahan untuk membersihkan disiapkan sesuai dengan petunjuk persyaratan kesehatan dan keselamatan kerja",
+       "Bahan kimia disimpan sesuai dengan persyaratan kesehatan dan keselamatan kerja",
+       "Sampah dan kelebihan bahan kimia dibuang sesuai higienitas, keamanan, serta peraturan mengenai lingkungan"
+      ]
+     },
+     {
+      "judul": "Mengatasi situasi darurat",
+      "kuk": [
+       "Potensi keadaan darurat diidentifikasi",
+       "Keadaan darurat ditangani sesuai keterampilan yang dimiliki dan kewenangan yang diberikan",
+       "Bantuan dari rekan sejawat atau orang yang berwenang dicari segera, bilamana diperlukan",
+       "Rincian keadaan darurat dilaporkan sesuai dengan aturan"
+      ]
+     },
+     {
+      "judul": "Menangani tindakan pertolongan pertama pada kecelakaan di kantor",
+      "kuk": [
+       "Tanggap serta pro-aktif terhadap keadaan darurat",
+       "Tindakan dilakukan sesuai keterampilan dan kewenangan yang telah ditentukan dalam menghadapi keadaan darurat, sehingga dapat menentukan langkah selanjutnya",
+       "Fisik korban dan tanda kehidupan diidentifikasi",
+       "Informasi dan sarana serta prasarana layanan pendukung terkini tersedia",
+       "Informasi mengenai kondisi korban disampaikan kepada petugas Unit Gawat Darurat (UGD)",
+       "Situasi darurat yang dialami dilaporkan",
+       "Laporan dibuat dengan jelas, akurat serta tepat waktu"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

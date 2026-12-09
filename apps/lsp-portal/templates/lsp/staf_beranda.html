@@ -1,0 +1,72 @@
+{% extends "base.html" %}{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <h4 class="m-0">Verifikasi Pendaftaran</h4>
+ {% if peran == "admin" %}
+  <div class="d-flex gap-2 flex-wrap">
+   <a class="btn btn-sm btn-outline-primary" href="{% url 'asesi_kelola' %}">Data Asesi</a>
+   <a class="btn btn-sm btn-outline-primary" href="{% url 'staf_akun' %}">Akun Staf</a>
+   <a class="btn btn-sm btn-lsp" href="{% url 'pendaftaran_buat' %}">+ Tambah Pendaftaran</a>
+  </div>
+ {% endif %}
+</div>
+<div class="row g-3 mb-3">
+ <div class="col-md-3"><div class="card p-3"><div class="sub">Menunggu verifikasi</div><div class="fs-3 fw-bold">{{ rekap.diajukan|default:0 }}</div></div></div>
+ <div class="col-md-3"><div class="card p-3"><div class="sub">Terjadwal</div><div class="fs-3 fw-bold">{{ rekap.diterima|default:0 }}</div></div></div>
+ <div class="col-md-3"><div class="card p-3"><div class="sub">Asesi terdaftar</div><div class="fs-3 fw-bold">{{ n_asesi }}</div></div></div>
+ <div class="col-md-3"><div class="card p-3"><div class="sub">Skema aktif</div><div class="fs-3 fw-bold">{{ n_skema }}</div></div></div>
+</div>
+<div class="card p-3 mb-3">
+ <form class="row g-2 align-items-center mb-2" method="get">
+  <div class="col-md-3">
+   <select class="form-select form-select-sm" name="status" onchange="this.form.submit()">
+    <option value="semua" {% if status == "semua" %}selected{% endif %}>Semua status</option>
+    {% for k, l in pilihan %}{% if k != "draft" %}<option value="{{ k }}" {% if k == status %}selected{% endif %}>{{ l }}</option>{% endif %}{% endfor %}
+   </select>
+  </div>
+  <div class="col-md-4">
+   <select class="form-select form-select-sm" name="jadwal" onchange="this.form.submit()">
+    <option value="">Semua jadwal UJK</option>
+    {% for j in semua_jadwal %}<option value="{{ j.pk }}" {% if j.pk == jadwal_id %}selected{% endif %}>{{ j.skema.nama|truncatechars:35 }} ({{ j.mulai|date:"d M Y" }})</option>{% endfor %}
+   </select>
+  </div>
+  <div class="col-md-3">
+   <input class="form-control form-control-sm" type="search" name="q" value="{{ q }}" placeholder="Cari nama, NIK, email, skema...">
+  </div>
+  <div class="col-md-2 d-flex gap-1">
+   <button class="btn btn-sm btn-lsp w-100">Cari</button>
+   {% if q or jadwal_id or status != "diajukan" %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'staf_beranda' %}">Reset</a>{% endif %}
+  </div>
+ </form>
+
+ <div class="table-responsive">
+  <table class="table table-sm align-middle mt-2 mb-0">
+   <tr><th>Asesi</th><th>Skema &amp; Jadwal</th><th>3 Tahap (APL.01 · APL.02 · AK.01)</th><th>Status</th><th class="text-end">Aksi</th></tr>
+   {% for p in daftar %}
+   <tr>
+    <td><b>{{ p.asesi }}</b><div class="small sub">{{ p.asesi.user.email|default:p.asesi.user.username }}</div></td>
+    <td>{{ p.jadwal.skema }}<div class="small sub">{{ p.jadwal.mulai|date:"d M Y" }}{% if p.asesor %} · Asesor: {{ p.asesor }}{% endif %}</div></td>
+    <td class="text-nowrap">
+     <a class="badge text-decoration-none {% if p.rekomendasi_lsp == 'diterima' %}bg-success{% elif p.rekomendasi_lsp == 'tidak_diterima' %}bg-danger{% else %}bg-warning text-dark{% endif %}" href="{% url 'pendaftaran_apl01' p.pk %}">APL.01</a>
+     <a class="badge text-decoration-none {% if p.rekomendasi_apl02 == 'lanjut' %}bg-success{% elif p.rekomendasi_apl02 == 'belum' %}bg-danger{% else %}bg-secondary{% endif %}" href="{% url 'pendaftaran_apl02' p.pk %}">APL.02</a>
+     <a class="badge text-decoration-none {% if p.ak01_asesor_setuju and p.ak01_asesi_setuju %}bg-success{% elif p.ak01_asesor_setuju or p.ak01_asesi_setuju %}bg-info text-dark{% else %}bg-secondary{% endif %}" href="{% url 'pendaftaran_ak01' p.pk %}">AK.01</a>
+    </td>
+    <td>{{ p.get_status_display }}<div class="small sub">{{ p.diajukan|date:"d M H:i"|default:"—" }}</div></td>
+    <td class="text-end text-nowrap">
+     <a href="{% url 'pendaftaran_detail' p.pk %}">Buka</a>
+     {% if peran == "admin" %} · <a href="{% url 'pendaftaran_ubah' p.pk %}">Ubah</a>
+     <form method="post" action="{% url 'pendaftaran_hapus' p.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus pendaftaran {{ p.asesi|escapejs }}? Token terkait akan kembali tersedia.')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>{% endif %}
+    </td>
+   </tr>
+   {% empty %}<tr><td colspan="5" class="sub">Tidak ada data yang cocok.</td></tr>{% endfor %}
+  </table>
+ </div>
+</div>
+
+<div class="card p-3">
+ <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-1">
+  <h5 class="m-0">Jadwal dibuka <a class="small fw-normal" href="{% url 'jadwal_daftar' %}">semua jadwal →</a></h5>
+  {% if peran == "admin" %}<a class="btn btn-sm btn-lsp" href="{% url 'jadwal_buat' %}">+ Buat jadwal baru</a>{% endif %}
+ </div>
+ {% for j in jadwal %}<div class="border-bottom py-1"><a href="{% url 'jadwal_dasbor' j.pk %}">{{ j.skema }} · {{ j.mulai|date:"d M Y" }}</a> · {{ j.n }}/{{ j.kuota }}</div>{% empty %}<p class="sub">Belum ada. {% if peran == "admin" %}<a href="{% url 'jadwal_buat' %}">Buat jadwal</a>{% endif %}</p>{% endfor %}
+</div>
+{% endblock %}

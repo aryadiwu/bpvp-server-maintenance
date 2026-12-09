@@ -1,0 +1,239 @@
+{
+ "skema": "Mengerjakan Pembahanan (Rough Mill)",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/5. Mengerjakan Pembahanan",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Mengerjakan Pembahanan (Rough Mill)",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.310010.001.01",
+    "judul": "Mengoperasikan Mesin Pemotongan (Sawing) Komponen",
+    "standar": "SKKNI Nomor 399 Tahun 2014"
+   },
+   {
+    "kode": "C.310010.002.01",
+    "judul": "Mengoperasikan Mesin Pembelahan (Splitting) Komponen",
+    "standar": "SKKNI Nomor 399 Tahun 2014"
+   },
+   {
+    "kode": "C.310010.003.01",
+    "judul": "Mengoperasikan Mesin Pengetaman (Raeping) Komponen",
+    "standar": "SKKNI Nomor 399 Tahun 2014"
+   },
+   {
+    "kode": "C.310010.004.01",
+    "judul": "Melaminasi Komponen",
+    "standar": "SKKNI Nomor 399 Tahun 2014"
+   }
+  ],
+  "dasar": [
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi Mengerjakan Pembahanan (Rough Mill) atau surat keterangan lulus pelatihan berbasis kompetensi Mengerjakan Pembahanan (Rough Mill) yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP, atau",
+   "Telah memiliki sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-Skilling pelatihan berbasis kompetensi Mengerjakan Pembahanan (Rough Mill) yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP,"
+  ],
+  "administratif": [
+   "Foto Copy KTP",
+   "Pasfoto 3x4 latar belakang merah (2 lembar)"
+  ]
+ },
+ "apl02": {
+  "judul": "Mengerjakan Pembahanan (Rough Mill)",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "C.310010.001.01",
+    "judul": "Mengoperasikan Mesin Pemotongan (Sawing) Komponen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan mengoperasikan mesin pemotongan (sawing)",
+      "kuk": [
+       "Rambu-rambu keselamatan dan kesehatan kerja (K3) diterapkan sesuai peraturan/regulasi/instruksi kerja agar kecelakaan kerja dapat dihindari",
+       "Perlengkapan pribadi untuk keperluan perlindungan kerja digunakan dengan benar sesuai fungsinya",
+       "Peralatan dan perlengkapan yang diperlukan sesuai dengan jenis pekerjaan dipilih dan diperiksa aman dan siap dipakai",
+       "Acuan spesifikasi pekerjaan disiapkan agar hasil pekerjaan sesuai dengan kualitas yang ditetapkan/pesanan pelanggan",
+       "Jenis bahan dan jumlah komponen disiapkan sesuai acuan spesifikasi pekerjaan"
+      ]
+     },
+     {
+      "judul": "Menyetel (set up) mesin pemotongan (sawing)",
+      "kuk": [
+       "Peralatan pengaman, termasuk emergency stop, gauges, guards dan alat kontrol lainnya diperiksa agar dalam kondisi siap pakai",
+       "Perlengkapan gergaji potong dan alat bantu lainnya dipasang sesuai spesifikasi gambar kerja/instruksi kerja/manual book (buku petunjuk) mesin",
+       "Mesin potong diujicoba agar memenuhi ketepatan dan kualitas dari hasil kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan mesin pemotongan (sawing)",
+      "kuk": [
+       "Mesin potong dijalankan (start up) sesuai dengan instruksi kerja/manual book (buku petunjuk) mesin",
+       "Bahan komponen diletakkan pada posisi sesuai spesifikasi gambar kerja/instruksi kerja/persyaratan gergaji potong agar aman pengoperasiannya",
+       "Bahan komponen dipotong sesuai jumlah yang dibutuhkan",
+       "Komponen yang tidak memenuhi spesifikasi kualitas disortir untuk diperbaiki atau direject (diapkir) sesuai instruksi kerja",
+       "Komponen hasil pemotongan diperiksa secara berkala untuk memastikan ketepatan ukuran",
+       "Hasil kerja disusun pada tempat yang ditentukan",
+       "Hasil kerja dihitung sesuai jumlah yang dibutuhkan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan pekerjaan mengoperasikan mesin pemotongan (sawing)",
+      "kuk": [
+       "Mesin potong dimatikan (off) sesuai dengan instruksi kerja/ manual book mesin",
+       "Hasil kerja dicatat dan dilaporkan ke atasan/bagian selanjutnya yang bertanggung jawab sesuai instruksi kerja",
+       "Masalah yang terkait dengan proses pemotongan diidentifikasi dan dilaporkan keatasan/bagian yang bertanggung jawab",
+       "Bahan-bahan yang tidak digunakan dibuang dengan cara dan pada tempat yang ditentukan",
+       "Bahan yang masih dapat digunakan disimpan pada tempat yang telah ditentukan",
+       "Mesin, peralatan dan perlengkapan dibersihkan sesuai dengan instruksi kerja",
+       "Mesin, peralatan dan perlengkapan disimpan pada tempatnya sesuai dengan instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.310010.002.01",
+    "judul": "Mengoperasikan Mesin Pembelahan (Splitting) Komponen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan mengoperasikan mesin pembelahan (splitting)",
+      "kuk": [
+       "Rambu-rambu keselamatan dan kesehatan kerja (K3) diterapkan sesuai peraturan/regulasi/instruksi kerja agar kecelakaan kerja dapat dihindari",
+       "Perlengkapan pribadi untuk keperluan perlindungan kerja digunakan dengan benar sesuai fungsinya",
+       "Peralatan dan perlengkapan yang diperlukan sesuai dengan jenis pekerjaan dipilih dan diperiksa aman dan siap dipakai",
+       "Acuan spesifikasi pekerjaan disiapkan agar hasil pekerjaan sesuai dengan kualitas yang ditetapkan/pesanan pelanggan",
+       "Jenis bahan dan jumlah komponen disiapkan sesuai acuan spesifikasi pekerjaan"
+      ]
+     },
+     {
+      "judul": "Menyetel (set up) mesin pembelahan (splitting)",
+      "kuk": [
+       "Peralatan pengaman, termasuk emergency stop, gauges, guards dan alat kontrol lainnya diperiksa agar dalam kondisi siap pakai",
+       "Perlengkapan gergaji belah dan alat bantu lainnya dipasang sesuai spesifikasi gambar kerja/instruksi kerja/manual book (buku petunjuk) mesin",
+       "Mesin belah diujicoba agar memenuhi ketepatan dan kualitas dari hasil kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan mesin pembelahan (splitting)",
+      "kuk": [
+       "Mesin belah dijalankan (start up) sesuai dengan instruksi kerja/manual book (buku petunjuk) mesin",
+       "Bahan komponen diletakkan pada posisi sesuai spesifikasi gambar kerja/instruksi kerja/persyaratan gergaji belah agar aman pengoperasiannya",
+       "Bahan komponen dibelah sesuai jumlah yang dibutuhkan",
+       "Komponen yang tidak memenuhi spesifikasi kualitas disortir untuk diperbaiki atau direject (diapkir) sesuai instruksi kerja",
+       "Komponen hasil pembelahan diperiksa secara berkala untuk memastikan ketepatan ukuran",
+       "Hasil kerja disusun pada tempat yang ditentukan",
+       "Hasil kerja dihitung sesuai jumlah yang dibutuhkan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan pekerjaan mengoperasikan mesin pembelahan (splitting)",
+      "kuk": [
+       "Mesin belah dimatikan (off) sesuai dengan instruksi kerja/manual book mesin",
+       "Hasil kerja dicatat dan dilaporkan ke atasan/bagian selanjutnya yang bertanggung jawab sesuai instruksi kerja",
+       "Masalah yang terkait dengan proses pembelahan diidentifikasi dan dilaporkan keatasan/bagian yang bertanggung jawab",
+       "Bahan-bahan yang tidak digunakan dibuang dengan cara dan pada tempat yang ditentukan",
+       "Bahan yang masih dapat digunakan disimpan pada tempat yang telah ditentukan",
+       "Mesin, peralatan dan perlengkapan dibersihkan sesuai dengan instruksi kerja",
+       "Mesin, peralatan dan perlengkapan disimpan pada tempatnya sesuai dengan instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.310010.003.01",
+    "judul": "Mengoperasikan Mesin Pengetaman (Planer) Komponen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan mengoperasikan mesin pengetaman (reaping)",
+      "kuk": [
+       "Rambu-rambu keselamatan dan kesehatan kerja (K3) diterapkan sesuai peraturan/regulasi/instruksi kerja agar kecelakaan kerja dapat dihindari",
+       "Perlengkapan pribadi untuk keperluan perlindungan kerja digunakan dengan benar sesuai fungsinya",
+       "Peralatan dan perlengkapan yang diperlukan sesuai dengan jenis pekerjaan dipilih dan diperiksa aman dan siap dipakai",
+       "Acuan spesifikasi pekerjaan disiapkan agar hasil pekerjaan sesuai dengan kualitas yang ditetapkan/pesanan pelanggan",
+       "Jenis bahan dan jumlah komponen disiapkan sesuai acuan spesifikasi pekerjaan"
+      ]
+     },
+     {
+      "judul": "Menyetel (set up) mesin pengetaman (reaping) komponen",
+      "kuk": [
+       "Peralatan pengaman, termasuk emergency stop, gauges, guards dan alat kontrol lainnya diperiksa agar dalam kondisi siap pakai",
+       "Perlengkapan pisau ketam dan alat bantu lainnya dipasang sesuai spesifikasi gambar kerja/instruksi kerja/manual book (buku petunjuk) mesin",
+       "Mesin ketam diujicoba agar memenuhi ketepatan dan kualitas dari hasil kerja"
+      ]
+     },
+     {
+      "judul": "Mengoperasikan mesin pengetaman (reaping)",
+      "kuk": [
+       "Mesin ketam dijalankan (start up) sesuai dengan instruksi kerja/manual book (buku petunjuk) mesin",
+       "Bahan komponen diletakkan pada posisi sesuai spesifikasi gambar kerja/instruksi kerja/persyaratan pisau ketam agar aman pengoperasiannya",
+       "Bahan komponen diketam sesuai jumlah yang dibutuhkan",
+       "Komponen yang tidak memenuhi spesifikasi kualitas disortir untuk diperbaiki atau direject (diapkir) sesuai instruksi kerja",
+       "Komponen hasil pengetaman diperiksa secara berkala untuk memastikan ketepatan ukuran",
+       "Hasil kerja disusun pada tempat yang ditentukan",
+       "Hasil kerja dihitung sesuai jumlah yang dibutuhkan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan pekerjaan mengoperasikan mesin pengetaman (reaping)",
+      "kuk": [
+       "Mesin ketam dimatikan (off) sesuai dengan instruksi kerja/manual book mesin",
+       "Hasil kerja dicatat dan dilaporkan ke atasan/bagian selanjutnya yang bertanggung jawab sesuai instruksi kerja",
+       "Masalah yang terkait dengan proses pengetaman diidentifikasi dan dilaporkan keatasan/bagian yang bertanggung jawab",
+       "Bahan-bahan yang tidak digunakan dibuang dengan cara dan pada tempat yang ditentukan",
+       "Bahan yang masih dapat digunakan disimpan pada tempat yang telah ditentukan",
+       "Mesin, peralatan dan perlengkapan dibersihkan sesuai dengan instruksi kerja",
+       "Mesin, peralatan dan perlengkapan disimpan pada tempatnya sesuai dengan instruksi kerja"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "C.310010.004.01",
+    "judul": "Melaminasi Komponen",
+    "elemen": [
+     {
+      "judul": "Menyiapkan pekerjaan",
+      "kuk": [
+       "Rambu-rambu keselamatan dan kesehatan kerja (K3) diterapkan sesuai peraturan/regulasi/instruksi kerja agar kecelakaan kerja dapat dihindari",
+       "Perlengkapan pribadi untuk keperluan perlindungan kerja digunakan dengan benar sesuai fungsinya",
+       "Peralatan dan perlengkapan yang diperlukan sesuai dengan jenis pekerjaan dipilih dan diperiksa aman dan siap dipakai",
+       "Acuan spesifikasi pekerjaan disiapkan agar hasil pekerjaan sesuai dengan kualitas yang ditetapkan/pesanan pelanggan",
+       "Jenis bahan dan jumlah komponen disiapkan sesuai acuan spesifikasi pekerjaan",
+       "Lem laminasi disiapkan berdasarkan persyaratan dan kebutuhan"
+      ]
+     },
+     {
+      "judul": "Menyiapkan komponen laminasi",
+      "kuk": [
+       "Komponen laminasi diseleksi sesuai spesifikasi gambar kerja/instruksi kerja",
+       "Metode laminasi dipilih sesuai dengan spesifikasi bahan komponen dan tujuan penggunaannya",
+       "Komponen laminasi disusun sesuai spesifikasi bahan komponen dan tujuan penggunaannya"
+      ]
+     },
+     {
+      "judul": "Mengerjakan laminasi komponen",
+      "kuk": [
+       "Mesin laminasi disetel (set up) sesuai spesifikasi gambar kerja/instruksi kerja/manual book (buku petunjuk) mesin",
+       "Komponen diolesi bahan perekat dengan cara dan jumlah yang ditentukan sesuai instruksi kerja/manual pabrik pembuat",
+       "Komponen dilaminasi sesuai spesifikasi gambar kerja/instruksi kerja dengan jumlah yang dibutuhkan",
+       "Komponen yang tidak memenuhi spesifikasi kualitas disortir untuk diperbaiki atau direject (diapkir) sesuai instruksi kerja",
+       "Komponen hasil laminasi diperiksa secara berkala untuk memastikan ketepatan ukuran",
+       "Hasil kerja disusun pada tempat yang ditentukan",
+       "Hasil kerja dihitung sesuai jumlah yang dibutuhkan"
+      ]
+     },
+     {
+      "judul": "Menyelesaikan pekerjaan melaminasi komponen",
+      "kuk": [
+       "Mesin laminasi dimatikan (off) sesuai dengan instruksi kerja/ manual book (buku petunjuk) mesin",
+       "Hasil kerja dicatat dan dilaporkan ke atasan/bagian selanjutnya yang bertanggung jawab sesuai instruksi kerja",
+       "Masalah yang terkait dengan proses laminasi diidentifikasi dan dilaporkan keatasan/bagian yang bertanggung jawab",
+       "Bahan-bahan yang tidak digunakan dibuang dengan cara dan pada tempat yang ditentukan",
+       "Bahan yang masih dapat digunakan disimpan pada tempat yang telah ditentukan",
+       "Mesin, peralatan dan perlengkapan dibersihkan sesuai dengan instruksi kerja",
+       "Mesin, peralatan dan perlengkapan disimpan pada tempatnya sesuai dengan instruksi kerja"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

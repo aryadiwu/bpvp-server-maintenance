@@ -1,0 +1,267 @@
+{
+ "skema": "Penerapan Bahasa Inggris Untuk Housekeeping Attendant",
+ "sumber": "Google Drive MUK INGGRIS HK.rar",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Penerapan Bahasa Inggris untuk Housekeeping Attendant",
+  "nomor": "05/SKM-BPVP/IX/2025",
+  "units": [
+   {
+    "kode": "BHS.IK01.001.012",
+    "judul": "Melakukan Percakapan Awal Dengan Tamu",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK01.002.01",
+    "judul": "Menerima Pengarahan Lisan Dan Tertulis",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK01.003.01",
+    "judul": "Memberikan Petunjuk Tentang Lokasi",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK01.004.01",
+    "judul": "Berkomunikasi Melalui Telepon",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK02.001.01",
+    "judul": "Menjelaskan Fasilitas Dan Pelayanan Hotel",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK02.002.01",
+    "judul": "Menjelaskan Fasilitas Kamar",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK02.003.01",
+    "judul": "Memberikan Penjelasan Sederhana Tentang Objek Wisata",
+    "standar": "SKKNI"
+   },
+   {
+    "kode": "BHS.IK02.006.01",
+    "judul": "Menangani Keluhan Sederhana Tentang Tata Graha",
+    "standar": "SKKNI"
+   }
+  ],
+  "dasar": [
+   "Copy sertifikat pelatihan berbasis kompetensi Pelayanan Pelanggan atau surat keterangan lulus pelatihan berbasis kompetensi Pelayanan Pelanggan yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP",
+   "Copy sertifikat pelatihan berbasis kompetensi atau surat keterangan lulus Upskilling / Re-skilling pelatihan berbasis kompetensi Pelayanan Pelanggan yang dikeluarkan oleh BPVP atau BLK/LPK binaan BPVP"
+  ],
+  "administratif": [
+   "Copy KTP",
+   "Pas foto terbaru 3x4 background merah sebanyak 2 lembar"
+  ]
+ },
+ "apl02": {
+  "judul": "Penerapan Bahasa Inggris untuk Housekeeping Attendant",
+  "nomor": "05/SKM-BPVP/IX/2025",
+  "units": [
+   {
+    "kode": "BHS.IK01.001.012",
+    "judul": "Melakukan Percakapan Awal dengan Tamu",
+    "elemen": [
+     {
+      "judul": "Memberikan salam",
+      "kuk": [
+       "Ungkapan salam diucapkan dengan jelas dan benar",
+       "Ungkapan salam dibedakan sesuai dengan kaidah penggunaannya",
+       "Ungkapan salam digunakan sesuai dengan konteks"
+      ]
+     },
+     {
+      "judul": "Menggunakan ungkapan basa basi (small talk)",
+      "kuk": [
+       "Ungkapan basa basi diucapkan dengan jelas dan benar",
+       "Ungkapan basa basi dibedakan sesuai dengan kaidah penggunaannya",
+       "Ungkapan basa basi digunakan sesuai dengan konteks"
+      ]
+     },
+     {
+      "judul": "Memulai topik percakapan",
+      "kuk": [
+       "Percakapan dimulai dengan jelas dan benar",
+       "Kosa kata sesuai topik percakapan digunakan dengan jelas dan benar",
+       "Ungkapan teknik klarifikasi dan umpan balik digunakan dengan tepat"
+      ]
+     },
+     {
+      "judul": "Mengakhiri percakapan",
+      "kuk": [
+       "Percakapan diakhiri dengan sopan",
+       "Salam penutup disampaikan dengan benar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK01.002.01",
+    "judul": "Menerima Pengarahan Lisan Dan Tertulis",
+    "elemen": [
+     {
+      "judul": "Menyimak pengarahan lisan",
+      "kuk": [
+       "Ungkapan pengarahan disimak dengan baik",
+       "Kalimat pengarahan dibedakan secara benar",
+       "Kalimat pengarahan diparafrase dengan benar sesuai dengan tujuan pengarahan"
+      ]
+     },
+     {
+      "judul": "Membaca pengarahan tertulis",
+      "kuk": [
+       "Tujuan pengarahan tertulis diidentifikasi dengan tepat",
+       "Isi pengarahan tertulis didemonstrasikan dengan benar"
+      ]
+     },
+     {
+      "judul": "Memberikan umpan balik terhadap pengarahan",
+      "kuk": [
+       "Ungkapan klarifikasi disampaikan",
+       "Usulan yang relevan dengan tujuan pengarahan diajukan kepada pengarah"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK01.003.01",
+    "judul": "Memberikan Petunjuk Tentang Lokasi",
+    "elemen": [
+     {
+      "judul": "Menyimak pertanyaan tentang lokasi",
+      "kuk": [
+       "Pertanyaan tentang lokasi disimak",
+       "Pertanyaan tentang lokasi diidentifikasi secara tepat"
+      ]
+     },
+     {
+      "judul": "Memberikan informasi tentang petunjuk lokasi",
+      "kuk": [
+       "Ungkapan petunjuk tentang lokasi dipilih dengan tepat",
+       "Kata kunci untuk memberikan petunjuk tentang lokasi digunakan dengan tepat",
+       "Petunjuk tentang lokasi tertentu diberikan dengan jelas dan benar",
+       "Konfirmasi petunjuk tentang lokasi diberikan dengan benar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK01.004.01",
+    "judul": "Berkomunikasi Melalui Telepon",
+    "elemen": [
+     {
+      "judul": "Membuka pembicaraan melalui telepon",
+      "kuk": [
+       "Salam dan nama departemen disampaikan kemudian bantuan ditawarkan dengan benar",
+       "Nomor kamar ditanyakan dan dicatat dengan benar"
+      ]
+     },
+     {
+      "judul": "Melanjutkan pembicaraan melalui telepon",
+      "kuk": [
+       "Pesan penelepon dicatat dengan benar",
+       "Kosa kata dan istilah tentang tata graha dalam bertelepon digunakan dengan tepat",
+       "Pesan dari penelepon dikonfirmasikan kembali"
+      ]
+     },
+     {
+      "judul": "Menutup pembicaraan melalui telepon",
+      "kuk": [
+       "Bantuan lebih lanjut ditawarkan",
+       "Ungkapan penutup disampaikan dengan benar"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK02.001.01",
+    "judul": "Menjelaskan Fasilitas Dan Pelayanan Hotel",
+    "elemen": [
+     {
+      "judul": "Memberikan gambaran sederhana tentang fasilitas dan pelayanan hotel",
+      "kuk": [
+       "Kosakata, ungkapan, dan bahasa tubuh mengenai fasilitas hotel secara sederhana digunakan dengan tepat",
+       "Informasi mengenai pelayanan hotel dijelaskan dengan tepat"
+      ]
+     },
+     {
+      "judul": "Memberikan informasi sederhana mengenai fasilitas dan pelayanan hotel",
+      "kuk": [
+       "Kosa kata, ungkapan, dan bahasa tubuh mengenai fasilitas hotel secara sederhana digunakan dengan tepat",
+       "Informasi mengenai pelayanan hotel dijelaskan dengan tepat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK02.002.01",
+    "judul": "Menjelaskan Fasilitas Kamar",
+    "elemen": [
+     {
+      "judul": "Memberikan gambaran tentang fasilitas kamar",
+      "kuk": [
+       "Kosa kata, ungkapan, dan bahasa tubuh untuk menjelaskan fasilitas kamar digunakan dengan tepat",
+       "Fasilitas kamar dijelaskan dengan tepat"
+      ]
+     },
+     {
+      "judul": "Memberikan informasi mengenai fasilitas kamar",
+      "kuk": [
+       "Kosa kata dan ungkapan sederhana digunakan dengan benar",
+       "Cara penggunaan fasilitas kamar dijelaskan",
+       "Kalimat digunakan secara tepat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK02.003.01",
+    "judul": "Memberikan Penjelasan Sederhana Tentang Objek Wisata",
+    "elemen": [
+     {
+      "judul": "Menyebutkan objek dan daya tarik wisata",
+      "kuk": [
+       "Kosa kata dan ungkapan untuk menyebutkan objek dan daya tarik wisata dipilih dengan benar",
+       "Istilah, ungkapan, dan bahasa tubuh yang digunakan dalam menyebutkan objek dan daya tarik wisata digunakan dengan tepat"
+      ]
+     },
+     {
+      "judul": "Memberikan informasi sederhana tentang objek dan daya tarik wisata",
+      "kuk": [
+       "Informasi tentang objek dan daya tarik wisata diberikan dengan jelas",
+       "Pengarahan sederhana tentang obyek dan daya tarik wisata disebutkan dengan tepat",
+       "Kalimat yang digunakan dalam memberikan informasi disampaikan secara tepat"
+      ]
+     }
+    ]
+   },
+   {
+    "kode": "BHS.IK02.006.01",
+    "judul": "Menangani Keluhan Sederhana Tentang Tata Graha",
+    "elemen": [
+     {
+      "judul": "Mengidentifikasi keluhan tamu",
+      "kuk": [
+       "Tamu yang mempunyai keluhan disapa dengan sopan",
+       "Keluhan tamu didengarkan dengan seksama",
+       "Kosa kata dan ungkapan yang digunakan dipilih dengan tepat",
+       "Keluhan tamu di catat dengan benar"
+      ]
+     },
+     {
+      "judul": "Menawarkan tindakan yang tepat untuk memecahkan masalah",
+      "kuk": [
+       "Tamu yang menyampaikan keluhan dibuat tenang",
+       "Penyebab timbulnya keluhan dijelaskan dengan tepat",
+       "Solusi ditawarkan dengan baik",
+       "Kosakata dan ungkapan yang digunakan dipilih dengan tepat"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

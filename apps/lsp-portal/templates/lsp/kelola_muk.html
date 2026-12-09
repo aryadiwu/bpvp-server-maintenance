@@ -1,0 +1,29 @@
+{% extends "base.html" %}{% block title %}MUK{% endblock %}{% block content %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+ <h4 class="m-0">Data MUK &amp; Skema Sertifikasi (FR.APL.01 &amp; FR.APL.02)</h4>
+ {% if peran == "admin" %}<a class="btn btn-sm btn-lsp" href="{% url 'skema_buat' %}">+ Tambah Skema</a>{% endif %}
+</div>
+<p class="sub">Unggah berkas Word (.docx) FR.APL.01 dan/atau FR.APL.02 dari MUK skema. Portal membaca nomor skema, standar unit, bukti persyaratan,
+ serta <b>elemen & kriteria unjuk kerja</b>. Daftar unit tetap mengikuti SK BNSP; elemen ditautkan lewat kode unit.</p>
+{% if laporan %}<div class="alert alert-light border"><b>Hasil impor {{ laporan.skema }}:</b>
+ {{ laporan.elemen }} elemen, {{ laporan.kuk }} KUK, {{ laporan.dasar }} persyaratan dasar, {{ laporan.administratif }} administratif.
+ {% if laporan.tidak_ada_di_portal %}<div class="text-danger small">Unit di MUK yang tidak ada di skema portal (tidak dimuat): {{ laporan.tidak_ada_di_portal|join:"; " }}</div>{% endif %}
+ {% if laporan.tanpa_elemen %}<div class="text-warning-emphasis small">Unit portal tanpa elemen: {{ laporan.tanpa_elemen|join:", " }}</div>{% endif %}
+ {% for w in laporan.peringatan %}<div class="small sub">{{ w }}</div>{% endfor %}
+ <a class="small" href="{% url 'lihat_muk' laporan.skema.pk %}">Periksa hasil</a></div>{% endif %}
+<div class="card p-3 mb-3"><form method="post" enctype="multipart/form-data" class="row g-2 align-items-end">{% csrf_token %}
+ <div class="col-md-4"><label class="form-label fw-semibold small">Skema</label><select name="skema" class="form-select" required>{% for s in skema %}<option value="{{ s.pk }}">{{ s.nama }}</option>{% endfor %}</select></div>
+ <div class="col-md-3"><label class="form-label fw-semibold small">FR.APL.01 (.docx)</label><input type="file" name="apl01" accept=".docx" class="form-control"></div>
+ <div class="col-md-3"><label class="form-label fw-semibold small">FR.APL.02 (.docx)</label><input type="file" name="apl02" accept=".docx" class="form-control"></div>
+ <div class="col-md-2"><button class="btn btn-lsp w-100">Impor</button></div></form></div>
+<div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle"><tr><th>Skema</th><th>Nomor</th><th class="text-end">Unit</th><th class="text-end">Elemen</th><th class="text-end">Persyaratan</th><th>Sumber</th><th class="text-end">Aksi</th></tr>
+{% for s in skema %}<tr><td>{{ s.nama }}{% if not s.aktif %} <span class="badge bg-secondary">Nonaktif</span>{% endif %}</td><td class="small">{{ s.nomor|default:"—" }}</td><td class="text-end">{{ s.n_unit }}</td>
+ <td class="text-end">{% if s.n_el %}{{ s.n_el }}{% else %}<span class="text-danger">0</span>{% endif %}</td><td class="text-end">{{ s.n_syarat }}</td>
+ <td class="small">{% if s.muk_perlu_diperiksa %}<span class="badge bg-warning text-dark">perlu diperiksa</span> {% endif %}{{ s.muk_sumber|truncatechars:60 }}</td>
+ <td class="text-end text-nowrap">
+  <a class="small" href="{% url 'lihat_muk' s.pk %}">Lihat</a>
+  {% if peran == "admin" %} · <a class="small" href="{% url 'skema_ubah' s.pk %}">Ubah</a>
+  <form method="post" action="{% url 'skema_hapus' s.pk %}" class="d-inline ms-1" onsubmit="return confirm('Hapus skema {{ s.nama|escapejs }}?')">{% csrf_token %}<button class="btn btn-link btn-sm text-danger p-0 align-baseline">Hapus</button></form>{% endif %}
+ </td></tr>{% endfor %}</table></div>
+<p class="sub small mb-0">Skema dengan elemen 0: APL-02 asesi masih per unit. "Perlu diperiksa" = elemen/KUK diketik ulang dari PDF/scan — mohon dicocokkan dengan MUK asli.</p></div>
+{% endblock %}

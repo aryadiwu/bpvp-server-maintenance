@@ -1,0 +1,49 @@
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+ <div>
+  <h4 class="mb-1">{{ p.asesi.nama_lengkap }}</h4>
+  <p class="sub mb-0">{{ p.jadwal.skema }} · {{ p.jadwal.mulai|date:"d F Y" }} · {{ p.get_tujuan_display }}{% if p.asal_pelatihan %} · {{ p.asal_pelatihan }}{% endif %}</p>
+ </div>
+ <div class="text-end">
+  <span class="badge bg-secondary fs-6">{{ p.get_status_display }}</span><br>
+  <div class="mt-2 d-flex justify-content-end gap-1 flex-wrap">
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'apl01' p.pk %}">Cetak FR.APL.01</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'apl02' p.pk %}">Cetak FR.APL.02</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'ak01' p.pk %}">Cetak FR.AK.01</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'ak02' p.pk %}">Cetak FR.AK.02</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'ak03' p.pk %}">Cetak FR.AK.03</a>
+   <a class="btn btn-sm btn-outline-secondary" target="_blank" href="{% url 'cetak' 'kartu' p.pk %}">Kartu UJK</a>
+   {% if peran_halaman == "admin" %}
+    <a class="btn btn-sm btn-outline-primary" href="{% url 'admin_asesi_ubah' p.asesi.pk %}?p={{ p.pk }}">Ubah Asesi</a>
+    <a class="btn btn-sm btn-outline-primary" href="{% url 'pendaftaran_ubah' p.pk %}">Ubah Pendaftaran</a>
+    <form method="post" action="{% url 'pendaftaran_hapus' p.pk %}" class="d-inline" onsubmit="return confirm('Yakin hapus pendaftaran {{ p.asesi.nama_lengkap|escapejs }}? Data asesmen terkait ikut terhapus dan token kembali tersedia.')">{% csrf_token %}<button class="btn btn-sm btn-outline-danger">Hapus</button></form>
+   {% endif %}
+  </div>
+ </div>
+</div>
+
+<div class="card p-2 mb-4">
+ <div class="nav nav-pills nav-fill gap-2">
+  <a class="nav-link d-flex justify-content-between align-items-center {% if tahap == 'apl01' %}active{% else %}text-dark bg-light{% endif %}" href="{% url 'pendaftaran_apl01' p.pk %}">
+   <span><b>1. FR.APL.01</b> <small class="d-block {% if tahap != 'apl01' %}text-muted{% endif %}">Verifikasi Admin LSP</small></span>
+   {% if p.rekomendasi_lsp == "diterima" %}<span class="badge bg-success">Diterima</span>
+   {% elif p.rekomendasi_lsp == "tidak_diterima" %}<span class="badge bg-danger">Tidak diterima</span>
+   {% else %}<span class="badge bg-warning text-dark">Menunggu</span>{% endif %}
+  </a>
+  <a class="nav-link d-flex justify-content-between align-items-center {% if tahap == 'apl02' %}active{% else %}text-dark bg-light{% endif %}" href="{% url 'pendaftaran_apl02' p.pk %}">
+   <span><b>2. FR.APL.02</b> <small class="d-block {% if tahap != 'apl02' %}text-muted{% endif %}">Verifikasi Asesor</small></span>
+   {% if p.rekomendasi_apl02 == "lanjut" %}<span class="badge bg-success">Lanjut</span>
+   {% elif p.rekomendasi_apl02 == "belum" %}<span class="badge bg-danger">Belum lanjut</span>
+   {% else %}<span class="badge bg-secondary">Menunggu</span>{% endif %}
+  </a>
+  <a class="nav-link d-flex justify-content-between align-items-center {% if tahap == 'ak01' %}active{% else %}text-dark bg-light{% endif %}" href="{% url 'pendaftaran_ak01' p.pk %}">
+   <span><b>3. FR.AK.01</b> <small class="d-block {% if tahap != 'ak01' %}text-muted{% endif %}">Persetujuan Asesor &amp; Asesi</small></span>
+   {% if p.ak01_asesor_setuju and p.ak01_asesi_setuju %}<span class="badge bg-success">Lengkap 2 pihak</span>
+   {% elif p.ak01_asesor_setuju or p.ak01_asesi_setuju %}<span class="badge bg-info text-dark">1 pihak</span>
+   {% else %}<span class="badge bg-secondary">Menunggu</span>{% endif %}
+  </a>
+  <a class="nav-link d-flex justify-content-between align-items-center {% if tahap == 'ak03' %}active{% else %}text-dark bg-light{% endif %}" href="{% url 'pendaftaran_ak03' p.pk %}">
+   <span><b>4. FR.AK.03</b> <small class="d-block {% if tahap != 'ak03' %}text-muted{% endif %}">Umpan Balik Asesi</small></span>
+   {% if p.ak03_diisi %}<span class="badge bg-success">Diisi</span>{% else %}<span class="badge bg-secondary">Belum</span>{% endif %}
+  </a>
+ </div>
+</div>

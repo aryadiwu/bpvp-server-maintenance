@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block title %}Profil Asesi{% endblock %}{% block content %}
+<div class="card p-4"><h4>Profil Asesi</h4>
+<p class="sub">Isian ini menjadi <b>FR.APL.01 Bagian 1 — Rincian Data Pemohon Sertifikasi</b>. Data sesuai KTP; hanya dapat dilihat petugas LSP dan asesor yang ditugaskan.</p>
+<form method="post">{% csrf_token %}
+ <h6 class="mt-2">a. Data Pribadi</h6><div class="row g-3">
+ {% for f in form.pribadi %}<div class="{% if f.name == 'alamat' %}col-12{% else %}col-md-6{% endif %}"><label class="form-label fw-semibold" for="{{ f.id_for_label }}">{{ f.label }}{% if f.field.required %} *{% endif %}</label>{{ f }}
+  {% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endfor %}</div>
+ <h6 class="mt-4">b. Data Pekerjaan Sekarang <span class="sub fw-normal">(kosongkan bila belum bekerja)</span></h6><div class="row g-3">
+ {% for f in form.pekerjaan %}<div class="col-md-6"><label class="form-label fw-semibold" for="{{ f.id_for_label }}">{{ f.label }}</label>{{ f }}
+  {% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>{% endfor %}</div>
+ <div class="form-check mt-4">{{ form.setuju }} <label class="form-check-label" for="{{ form.setuju.id_for_label }}">{{ form.setuju.label }}</label>
+  {% for e in form.setuju.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>
+ <button class="btn btn-lsp mt-3">Simpan</button>
+</form></div>
+{% endblock %}

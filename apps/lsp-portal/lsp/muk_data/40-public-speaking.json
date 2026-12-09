@@ -1,0 +1,77 @@
+{
+ "skema": "Public Speaking",
+ "sumber": "Google Drive 2026/PENGAJUAN PRL 2026/14.MUK PRL DAN PENYESUAIAN/22. Public Speaking",
+ "perlu_diperiksa": false,
+ "catatan_unit_tanpa_elemen": [],
+ "apl01": {
+  "judul": "Public Speaking",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70HMS00.028.3",
+    "judul": "Melaksanakan Special Event",
+    "standar": "SKKNI No 32 Tahun 2022"
+   }
+  ],
+  "dasar": [
+   "Fotocopy sertifikat pelatihan atau Surat Keterangan Lulus Pelatihan berbasis kompetensi Public speaking yang dikeluarkan oleh BPVP Belitung/BLK Binaannya, atau",
+   "Fotocopy sertifikat pelatihan atau Surat Keterangan Lulus pelatihan berbasis kompetensi Upskilling/Re- skilling bidang pelatihan Public speaking yang diterbitkan oleh BPVP Belitung /BLK Binaannya"
+  ],
+  "administratif": [
+   "Fotocopy KTP atau KK",
+   "Pas foto 3 X 4 = 3 lbr. ( latar belakang merah )"
+  ]
+ },
+ "apl02": {
+  "judul": "Public Speaking",
+  "nomor": "",
+  "units": [
+   {
+    "kode": "M.70HMS00.028.3",
+    "judul": "Melaksanakan Special Event",
+    "elemen": [
+     {
+      "judul": "Menyiapkan special event",
+      "kuk": [
+       "Bentuk kegiatan, tempat, waktu, dan lini waktu (timeline) pelaksanaan special event ditentukan sesuai tujuan komunikasi",
+       "Narasumber dan/atau pengisi acara ditentukan sesuai tujuan komunikasi",
+       "Check-list atau daftar kebutuhan kegiatan disusun sesuai bentuk kegiatan special event",
+       "Anggaran kegiatan special event ditentukan sesuai bentuk kegiatan"
+      ]
+     },
+     {
+      "judul": "Mengimplementasikan special event",
+      "kuk": [
+       "Gladi kotor dan gladi bersih pelaksanaan special event diimplementasikan sesuai jadwal dan lini waktu",
+       "Kegiatan special event diimplementasikan sesuai rencana"
+      ]
+     },
+     {
+      "judul": "Melaksanakan prosedur protokoler",
+      "kuk": [
+       "Tamu undangan penting (very important person) diidentifikasi menurut kedudukan dan jenjang jabatanya",
+       "Tempat tamu undangan penting (very important person) disiapkan sesuai aturan protokol yang berlaku",
+       "Koordinasi dengan tim pendahulu (advance team) dari tamu undangan penting dilaksanaan sesuai prosedur",
+       "Petugas pendamping tamu undangan penting ditetapkan sesuai aturan protokol yang berlaku",
+       "Prosedur protokoler dilaksanakan sesuai aturan"
+      ]
+     },
+     {
+      "judul": "Melaksanakan public speaking",
+      "kuk": [
+       "Pesan yang akan disampaikan kepada publik disiapkan sesuai dengan tujuan special event",
+       "Public speaking dilaksanakan sesuai tujuan special event dan peran masing masing"
+      ]
+     },
+     {
+      "judul": "Mendokumentasikan special event",
+      "kuk": [
+       "Special event didokumentasikan dalam bentuk hard copy dan soft copy (digital) sesuai kebutuhan",
+       "Dokumentasi special event disimpan secara sistematis dalam bentuk konvensional filling dan/atau e-filling sesuai ketentuan organisasi/institusi"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

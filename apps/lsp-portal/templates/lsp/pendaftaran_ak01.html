@@ -1,0 +1,104 @@
+{% extends "base.html" %}{% block content %}
+{% include "lsp/_pendaftaran_nav.html" %}
+<div class="row g-4">
+<div class="col-lg-5">
+ <div class="card p-3 mb-3">
+  <h6>FR.AK.01 · Persetujuan Asesmen dan Kerahasiaan</h6>
+  <p class="small sub mb-2">Persetujuan asesmen ini untuk menjamin bahwa Asesi telah diberi arahan secara rinci tentang perencanaan dan proses asesmen.</p>
+  <table class="table table-sm small mb-0">
+   <tr><td style="width:38%">Skema Sertifikasi</td><td><b>{{ p.jadwal.skema.nama }}</b> ({{ p.jadwal.skema.jenis }}){% if p.jadwal.skema.nomor %}<br><small>{{ p.jadwal.skema.nomor }}</small>{% endif %}</td></tr>
+   <tr><td>Jenis TUK</td><td>{% if tuk_tampil %}{{ tuk_tampil.get_jenis_display }}{% else %}Sewaktu / Tempat Kerja / Mandiri{% endif %}</td></tr>
+   <tr><td>Nama Asesor</td><td><b>{{ p.asesor|default:"Belum ditugaskan" }}</b>{% if p.asesor.no_met %}<br><small>{{ p.asesor.no_met }}</small>{% endif %}</td></tr>
+   <tr><td>Nama Asesi</td><td><b>{{ p.asesi.nama_lengkap }}</b></td></tr>
+   <tr><td>Hari / Tanggal</td><td>{{ p.ak01_tanggal|default:p.jadwal.mulai|date:"d F Y" }}</td></tr>
+   <tr><td>Waktu</td><td>{{ p.ak01_waktu|default:"Menyusul" }}</td></tr>
+   <tr><td>TUK Pelaksanaan</td><td>{{ tuk_tampil|default:"Belum ditentukan" }}</td></tr>
+  </table>
+ </div>
+
+ <div class="card p-3">
+  <h6>Status 2 Verifikasi FR.AK.01</h6>
+  <div class="border-bottom py-2 d-flex justify-content-between align-items-center">
+   <div><b>1. Verifikasi Asesor</b><div class="small sub">{% if p.ak01_tgl_asesor %}Disetujui {{ p.ak01_tgl_asesor|date:"d M Y H:i" }} WIB{% else %}Menunggu persetujuan Asesor Penguji{% endif %}</div></div>
+   {% if p.ak01_asesor_setuju %}<span class="badge bg-success">Terverifikasi</span>{% else %}<span class="badge bg-secondary">Belum</span>{% endif %}
+  </div>
+  <div class="py-2 d-flex justify-content-between align-items-center">
+   <div><b>2. Verifikasi Asesi</b><div class="small sub">{% if p.ak01_tgl_asesi %}Disetujui {{ p.ak01_tgl_asesi|date:"d M Y H:i" }} WIB{% else %}Menunggu persetujuan Asesi{% endif %}</div></div>
+   {% if p.ak01_asesi_banding and p.ak01_asesi_setuju %}<span class="badge bg-success">Terverifikasi</span>{% else %}<span class="badge bg-secondary">Belum</span>{% endif %}
+  </div>
+  <div class="mt-2 d-flex gap-2 flex-wrap">
+   <a class="btn btn-sm btn-outline-secondary" href="{% url 'pendaftaran_apl02' p.pk %}">← Kembali ke FR.APL.02</a>
+   <a class="btn btn-sm btn-aksen" target="_blank" href="{% url 'cetak' 'ak01' p.pk %}">Cetak FR.AK.01 (PDF)</a>
+  </div>
+ </div>
+</div>
+
+<div class="col-lg-7">
+ {% if form %}
+ <div class="card p-4">
+  <h6 class="mb-3">{% if peran_halaman == "asesi" %}Pengisian &amp; Persetujuan Asesi (FR.AK.01){% else %}Pengisian &amp; Verifikasi Asesor (FR.AK.01){% endif %}</h6>
+  {% if peran_halaman == "admin" %}<div class="alert alert-info py-2 small mb-3">Akun Admin LSP dapat langsung memverifikasi FR.AK.01 sebagai Asesor Penguji.</div>{% endif %}
+  <form method="post">{% csrf_token %}
+   <div class="mb-3">
+    <label class="form-label fw-semibold">{{ form.ak01_bukti.label }}</label>
+    <div class="row g-1">{% for cb in form.ak01_bukti %}<div class="col-md-6"><label class="small d-flex gap-2 align-items-center">{{ cb.tag }} <span>{{ cb.choice_label }}</span></label></div>{% endfor %}</div>
+    {% for e in form.ak01_bukti.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+   </div>
+   <div class="mb-3">
+    <label class="form-label fw-semibold" for="{{ form.ak01_bukti_lain.id_for_label }}">{{ form.ak01_bukti_lain.label }}</label>
+    {{ form.ak01_bukti_lain }}
+   </div>
+   <div class="row g-3 mb-3">
+    <div class="col-md-6"><label class="form-label fw-semibold" for="{{ form.ak01_tanggal.id_for_label }}">{{ form.ak01_tanggal.label }}</label>{{ form.ak01_tanggal }}</div>
+    <div class="col-md-6"><label class="form-label fw-semibold" for="{{ form.ak01_waktu.id_for_label }}">{{ form.ak01_waktu.label }}</label>{{ form.ak01_waktu }}</div>
+   </div>
+   <div class="mb-3">
+    <label class="form-label fw-semibold" for="{{ form.ak01_tuk.id_for_label }}">{{ form.ak01_tuk.label }}</label>
+    {{ form.ak01_tuk }}
+   </div>
+   <div class="p-3 mb-3 rounded border bg-light">
+    <div class="fw-semibold small mb-2">Atau ketik TUK sendiri jika belum ada di pilihan (otomatis disimpan jadi TUK LSP):</div>
+    <div class="row g-2">
+     <div class="col-md-6">{{ form.tuk_baru }}</div>
+     <div class="col-md-3">{{ form.tuk_baru_jenis }}</div>
+     <div class="col-md-3">{{ form.tuk_baru_alamat }}</div>
+    </div>
+   </div>
+
+   {% if form.ak01_asesor_setuju %}
+   <div class="alert alert-light border mb-3">
+    <label class="d-flex gap-2 align-items-start small mb-0">{{ form.ak01_asesor_setuju }} <span><b>Pernyataan Kerahasiaan Asesor:</b> {{ form.ak01_asesor_setuju.label }}</span></label>
+    {% for e in form.ak01_asesor_setuju.errors %}<div class="text-danger small mt-1">{{ e }}</div>{% endfor %}
+   </div>
+   {% endif %}
+
+   {% if form.ak01_asesi_banding %}
+   <div class="alert alert-light border mb-2">
+    <label class="d-flex gap-2 align-items-start small mb-0">{{ form.ak01_asesi_banding }} <span><b>Hak &amp; Prosedur Banding Asesi:</b> {{ form.ak01_asesi_banding.label }}</span></label>
+    {% for e in form.ak01_asesi_banding.errors %}<div class="text-danger small mt-1">{{ e }}</div>{% endfor %}
+   </div>
+   <div class="alert alert-light border mb-3">
+    <label class="d-flex gap-2 align-items-start small mb-0">{{ form.ak01_asesi_setuju }} <span><b>Persetujuan Kerahasiaan Asesi:</b> {{ form.ak01_asesi_setuju.label }}</span></label>
+    {% for e in form.ak01_asesi_setuju.errors %}<div class="text-danger small mt-1">{{ e }}</div>{% endfor %}
+   </div>
+   {% endif %}
+
+   <div class="d-flex gap-2 flex-wrap">
+    <button class="btn btn-lsp">{% if peran_halaman == "asesi" %}Setujui &amp; Verifikasi Asesi (FR.AK.01){% else %}Simpan &amp; Verifikasi Asesor (FR.AK.01){% endif %}</button>
+    {% if peran_halaman == "asesor" and p.status == "diterima" %}<a class="btn btn-aksen" href="{% url 'asesmen' p.pk %}">Lanjut Isi Rekaman Asesmen →</a>{% endif %}
+   </div>
+  </form>
+ </div>
+ {% else %}
+ <div class="card p-4">
+  <h6>Rincian Bukti &amp; Kesepakatan FR.AK.01</h6>
+  <ul class="small mb-3">
+   {% for k, lbl in p.AK01_BUKTI %}{% if k in p.ak01_bukti %}<li>☑ {{ lbl }}{% if k == "lainnya" and p.ak01_bukti_lain %}: {{ p.ak01_bukti_lain }}{% endif %}</li>{% endif %}{% endfor %}
+   {% if not p.ak01_bukti %}<li class="sub">Belum ada bukti yang dipilih pada FR.AK.01.</li>{% endif %}
+  </ul>
+  <p class="small sub mb-0">Hanya Asesor Penguji yang ditugaskan dan Asesi pemohon yang dapat mencentang verifikasi FR.AK.01.</p>
+ </div>
+ {% endif %}
+</div>
+</div>
+{% endblock %}

@@ -1,3 +1,4 @@
+# /etc/systemd/system/openclaw-chat.service
 [Unit]
 Description=OpenClaw Chat Web UI (Node.js port 18790)
 After=network.target

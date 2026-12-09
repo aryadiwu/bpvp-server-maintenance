@@ -1,0 +1,34 @@
+{% extends "base.html" %}{% block title %}Rekaman Asesmen{% endblock %}{% block content %}
+<h4>Rekaman Asesmen — {{ p.asesi.nama_lengkap }}</h4>
+<p class="sub">{{ p.jadwal.skema }} · {{ p.jadwal.mulai|date:"d F Y" }} · rekomendasi APL-02: {{ p.get_rekomendasi_apl02_display|default:"—" }} ·
+ <a href="{% url 'pendaftaran_detail' p.pk %}">lihat APL-01/02 & dokumen</a></p>
+<div class="row g-4"><div class="col-lg-8"><div class="card p-3">
+<form method="post">{% csrf_token %}
+ {% for e in form.non_field_errors %}<div class="alert alert-danger py-2">{{ e }}</div>{% endfor %}
+ <div class="table-responsive"><table class="table table-sm align-middle">
+ <tr><th>Unit kompetensi</th><th style="width:180px">Metode</th><th style="width:120px">Hasil</th><th>Catatan</th></tr>
+ {% for u, m, h, c in form.baris %}<tr><td><small class="text-muted">{{ u.kode }}</small><br>{{ u.judul }}
+   {% for e in h.errors %}<div class="text-danger small">Pilih K/BK.</div>{% endfor %}</td>
+  <td>{{ m }}</td><td>{% for r in h %}<label class="me-2">{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</td><td>{{ c }}</td></tr>
+ {% endfor %}</table></div>
+ <div class="row g-3">
+  <div class="col-md-4"><label class="form-label fw-semibold">Tanggal asesmen</label>{{ form.tanggal_asesmen }}</div>
+  <div class="col-md-8"><label class="form-label fw-semibold">Rekomendasi akhir</label><div>
+   {% for r in form.rekomendasi_akhir %}<label class="me-3">{{ r.tag }} {{ r.choice_label }}</label>{% endfor %}</div>
+   {% for e in form.rekomendasi_akhir.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>
+  <div class="col-12"><label class="form-label fw-semibold">Umpan balik untuk asesi</label>{{ form.umpan_balik }}</div>
+  <div class="col-12"><div class="form-check">{{ form.pernyataan }} <label class="form-check-label" for="{{ form.pernyataan.id_for_label }}">{{ form.pernyataan.label }}</label></div>
+   {% for e in form.pernyataan.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}</div>
+ </div>
+ <button class="btn btn-lsp mt-3">Simpan rekaman asesmen</button>
+</form></div></div>
+<div class="col-lg-4"><div class="card p-3"><h6>Bukti asesmen</h6>
+ {% for b in bukti %}<div class="border-bottom py-1"><a href="{% url 'berkas_asesmen' 'bukti' b.pk %}" target="_blank">{{ b.keterangan }}</a>
+  <div class="sub small">{{ b.diunggah|date:"d M Y H:i" }}</div></div>{% empty %}<p class="sub">Belum ada.</p>{% endfor %}
+ <form method="post" enctype="multipart/form-data" class="mt-2">{% csrf_token %}<input type="hidden" name="unggah" value="1">
+  {{ bukti_form.keterangan }}<div class="mt-2">{{ bukti_form.berkas }}</div>
+  {% for f in bukti_form %}{% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}{% endfor %}
+  <button class="btn btn-sm btn-outline-secondary mt-2">Unggah bukti</button></form>
+ <p class="sub small mt-2 mb-0">Scan FR.IA (ceklis observasi, jawaban tertulis, dll.). PDF/JPG/PNG ≤ 5 MB. Hanya LSP & asesor ini yang dapat membuka.</p>
+</div></div></div>
+{% endblock %}
