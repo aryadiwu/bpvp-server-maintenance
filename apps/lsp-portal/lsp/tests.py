@@ -1087,3 +1087,279 @@ class TestDokumenAK(TestCase):
         self.assertIn("03-FR-AK-05-laporan-asesmen.html", names)
         self.assertTrue(any(n.endswith("FR-AK-02.html") for n in names))
         self.assertTrue(any(n.endswith("kartu-peserta.html") for n in names))
+
+
+
+class TesAkunHPOtp(TestCase):
+    def test_normalisasi_hp_dan_sms_gateway(self):
+        from unittest.mock import patch
+        from django.test import override_settings
+        from lsp.sms import format_hp_e164, format_hp_lokal, kirim_sms, normalisasi_hp, samarkan_hp
+
+        self.assertEqual(normalisasi_hp("0812-3456-7890"), "6281234567890")
+        self.assertEqual(normalisasi_hp("+62 812 3456 7890"), "6281234567890")
+        self.assertEqual(format_hp_lokal("6281234567890"), "081234567890")
+        self.assertEqual(format_hp_e164("6281234567890"), "+6281234567890")
+        self.assertEqual(samarkan_hp("6281234567890"), "0812••••7890")
+        with self.assertRaises(ValueError):
+            normalisasi_hp("abc123")
+
+        with override_settings(DEBUG=False, SMS_PROVIDER=""):
+            ok, msg = kirim_sms("6281234567890", "Tes")
+            self.assertFalse(ok)
+            self.assertIn("belum dikonfigurasi", msg)
+
+        with override_settings(DEBUG=False, SMS_PROVIDER="zenziva", SMS_ZENZIVA_USERKEY="u", SMS_ZENZIVA_PASSKEY="p"):
+            with patch("lsp.sms.requests.post") as mock_post:
+                mock_post.return_value.ok = True
+                mock_post.return_value.headers = {"content-type": "application/json"}
+                mock_post.return_value.json.return_value = {"status": "1", "text": "Success"}
+                ok, prov = kirim_sms("6281234567890", "OTP 123456")
+                self.assertTrue(ok)
+                self.assertEqual(prov, "zenziva")
+
+        with override_settings(DEBUG=False, SMS_PROVIDER="twilio", TWILIO_ACCOUNT_SID="AC1", TWILIO_AUTH_TOKEN="tok", TWILIO_FROM_NUMBER="+15005550006"):
+            with patch("lsp.sms.requests.post") as mock_post:
+                mock_post.return_value.status_code = 201
+                ok, prov = kirim_sms("6281234567890", "OTP 123456")
+                self.assertTrue(ok)
+                self.assertEqual(prov, "twilio")
+
+    def test_daftar_dan_login_hp_otp_serta_kata_sandi(self):
+        from unittest.mock import patch
+        from django.test import override_settings
+        from lsp.models import AkunHP, KodeOTP, peran_user
+
+        sent_messages = []
+
+        def fake_kirim(hp, pesan):
+            sent_messages.append((hp, pesan))
+            return True, "console"
+
+        with override_settings(SMS_PROVIDER="console", OTP_RESEND_COOLDOWN=60):
+            with patch("lsp.sms.kirim_sms", side_effect=fake_kirim):
+                # 1. Buka halaman daftar No. HP
+                self.assertEqual(self.client.get("/akun/hp/daftar/").status_code, 200)
+                r1 = self.client.post("/akun/hp/daftar/", {
+                    "nama_lengkap": "Siti Aisyah",
+                    "no_hp": "081299887766",
+                    "password1": "Rahasia-LSP-2026",
+                    "password2": "Rahasia-LSP-2026",
+                })
+                self.assertEqual(r1.status_code, 200)
+                self.assertContains(r1, "0812••••7766")
+                self.assertEqual(len(sent_messages), 1)
+                kode_otp = sent_messages[-1][1].split("Belitung: ")[1][:6]
+
+                # 2. OTP salah ditolak & tidak langsung membuat user
+                r_bad = self.client.post("/akun/hp/daftar/", {"aksi": "verifikasi", "otp": "000000"})
+                self.assertContains(r_bad, "Kode OTP tidak sesuai")
+                self.assertFalse(AkunHP.objects.filter(no_hp="6281299887766").exists())
+
+                # 3. OTP benar membuat user asesi + AkunHP + login otomatis
+                r_ok = self.client.post("/akun/hp/daftar/", {"aksi": "verifikasi", "otp": kode_otp})
+                self.assertRedirects(r_ok, "/", fetch_redirect_response=False)
+                akun = AkunHP.objects.select_related("user").get(no_hp="6281299887766")
+                self.assertEqual(peran_user(akun.user), "asesi")
+                self.assertEqual(akun.user.get_full_name(), "Siti Aisyah")
+
+                # Profil prefill otomatis terisi No. HP
+                r_prof = self.client.get("/asesi/profil/")
+                self.assertContains(r_prof, "081299887766")
+                self.client.post("/akun/logout/")
+
+                # 4. Login menggunakan No. HP + Kata Sandi (via /akun/login/ dan /akun/popup/)
+                r_pw = self.client.post("/akun/login/", {"login": "081299887766", "password": "Rahasia-LSP-2026"})
+                self.assertRedirects(r_pw, "/", fetch_redirect_response=False)
+                self.client.post("/akun/logout/")
+
+                r_pop_pw = self.client.post("/akun/popup/", {
+                    "mode": "masuk", "login": "+62 812-9988-7766", "password": "Rahasia-LSP-2026",
+                })
+                self.assertRedirects(r_pop_pw, "/akun/popup-selesai/", fetch_redirect_response=False)
+                self.client.post("/akun/logout/")
+
+                # 5. Login menggunakan No. HP + OTP SMS via /akun/popup/?mode=masuk_otp
+                KodeOTP.objects.all().delete()
+                r_m1 = self.client.post("/akun/popup/", {"mode": "masuk_otp", "no_hp": "081299887766"})
+                self.assertEqual(r_m1.status_code, 200)
+                self.assertContains(r_m1, "0812••••7766")
+                kode_masuk = sent_messages[-1][1].split("Belitung: ")[1][:6]
+                r_m2 = self.client.post("/akun/popup/", {"mode": "masuk_otp", "aksi": "verifikasi", "otp": kode_masuk})
+                self.assertRedirects(r_m2, "/akun/popup-selesai/", fetch_redirect_response=False)
+
+
+    def test_wa_gateway_dan_kirim_otp(self):
+        from unittest.mock import patch
+        from django.contrib.auth.models import Group, User
+        from django.test import override_settings
+        from lsp.sms import kirim_sms
+
+        with override_settings(
+            DEBUG=False, SMS_PROVIDER="whatsapp",
+            WA_GATEWAY_URL="http://wa-test:3000", WA_GATEWAY_USER="u", WA_GATEWAY_PASS="p", WA_DEVICE_ID="lsp-otp"
+        ):
+            with patch("lsp.sms.requests.request") as mock_req:
+                mock_req.return_value.ok = True
+                mock_req.return_value.status_code = 200
+                mock_req.return_value.json.return_value = {"code": "SUCCESS", "message": "Sent"}
+                ok, prov = kirim_sms("6281234567890", "Kode OTP 123456")
+                self.assertTrue(ok)
+                self.assertEqual(prov, "whatsapp")
+
+                mock_req.return_value.ok = False
+                mock_req.return_value.status_code = 401
+                mock_req.return_value.json.return_value = {"code": "AUTHENTICATION_ERROR", "message": "not connect"}
+                ok2, msg2 = kirim_sms("6281234567890", "Kode OTP 123456")
+                self.assertFalse(ok2)
+                self.assertIn("WhatsApp Gateway LSP belum terhubung", msg2)
+
+        # Halaman /wa-gateway/ hanya untuk admin
+        u_asi = User.objects.create_user("wates", "wates@contoh.id", "Sandinya123!")
+        u_asi.groups.add(Group.objects.get_or_create(name="asesi")[0])
+        self.client.force_login(u_asi)
+        self.assertEqual(self.client.get("/wa-gateway/").status_code, 403)
+
+        u_adm = User.objects.create_user("waadm", "waadm@lsp.id", "Sandinya123!", is_staff=True)
+        u_adm.groups.add(Group.objects.get_or_create(name="admin")[0])
+        self.client.force_login(u_adm)
+        with override_settings(WA_GATEWAY_URL=""):
+            r_adm = self.client.get("/wa-gateway/")
+            self.assertEqual(r_adm.status_code, 200)
+            self.assertContains(r_adm, "WhatsApp Gateway OTP")
+
+
+    def test_wa_gateway_state_connected_tanpa_jid_tetap_tampilkan_qr_dan_pair(self):
+        from unittest.mock import patch
+        from django.contrib.auth.models import Group, User
+        from django.test import override_settings
+        from lsp.sms import wa_status
+
+        u_adm, _ = User.objects.get_or_create(username="waadm2", defaults={"email": "waadm2@lsp.id", "is_staff": True})
+        u_adm.groups.add(Group.objects.get_or_create(name="admin")[0])
+        self.client.force_login(u_adm)
+
+        class FakeResp:
+            def __init__(self, payload, content=b"", ok=True, status_code=200):
+                self._p = payload
+                self.content = content
+                self.ok = ok
+                self.status_code = status_code
+            def json(self):
+                return self._p
+
+        def fake_wa_req(method, path, with_device=True, **kwargs):
+            if path == "/devices":
+                return FakeResp({"results": [{"id": "lsp-otp", "state": "connected"}]}), ""
+            if path == "/app/devices":
+                return FakeResp({"results": [{"device": "lsp-otp", "jid": ""}]}), ""
+            if path == "/app/login":
+                return FakeResp({"results": {"qr_link": "http://wa-test:3000/statics/qrcode/qr.png", "qr_duration": 30}}), ""
+            if path == "/statics/qrcode/qr.png":
+                return FakeResp({}, content=b"PNGDATA"), ""
+            if path == "/app/login-with-code":
+                return FakeResp({"results": {"pair_code": "ABCD-1234"}}), ""
+            return FakeResp({}), ""
+
+        with override_settings(WA_GATEWAY_URL="http://wa-test:3000", WA_GATEWAY_USER="u", WA_GATEWAY_PASS="p", WA_DEVICE_ID="lsp-otp"):
+            with patch("lsp.sms._wa_req", side_effect=fake_wa_req):
+                st = wa_status()
+                self.assertFalse(st["terhubung"])
+                r_qr = self.client.post("/wa-gateway/", {"aksi": "tampilkan_qr"})
+                self.assertContains(r_qr, "data:image/png;base64,")
+                r_pair = self.client.post("/wa-gateway/", {"aksi": "pair_code", "no_wa": "081234567890"})
+                self.assertContains(r_pair, "ABCD-1234")
+
+    def test_reset_kata_sandi_via_hp_otp(self):
+        from unittest.mock import patch
+        from django.contrib.auth.models import Group, User
+        from django.test import override_settings
+        from lsp.models import AkunHP, KodeOTP, LogAkses
+
+        # Akun asesi & akun non-asesi (petugas)
+        g_asi, _ = Group.objects.get_or_create(name="asesi")
+        g_adm, _ = Group.objects.get_or_create(name="admin")
+        u_asi = User.objects.create_user("hp_6281311223344", "", "SandiLama-2026!", first_name="Budi")
+        u_asi.groups.add(g_asi)
+        AkunHP.objects.create(user=u_asi, no_hp="6281311223344", terverifikasi=True)
+
+        u_adm = User.objects.create_user("adm_hp", "admhp@lsp.id", "AdminSandi-2026!", is_staff=True)
+        u_adm.groups.add(g_adm)
+        AkunHP.objects.create(user=u_adm, no_hp="6281399001122", terverifikasi=True)
+
+        sent = []
+
+        def fake_kirim(hp, pesan):
+            sent.append((hp, pesan))
+            return True, "console"
+
+        with override_settings(SMS_PROVIDER="console", OTP_RESEND_COOLDOWN=60):
+            with patch("lsp.sms.kirim_sms", side_effect=fake_kirim):
+                self.assertEqual(self.client.get("/akun/hp/reset/").status_code, 200)
+                self.assertEqual(self.client.get("/akun/popup/?mode=reset_hp").status_code, 200)
+
+                # Non-terdaftar dan non-asesi ditolak
+                r_nf = self.client.post("/akun/hp/reset/", {"no_hp": "081900001111"})
+                self.assertContains(r_nf, "Nomor HP belum terdaftar")
+                r_adm = self.client.post("/akun/hp/reset/", {"no_hp": "081399001122"})
+                self.assertContains(r_adm, "khusus untuk asesi")
+                self.assertEqual(len(sent), 0)
+
+                # Langkah 1: kirim OTP reset untuk asesi
+                r1 = self.client.post("/akun/hp/reset/", {"no_hp": "0813-1122-3344"})
+                self.assertEqual(r1.status_code, 200)
+                self.assertContains(r1, "0813••••3344")
+                self.assertEqual(len(sent), 1)
+                kode = sent[-1][1].split("Belitung: ")[1][:6]
+
+                # Konfirmasi sandi tidak cocok tidak mengonsumsi OTP
+                r_mismatch = self.client.post("/akun/hp/reset/", {
+                    "aksi": "verifikasi",
+                    "otp": kode,
+                    "password1": "SandiBaru-2026!",
+                    "password2": "Beda-2026!",
+                })
+                self.assertContains(r_mismatch, "tidak cocok")
+                self.assertIsNone(KodeOTP.objects.filter(no_hp="6281311223344", tujuan="reset").first().dipakai_pada)
+
+                # OTP salah ditolak
+                r_bad = self.client.post("/akun/hp/reset/", {
+                    "aksi": "verifikasi",
+                    "otp": "000000",
+                    "password1": "SandiBaru-2026!",
+                    "password2": "SandiBaru-2026!",
+                })
+                self.assertContains(r_bad, "Kode OTP tidak sesuai")
+
+                # OTP benar + sandi baru cocok berhasil & langsung masuk
+                r_ok = self.client.post("/akun/hp/reset/", {
+                    "aksi": "verifikasi",
+                    "otp": kode,
+                    "password1": "SandiBaru-2026!",
+                    "password2": "SandiBaru-2026!",
+                })
+                self.assertRedirects(r_ok, "/", fetch_redirect_response=False)
+                self.assertTrue(LogAkses.objects.filter(user=u_asi, aksi="reset_hp_otp").exists())
+                self.client.post("/akun/logout/")
+
+                # Sandi lama ditolak, sandi baru diterima
+                r_old = self.client.post("/akun/login/", {"login": "081311223344", "password": "SandiLama-2026!"})
+                self.assertEqual(r_old.status_code, 200)
+                r_new = self.client.post("/akun/login/", {"login": "081311223344", "password": "SandiBaru-2026!"})
+                self.assertRedirects(r_new, "/", fetch_redirect_response=False)
+                self.client.post("/akun/logout/")
+
+                # Uji juga via popup (?mode=reset_hp)
+                KodeOTP.objects.all().delete()
+                r_p1 = self.client.post("/akun/popup/", {"mode": "reset_hp", "no_hp": "081311223344"})
+                self.assertContains(r_p1, "0813••••3344")
+                kode_pop = sent[-1][1].split("Belitung: ")[1][:6]
+                r_p2 = self.client.post("/akun/popup/", {
+                    "mode": "reset_hp",
+                    "aksi": "verifikasi",
+                    "otp": kode_pop,
+                    "password1": "SandiPopup-2026!",
+                    "password2": "SandiPopup-2026!",
+                })
+                self.assertRedirects(r_p2, "/akun/popup-selesai/", fetch_redirect_response=False)
+

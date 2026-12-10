@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import APL02, Aduan, AsesmenUnit, BuktiAsesmen, Elemen, Keputusan, Persyaratan, Petugas, TUK, Dokumen, Jadwal, LogAkses, Pendaftaran, ProfilAsesi, ProfilAsesor, Skema, TokenPendaftaran, Unit, peran_user
+from .models import APL02, Aduan, AkunHP, AsesmenUnit, BuktiAsesmen, Elemen, Keputusan, KodeOTP, Persyaratan, Petugas, TUK, Dokumen, Jadwal, LogAkses, Pendaftaran, ProfilAsesi, ProfilAsesor, Skema, TokenPendaftaran, Unit, peran_user
 
 
 class AsesmenInline(admin.TabularInline):
@@ -143,3 +143,21 @@ class ElemenAdmin(admin.ModelAdmin):
 
 
 admin.site.register(Petugas)
+
+
+@admin.register(AkunHP)
+class AkunHPAdmin(admin.ModelAdmin):
+    list_display = ("tampil_lokal", "user", "terverifikasi", "dibuat")
+    search_fields = ("no_hp", "user__username", "user__first_name", "user__last_name")
+    list_filter = ("terverifikasi",)
+
+
+@admin.register(KodeOTP)
+class KodeOTPAdmin(admin.ModelAdmin):
+    list_display = ("no_hp", "tujuan", "percobaan", "dibuat", "kadaluwarsa", "dipakai_pada")
+    list_filter = ("tujuan",)
+    readonly_fields = ("no_hp", "tujuan", "percobaan", "dibuat", "kadaluwarsa", "dipakai_pada", "ip_address")
+    exclude = ("kode_hash",)
+
+    def has_add_permission(self, request):
+        return False

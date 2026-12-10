@@ -69,6 +69,11 @@ LOGIN_REDIRECT_URL = "beranda"
 ACCOUNT_LOGOUT_REDIRECT_URL = "account_login"
 
 # allauth: asesi daftar sendiri (email atau Google); asesor/admin dibuat oleh admin.
+AUTHENTICATION_BACKENDS = [
+    "lsp.auth_backend.NoHPBackend",
+    "allauth.account.auth_backends.AuthenticationBackend",
+]
+
 ACCOUNT_LOGIN_METHODS = {"email", "username"}
 ACCOUNT_SIGNUP_FIELDS = ["email*", "password1*", "password2*"]
 ACCOUNT_EMAIL_VERIFICATION = env("ACCOUNT_EMAIL_VERIFICATION", "none")   # "mandatory" setelah SMTP siap
@@ -98,6 +103,22 @@ DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", "LSP P2 BPVP Belitung <noreply@ls
 # Notifikasi admin lewat Telegram (Rocky) — opsional.
 TELEGRAM_TOKEN = env("PORTAL_TELEGRAM_TOKEN", "")
 TELEGRAM_CHAT_ID = env("PORTAL_TELEGRAM_CHAT_ID", "")
+
+# SMS Gateway OTP (Zenziva / Twilio / console dev) — untuk daftar & login No. HP.
+SMS_PROVIDER = env("SMS_PROVIDER", "")
+WA_GATEWAY_URL = env("WA_GATEWAY_URL", "")
+WA_GATEWAY_USER = env("WA_GATEWAY_USER", "")
+WA_GATEWAY_PASS = env("WA_GATEWAY_PASS", "")
+WA_DEVICE_ID = env("WA_DEVICE_ID", "lsp-otp")
+SMS_ZENZIVA_USERKEY = env("SMS_ZENZIVA_USERKEY", "")
+SMS_ZENZIVA_PASSKEY = env("SMS_ZENZIVA_PASSKEY", "")
+SMS_ZENZIVA_ENDPOINT = env("SMS_ZENZIVA_ENDPOINT", "https://console.zenziva.net/reguler/api/sendsms/")
+TWILIO_ACCOUNT_SID = env("TWILIO_ACCOUNT_SID", "")
+TWILIO_AUTH_TOKEN = env("TWILIO_AUTH_TOKEN", "")
+TWILIO_FROM_NUMBER = env("TWILIO_FROM_NUMBER", "")
+OTP_EXPIRY_SECONDS = int(env("OTP_EXPIRY_SECONDS", "300"))
+OTP_RESEND_COOLDOWN = int(env("OTP_RESEND_COOLDOWN", "60"))
+OTP_MAX_ATTEMPTS = int(env("OTP_MAX_ATTEMPTS", "5"))
 
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")

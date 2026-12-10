@@ -17,11 +17,13 @@ add_action('wp_footer', function () {
 <style>
 #lsp-modal{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center}
 #lsp-modal[hidden]{display:none}
-.lsp-modal-latar{position:absolute;inset:0;background:rgba(15,30,40,.6)}
-.lsp-modal-kotak{position:relative;width:420px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 40px);
-  background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.lsp-modal-latar{position:absolute;inset:0;background:rgba(10,33,50,.65);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.lsp-modal-kotak{position:relative;width:450px;max-width:calc(100vw - 28px);height:620px;max-height:calc(100vh - 28px);
+  background:transparent;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(10,33,50,.42)}
 .lsp-modal-kotak iframe{width:100%;height:100%;border:0}
-.lsp-modal-tutup{position:absolute;top:6px;right:10px;z-index:2;background:none;border:0;font-size:28px;line-height:1;color:#5b6b78;cursor:pointer}
+.lsp-modal-tutup{position:absolute;top:10px;right:10px;z-index:2;width:30px;height:30px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.82);border:1px solid rgba(22,59,87,.16);border-radius:999px;font-size:20px;line-height:1;color:#163B57;cursor:pointer}
+.lsp-modal-tutup:hover{background:#fff}
 @media (max-width:560px){.lsp-modal-kotak{width:100vw;max-width:100vw;height:100vh;max-height:100vh;border-radius:0}}
 </style>
 <script>
@@ -39,9 +41,18 @@ add_action('wp_footer', function () {
     if (!a) return;
     var href = a.getAttribute('href');
     var daftar = href.match(/^https:\/\/portal\.lsp\.bpvpbelitung\.my\.id(\/asesi\/daftar\/\d+\/)$/);
-    if (daftar) { e.preventDefault(); buka('daftar', daftar[1]); return; }
-    if (/\/akun\/(login|signup)\/?$|^https:\/\/portal\.lsp\.bpvpbelitung\.my\.id\/?$/.test(href)) {
-      e.preventDefault(); buka(/signup/.test(href) ? 'daftar' : 'masuk');
+    if (daftar) { e.preventDefault(); buka('daftar_hp', daftar[1]); return; }
+    if (/\/akun\/hp\/daftar\/?$/.test(href) || /\/akun\/signup\/?$/.test(href)) {
+      e.preventDefault(); buka('daftar_hp'); return;
+    }
+    if (/\/akun\/hp\/masuk\/?$/.test(href)) {
+      e.preventDefault(); buka('masuk_otp'); return;
+    }
+    if (/\/akun\/hp\/reset\/?$/.test(href)) {
+      e.preventDefault(); buka('reset_hp'); return;
+    }
+    if (/\/akun\/login\/?$|^https:\/\/portal\.lsp\.bpvpbelitung\.my\.id\/?$/.test(href)) {
+      e.preventDefault(); buka('masuk');
     }
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) tutup(); });

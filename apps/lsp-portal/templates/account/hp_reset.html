@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% block title %}Lupa Kata Sandi (OTP WhatsApp){% endblock %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-md-6 col-lg-5">
+<div class="card p-4">
+ <div class="d-flex align-items-center gap-3 mb-3">
+  <img src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="Logo LSP" width="44" height="44" style="object-fit:contain;border-radius:10px;background:rgba(255,255,255,.88);padding:4px;border:1px solid rgba(255,255,255,.9)">
+  <div>
+   <h4 class="mb-0">Reset Kata Sandi</h4>
+   <p class="sub mb-0">Verifikasi No. HP terdaftar melalui kode OTP WhatsApp</p>
+  </div>
+ </div>
+ {% if error %}<div class="alert alert-danger py-2 small">{{ error }}</div>{% endif %}
+ {% if info %}<div class="alert alert-success py-2 small">{{ info }}</div>{% endif %}
+ {% if step == 2 %}
+  <p class="small mb-2">Masukkan 6 digit kode OTP yang dikirim ke <b>{{ hp_samaran }}</b> dan buat kata sandi baru Anda:</p>
+  <form method="post" action="{% url 'hp_reset' %}">{% csrf_token %}
+   <input type="hidden" name="next" value="{{ next }}">
+   <input class="form-control mb-2 text-center fw-bold fs-5" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" autofocus required>
+   <input class="form-control mb-2" type="password" name="password1" autocomplete="new-password" placeholder="Kata sandi baru (min. 8 karakter)" required>
+   <input class="form-control mb-3" type="password" name="password2" autocomplete="new-password" placeholder="Ulangi kata sandi baru" required>
+   <button class="btn btn-lsp w-100 mb-2" type="submit" name="aksi" value="verifikasi">Verifikasi OTP &amp; Simpan Kata Sandi</button>
+  </form>
+  <div class="d-flex justify-content-between gap-2">
+   <form method="post" action="{% url 'hp_reset' %}" class="m-0">{% csrf_token %}
+    <input type="hidden" name="next" value="{{ next }}">
+    <button class="btn btn-sm btn-outline-secondary" type="submit" name="aksi" value="kirim_ulang">Kirim Ulang OTP</button>
+   </form>
+   <form method="post" action="{% url 'hp_reset' %}" class="m-0">{% csrf_token %}
+    <input type="hidden" name="next" value="{{ next }}">
+    <button class="btn btn-sm btn-link text-decoration-none p-0" type="submit" name="aksi" value="ganti_hp">Ganti No. HP</button>
+   </form>
+  </div>
+ {% else %}
+  <form method="post" action="{% url 'hp_reset' %}">{% csrf_token %}
+   <input type="hidden" name="next" value="{{ next }}">
+   <label class="form-label small fw-semibold mb-1">Nomor HP / WhatsApp terdaftar</label>
+   <input class="form-control mb-3" type="tel" name="no_hp" inputmode="tel" placeholder="Contoh: 081234567890" value="{{ hp_lokal }}" required>
+   <button class="btn btn-lsp w-100" type="submit">Kirim Kode OTP via WhatsApp</button>
+  </form>
+ {% endif %}
+ <p class="sub mt-3 mb-0"><a href="{% url 'account_login' %}">← Kembali ke Masuk</a> · <a href="{% url 'hp_masuk' %}">Masuk pakai OTP</a></p>
+</div></div></div>
+{% endblock %}

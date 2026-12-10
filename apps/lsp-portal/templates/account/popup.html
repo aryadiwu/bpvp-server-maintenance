@@ -4,7 +4,7 @@
 <style>
 body{
   font-family:'Plus Jakarta Sans',sans-serif;
-  min-height:100vh;padding:18px;color:#0B2234;
+  min-height:100vh;padding:16px;color:#0B2234;
   background:radial-gradient(circle at 12% 16%,rgba(24,100,156,.25),transparent 42%),
              radial-gradient(circle at 88% 82%,rgba(242,183,5,.28),transparent 46%),
              linear-gradient(135deg,#99C3E3 0%,#CBE0F0 52%,#F2DD98 100%);
@@ -13,7 +13,7 @@ body{
 .pop-card{
   background:linear-gradient(135deg,rgba(255,255,255,.68) 0%,rgba(255,255,255,.42) 100%);
   backdrop-filter:blur(20px) saturate(195%);-webkit-backdrop-filter:blur(20px) saturate(195%);
-  border:1.5px solid rgba(255,255,255,.88);border-radius:20px;padding:22px;
+  border:1.5px solid rgba(255,255,255,.88);border-radius:20px;padding:20px;
   box-shadow:0 16px 40px rgba(10,34,56,.16),inset 0 2px 2px rgba(255,255,255,.95);
 }
 .pop-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
@@ -22,12 +22,14 @@ body{
 .btn-lsp:hover{background:linear-gradient(135deg,#0A2132,#163B57);color:#fff}
 .btn-google{background:rgba(255,255,255,.72);border:1.5px solid rgba(255,255,255,.92);border-radius:12px;font-weight:700;color:#0B2234}
 .btn-google:hover{background:#fff}
-.nav-pills{background:rgba(255,255,255,.42);padding:4px;border-radius:14px;border:1px solid rgba(255,255,255,.8)}
-.nav-pills .nav-link{color:#163B57;border-radius:10px;font-weight:700}
+.nav-pills{background:rgba(255,255,255,.42);padding:4px;border-radius:14px;border:1px solid rgba(255,255,255,.8);gap:4px}
+.nav-pills .nav-link{color:#163B57;border-radius:10px;font-weight:700;padding:7px 8px;font-size:.82rem}
 .nav-pills .nav-link.active{background:linear-gradient(135deg,#163B57,#275C85);color:#fff}
 .form-control{background:rgba(255,255,255,.76);border:1.5px solid rgba(255,255,255,.94);border-radius:12px}
 .form-control:focus{background:#fff;border-color:#275C85;box-shadow:0 0 0 .2rem rgba(39,92,133,.16)}
-.sub{color:#2D475C;font-size:.86rem}
+.sub{color:#2D475C;font-size:.84rem}
+.mode-link{color:#163B57;font-weight:600;text-decoration:none}
+.mode-link:hover{text-decoration:underline}
 </style></head><body>
 <div class="pop-card">
  <div class="pop-head">
@@ -39,25 +41,117 @@ body{
  </div>
  <a class="btn btn-google w-100 py-2 mb-3" target="_top" href="{% provider_login_url 'google' next=selesai %}">
   <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18" class="me-2" alt="">Lanjutkan dengan Google</a>
- <ul class="nav nav-pills nav-fill mb-3 small">
-  <li class="nav-item"><a class="nav-link {% if mode != 'daftar' %}active{% endif %}" href="?mode=masuk">Masuk dengan akun</a></li>
-  <li class="nav-item"><a class="nav-link {% if mode == 'daftar' %}active{% endif %}" href="?mode=daftar">Daftar akun baru</a></li></ul>
- {% if mode == "daftar" %}
- <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="daftar">
-  {% for f in signup_form %}{% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}{% endfor %}
-  {% for e in signup_form.non_field_errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
-  <input class="form-control mb-2" type="email" name="email" placeholder="Email" value="{{ signup_form.email.value|default:'' }}" required>
-  <input class="form-control mb-2" type="password" name="password1" placeholder="Kata sandi (min. 8 karakter)" required>
-  <input class="form-control mb-3" type="password" name="password2" placeholder="Ulangi kata sandi" required>
-  <button class="btn btn-lsp w-100">Daftar sebagai asesi</button></form>
+ <ul class="nav nav-pills nav-fill mb-3">
+  <li class="nav-item"><a class="nav-link {% if mode == 'masuk' or mode == 'masuk_otp' or mode == 'reset_hp' %}active{% endif %}" href="?mode=masuk">Masuk</a></li>
+  <li class="nav-item"><a class="nav-link {% if mode == 'daftar_hp' %}active{% endif %}" href="?mode=daftar_hp">Daftar No. HP</a></li>
+  <li class="nav-item"><a class="nav-link {% if mode == 'daftar' %}active{% endif %}" href="?mode=daftar">Daftar Email</a></li>
+ </ul>
+
+ {% if mode == "daftar_hp" %}
+  {% if hp_daftar.error %}<div class="alert alert-danger py-2 small">{{ hp_daftar.error }}</div>{% endif %}
+  {% if hp_daftar.info %}<div class="alert alert-success py-2 small">{{ hp_daftar.info }}</div>{% endif %}
+  {% if hp_daftar.step == 2 %}
+   <p class="small mb-2">Masukkan 6 digit kode OTP yang dikirim ke <b>{{ hp_daftar.hp_samaran }}</b>:</p>
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="daftar_hp">
+    <input class="form-control mb-2 text-center fw-bold fs-5" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" autofocus required>
+    <button class="btn btn-lsp w-100 mb-2" type="submit" name="aksi" value="verifikasi">Verifikasi OTP &amp; Buat Akun</button>
+   </form>
+   <div class="d-flex justify-content-between gap-2">
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="daftar_hp">
+     <button class="btn btn-sm btn-outline-secondary" type="submit" name="aksi" value="kirim_ulang">Kirim Ulang OTP</button>
+    </form>
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="daftar_hp">
+     <button class="btn btn-sm btn-link text-decoration-none p-0" type="submit" name="aksi" value="ganti_hp">Ubah Data / No. HP</button>
+    </form>
+   </div>
+  {% else %}
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="daftar_hp">
+    <input class="form-control mb-2" type="text" name="nama_lengkap" placeholder="Nama lengkap sesuai KTP" value="{{ hp_daftar.nama_val|default:'' }}" required>
+    <input class="form-control mb-2" type="tel" name="no_hp" inputmode="tel" placeholder="No. WhatsApp aktif (cth. 081234567890)" value="{{ hp_daftar.hp_lokal|default:'' }}" required>
+    <input class="form-control mb-2" type="password" name="password1" placeholder="Buat kata sandi (min. 8 karakter)" required>
+    <input class="form-control mb-3" type="password" name="password2" placeholder="Ulangi kata sandi" required>
+    <button class="btn btn-lsp w-100" type="submit">Kirim Kode OTP via WhatsApp</button>
+   </form>
+  {% endif %}
+
+ {% elif mode == "daftar" %}
+  <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="daftar">
+   {% for f in signup_form %}{% for e in f.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}{% endfor %}
+   {% for e in signup_form.non_field_errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+   <input class="form-control mb-2" type="email" name="email" placeholder="Email" value="{{ signup_form.email.value|default:'' }}" required>
+   <input class="form-control mb-2" type="password" name="password1" placeholder="Kata sandi (min. 8 karakter)" required>
+   <input class="form-control mb-3" type="password" name="password2" placeholder="Ulangi kata sandi" required>
+   <button class="btn btn-lsp w-100">Daftar sebagai asesi</button>
+  </form>
+
+ {% elif mode == "masuk_otp" %}
+  {% if hp_masuk.error %}<div class="alert alert-danger py-2 small">{{ hp_masuk.error }}</div>{% endif %}
+  {% if hp_masuk.info %}<div class="alert alert-success py-2 small">{{ hp_masuk.info }}</div>{% endif %}
+  {% if hp_masuk.step == 2 %}
+   <p class="small mb-2">Masukkan 6 digit kode OTP yang dikirim ke <b>{{ hp_masuk.hp_samaran }}</b>:</p>
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="masuk_otp">
+    <input class="form-control mb-2 text-center fw-bold fs-5" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" autofocus required>
+    <button class="btn btn-lsp w-100 mb-2" type="submit" name="aksi" value="verifikasi">Verifikasi &amp; Masuk</button>
+   </form>
+   <div class="d-flex justify-content-between gap-2">
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="masuk_otp">
+     <button class="btn btn-sm btn-outline-secondary" type="submit" name="aksi" value="kirim_ulang">Kirim Ulang OTP</button>
+    </form>
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="masuk_otp">
+     <button class="btn btn-sm btn-link text-decoration-none p-0" type="submit" name="aksi" value="ganti_hp">Ganti No. HP</button>
+    </form>
+   </div>
+  {% else %}
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="masuk_otp">
+    <input class="form-control mb-3" type="tel" name="no_hp" inputmode="tel" placeholder="No. HP terdaftar (cth. 081234567890)" value="{{ hp_masuk.hp_lokal|default:'' }}" required>
+    <button class="btn btn-lsp w-100" type="submit">Kirim Kode OTP via WhatsApp</button>
+   </form>
+  {% endif %}
+  <p class="sub mt-2 mb-0"><a class="mode-link" href="?mode=masuk">← Masuk dengan kata sandi</a></p>
+
+ {% elif mode == "reset_hp" %}
+  {% if hp_reset.error %}<div class="alert alert-danger py-2 small">{{ hp_reset.error }}</div>{% endif %}
+  {% if hp_reset.info %}<div class="alert alert-success py-2 small">{{ hp_reset.info }}</div>{% endif %}
+  {% if hp_reset.step == 2 %}
+   <p class="small mb-2">Masukkan 6 digit OTP untuk <b>{{ hp_reset.hp_samaran }}</b> &amp; kata sandi baru:</p>
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="reset_hp">
+    <input class="form-control mb-2 text-center fw-bold fs-5" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" autofocus required>
+    <input class="form-control mb-2" type="password" name="password1" autocomplete="new-password" placeholder="Kata sandi baru (min. 8 karakter)" required>
+    <input class="form-control mb-2" type="password" name="password2" autocomplete="new-password" placeholder="Ulangi kata sandi baru" required>
+    <button class="btn btn-lsp w-100 mb-2" type="submit" name="aksi" value="verifikasi">Verifikasi OTP &amp; Simpan</button>
+   </form>
+   <div class="d-flex justify-content-between gap-2">
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="reset_hp">
+     <button class="btn btn-sm btn-outline-secondary" type="submit" name="aksi" value="kirim_ulang">Kirim Ulang OTP</button>
+    </form>
+    <form method="post" class="m-0">{% csrf_token %}<input type="hidden" name="mode" value="reset_hp">
+     <button class="btn btn-sm btn-link text-decoration-none p-0" type="submit" name="aksi" value="ganti_hp">Ganti No. HP</button>
+    </form>
+   </div>
+  {% else %}
+   <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="reset_hp">
+    <input class="form-control mb-3" type="tel" name="no_hp" inputmode="tel" placeholder="No. HP terdaftar (cth. 081234567890)" value="{{ hp_reset.hp_lokal|default:'' }}" required>
+    <button class="btn btn-lsp w-100" type="submit">Kirim Kode OTP Reset</button>
+   </form>
+  {% endif %}
+  <div class="d-flex justify-content-between align-items-center mt-2">
+   <a class="sub mode-link" href="?mode=masuk">← Kembali ke Masuk</a>
+   <a class="sub mode-link" target="_top" href="{% url 'account_reset_password' %}">Reset via Email</a>
+  </div>
+
  {% else %}
- <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="masuk">
-  {% if login_form.errors %}<div class="alert alert-danger py-2 small">Email / username atau kata sandi salah.</div>{% endif %}
-  <input class="form-control mb-2" type="text" name="login" placeholder="Email atau username" value="{{ login_form.login.value|default:'' }}" required>
-  <input class="form-control mb-3" type="password" name="password" placeholder="Kata sandi" required>
-  <button class="btn btn-lsp w-100">Masuk</button></form>
- <p class="sub mt-2 mb-0"><a target="_top" href="{% url 'account_reset_password' %}">Lupa kata sandi?</a></p>
+  <form method="post">{% csrf_token %}<input type="hidden" name="mode" value="masuk">
+   {% if login_form.errors %}<div class="alert alert-danger py-2 small">Email / username / No. HP atau kata sandi salah.</div>{% endif %}
+   <input class="form-control mb-2" type="text" name="login" placeholder="Email, username, atau No. HP (08...)" value="{{ login_form.login.value|default:'' }}" required>
+   <input class="form-control mb-3" type="password" name="password" placeholder="Kata sandi" required>
+   <button class="btn btn-lsp w-100">Masuk</button>
+  </form>
+  <div class="d-flex justify-content-between align-items-center mt-2">
+   <a class="sub mode-link" href="?mode=masuk_otp">Masuk pakai OTP WhatsApp</a>
+   <a class="sub mode-link" href="?mode=reset_hp">Lupa kata sandi?</a>
+  </div>
  {% endif %}
+
  <p class="sub mt-3 mb-0">Asesor &amp; petugas LSP: gunakan akun yang diberikan admin.</p>
 </div>
 </body></html>

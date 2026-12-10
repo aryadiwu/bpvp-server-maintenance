@@ -1,0 +1,78 @@
+{% extends "base.html" %}{% block title %}WhatsApp OTP Gateway{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+ <div>
+  <h4 class="mb-0">WhatsApp Gateway OTP (Gratis)</h4>
+  <div class="sub small">Menghubungkan 1 nomor WhatsApp resmi Sekretariat LSP untuk mengirim kode OTP pendaftaran &amp; login asesi.</div>
+ </div>
+ <a class="btn btn-sm btn-outline-secondary" href="{% url 'wa_gateway' %}">Segarkan Status</a>
+</div>
+
+<div class="row g-3">
+ <div class="col-lg-6">
+  <div class="card p-4 h-100">
+   <h6 class="fw-bold mb-2">Status Perangkat (<code>{{ st.device_id|default:"lsp-otp" }}</code>)</h6>
+   {% if st.error %}<div class="alert alert-warning py-2 small">{{ st.error }}</div>{% endif %}
+
+   {% if st.terhubung %}
+    <div class="alert alert-success py-2 small mb-3">
+     <b>Terhubung</b> · Siap mengirim OTP WhatsApp secara gratis.
+     {% if st.jid %}<div class="mt-1">Akun tertaut: <code>{{ st.jid }}</code></div>{% endif %}
+    </div>
+    <form method="post" class="mb-3">{% csrf_token %}
+     <label class="form-label small fw-semibold">Uji Kirim Pesan WhatsApp</label>
+     <div class="input-group">
+      <input class="form-control" type="tel" name="no_uji" placeholder="Nomor WA tujuan (cth. 0812...)" value="{{ no_uji_val }}" required>
+      <button class="btn btn-lsp" type="submit" name="aksi" value="uji_kirim">Kirim Uji</button>
+     </div>
+    </form>
+    <form method="post" onsubmit="return confirm('Putuskan tautan perangkat WhatsApp ini?')">{% csrf_token %}
+     <button class="btn btn-sm btn-outline-danger" type="submit" name="aksi" value="logout_wa">Putuskan Tautan WhatsApp</button>
+    </form>
+   {% else %}
+    <div class="alert alert-secondary py-2 small mb-3">
+     Status: <b>Belum tertaut ke akun WhatsApp</b> (<code>{{ st.state }}</code>). Tautkan 1 nomor WhatsApp khusus LSP lewat QR Code atau Kode Pairing di bawah.
+    </div>
+
+    {% if qr_data %}
+     <div class="text-center p-3 rounded-3 mb-3 border" style="background:rgba(255,255,255,.95)">
+      <img src="{{ qr_data }}" alt="QR WhatsApp" style="max-width:240px;width:100%;height:auto">
+      <div class="small text-muted mt-2">Scan dari WhatsApp HP: <b>Perangkat Tertaut → Tautkan Perangkat</b> (berlaku ~{{ qr_durasi }} detik). Setelah scan berhasil, klik <b>Segarkan Status</b>.</div>
+     </div>
+    {% endif %}
+
+    {% if pair_code %}
+     <div class="alert alert-info mb-3 text-center">
+      <div class="small">Masukkan kode berikut di WhatsApp HP Anda (<b>Perangkat Tertaut → Tautkan dengan nomor telepon</b>):</div>
+      <div class="fs-2 fw-bold my-1" style="letter-spacing:4px">{{ pair_code }}</div>
+      <div class="small text-muted">Setelah memasukkan kode di HP, klik <b>Segarkan Status</b>.</div>
+     </div>
+    {% endif %}
+
+    <form method="post" class="mb-3">{% csrf_token %}
+     <button class="btn btn-lsp w-100" type="submit" name="aksi" value="tampilkan_qr">Tampilkan / Segarkan QR Code</button>
+    </form>
+    <hr>
+    <form method="post" class="mb-2">{% csrf_token %}
+     <label class="form-label small fw-semibold">Atau Tautkan dengan Nomor Telepon (Tanpa Scan Kamera)</label>
+     <div class="input-group">
+      <input class="form-control" type="tel" name="no_wa" placeholder="Nomor WA khusus LSP (cth. 0812...)" value="{{ no_wa_val }}" required>
+      <button class="btn btn-outline-primary" type="submit" name="aksi" value="pair_code">Buat Kode Pairing</button>
+     </div>
+    </form>
+   {% endif %}
+  </div>
+ </div>
+ <div class="col-lg-6">
+  <div class="card p-4 h-100">
+   <h6 class="fw-bold mb-2">Panduan Operasional</h6>
+   <ul class="small mb-0 ps-3">
+    <li class="mb-2">Gunakan <b>nomor WhatsApp khusus Sekretariat/LSP</b> (disarankan nomor operasional lembaga, bukan nomor pribadi utama).</li>
+    <li class="mb-2">Sekali ditautkan, sesi WhatsApp tersimpan di server (<code>rocky-wa_wa_storage</code>) dan tetap aktif walaupun server restart.</li>
+    <li class="mb-2">Sistem otomatis membatasi pengiriman OTP (cooldown 60 detik, maks. 5 kali/jam per nomor tujuan) untuk menjaga keamanan nomor pengirim.</li>
+    <li>Bila sewaktu-waktu WhatsApp terputus, cukup buka halaman ini kembali dan scan QR ulang. Asesi juga selalu tetap bisa login dengan <b>Google</b>, <b>Email</b>, atau <b>No. HP + Kata Sandi</b>.</li>
+   </ul>
+  </div>
+ </div>
+</div>
+{% endblock %}

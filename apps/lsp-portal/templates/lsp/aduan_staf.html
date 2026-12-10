@@ -5,7 +5,7 @@
 </div>
 <div class="card p-3"><div class="table-responsive"><table class="table table-sm align-middle m-0">
 <tr><th>Tanggal</th><th>Jenis</th><th>Pengaju</th><th>Terkait</th><th>Isi</th><th>Status</th><th class="text-end">Aksi</th></tr>
-{% for a in aduan %}<tr><td>{{ a.dibuat|date:"d M Y" }}</td><td>{{ a.get_jenis_display }}</td><td>{{ a.pengaju.email }}</td>
+{% for a in aduan %}<tr><td>{{ a.dibuat|date:"d M Y" }}</td><td>{{ a.get_jenis_display }}</td><td>{{ a.pengaju.email|default:a.pengaju.username }}</td>
  <td>{% if a.pendaftaran %}<a href="{% url 'pendaftaran_detail' a.pendaftaran.pk %}">{{ a.pendaftaran.jadwal.skema }}</a>{% else %}—{% endif %}</td>
  <td>{{ a.isi|truncatechars:90 }}</td><td>{{ a.get_status_display }}</td>
  <td class="text-end text-nowrap">{% if peran != "pimpinan" %}<a href="{% url 'aduan_tanggapi' a.pk %}">Tanggapi</a>{% endif %}

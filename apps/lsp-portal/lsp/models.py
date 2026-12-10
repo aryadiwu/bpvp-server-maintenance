@@ -505,3 +505,43 @@ class Aduan(models.Model):
     class Meta:
         ordering = ["-dibuat"]
         verbose_name_plural = "banding & keluhan"
+
+
+class AkunHP(models.Model):
+    """Tautan nomor HP terverifikasi pada akun pengguna (untuk login No. HP + kata sandi/OTP)."""
+    user = models.OneToOneField(settings.AUTH_USER_MODEL, related_name="akun_hp", on_delete=models.CASCADE)
+    no_hp = models.CharField("No. HP (format 628...)", max_length=20, unique=True, db_index=True)
+    terverifikasi = models.BooleanField(default=True)
+    dibuat = models.DateTimeField(default=timezone.now)
+    diperbarui = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = "akun no. HP"
+        verbose_name_plural = "akun no. HP"
+
+    def __str__(self):
+        return f"{self.tampil_lokal()} ({self.user})"
+
+    def tampil_lokal(self):
+        return "0" + self.no_hp[2:] if self.no_hp.startswith("628") else self.no_hp
+
+
+class KodeOTP(models.Model):
+    """Rekaman OTP SMS sekali pakai (disimpan dalam bentuk hash)."""
+    TUJUAN = (("daftar", "Pendaftaran Akun"), ("masuk", "Masuk Portal"), ("reset", "Reset Kata Sandi"))
+    no_hp = models.CharField(max_length=20, db_index=True)
+    tujuan = models.CharField(max_length=10, choices=TUJUAN)
+    kode_hash = models.CharField(max_length=128)
+    percobaan = models.PositiveSmallIntegerField(default=0)
+    kadaluwarsa = models.DateTimeField()
+    dipakai_pada = models.DateTimeField(null=True, blank=True)
+    ip_address = models.GenericIPAddressField(null=True, blank=True)
+    dibuat = models.DateTimeField(default=timezone.now)
+
+    class Meta:
+        ordering = ["-dibuat"]
+        verbose_name = "kode OTP"
+        verbose_name_plural = "kode OTP"
+
+    def __str__(self):
+        return f"{self.no_hp} [{self.tujuan}]"

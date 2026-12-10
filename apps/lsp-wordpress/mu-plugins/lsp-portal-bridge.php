@@ -299,6 +299,11 @@ add_shortcode('lsp_faq', function () {
         ],
         [
             'kat' => 'Pendaftaran & Token',
+            'q' => 'Apakah saya bisa mendaftar dan masuk Portal memakai No. HP (tanpa Google/Email)?',
+            'a' => 'Bisa. Pada halaman atau pop-up Masuk/Daftar Portal Sertifikasi, Anda dapat memilih Google, Email, atau No. HP. Pendaftaran memakai No. HP mengirimkan kode OTP 6 digit via WhatsApp ke nomor Anda untuk verifikasi secara gratis, lalu Anda dapat masuk menggunakan No. HP + OTP WhatsApp maupun No. HP + Kata Sandi, serta mereset kata sandi via OTP WhatsApp.',
+        ],
+        [
+            'kat' => 'Pendaftaran & Token',
             'q' => 'Bagaimana cara mendapatkan Kode Token Pendaftaran?',
             'a' => 'Setiap jadwal uji kompetensi memiliki Kode Token unik sekali pakai yang dikelola oleh Admin LSP. Token dibagikan kepada peserta batch terkait oleh instruktur/Admin LSP sebelum masa pendaftaran daring dibuka, atau dapat dikonfirmasi melalui Sekretariat LSP di (0719) 9305160.',
         ],

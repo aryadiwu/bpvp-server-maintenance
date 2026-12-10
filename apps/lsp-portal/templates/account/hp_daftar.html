@@ -1,0 +1,48 @@
+{% extends "base.html" %}{% load socialaccount %}{% block title %}Daftar Asesi dengan No. HP{% endblock %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-md-6 col-lg-5"><div class="card p-4">
+ <div class="d-flex align-items-center gap-3 mb-3">
+  <img src="https://lsp.bpvpbelitung.my.id/wp-content/uploads/2026/12/logo-lsp-bpvp-belitung.png" alt="Logo LSP" width="44" height="44" style="object-fit:contain;border-radius:10px;background:rgba(255,255,255,.88);padding:4px;border:1px solid rgba(255,255,255,.9)">
+  <div>
+   <h4 class="mb-0">Daftar sebagai Asesi</h4>
+   <p class="sub mb-0">Verifikasi No. HP dengan kode OTP via WhatsApp</p>
+  </div>
+ </div>
+ <a class="btn w-100 py-2 mb-3" style="background:rgba(255,255,255,.78);border:1.5px solid rgba(255,255,255,.95);font-weight:700" href="{% provider_login_url 'google' %}">
+  <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18" class="me-2" alt="">Daftar dengan Google</a>
+ <ul class="nav nav-pills nav-fill mb-3 small p-1 rounded-3" style="background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.8)">
+  <li class="nav-item"><a class="nav-link active fw-bold" style="background:linear-gradient(135deg,#163B57,#275C85);color:#fff" href="{% url 'hp_daftar' %}">No. HP (OTP WhatsApp)</a></li>
+  <li class="nav-item"><a class="nav-link fw-bold" style="color:#163B57" href="{% url 'account_signup' %}">Email</a></li>
+ </ul>
+ {% if error %}<div class="alert alert-danger py-2 small">{{ error }}</div>{% endif %}
+ {% if info %}<div class="alert alert-success py-2 small">{{ info }}</div>{% endif %}
+ {% if step == 2 %}
+  <p class="small mb-2">Masukkan 6 digit kode OTP yang dikirim ke <b>{{ hp_samaran }}</b> untuk menyelesaikan pendaftaran:</p>
+  <form method="post" action="{% url 'hp_daftar' %}">{% csrf_token %}
+   <input type="hidden" name="next" value="{{ next }}">
+   <input class="form-control mb-2 text-center fw-bold fs-5" type="text" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" autofocus required>
+   <button class="btn btn-lsp w-100 mb-2" type="submit" name="aksi" value="verifikasi">Verifikasi OTP &amp; Buat Akun</button>
+  </form>
+  <div class="d-flex justify-content-between gap-2">
+   <form method="post" action="{% url 'hp_daftar' %}" class="m-0">{% csrf_token %}
+    <input type="hidden" name="next" value="{{ next }}">
+    <button class="btn btn-sm btn-outline-secondary" type="submit" name="aksi" value="kirim_ulang">Kirim Ulang OTP</button>
+   </form>
+   <form method="post" action="{% url 'hp_daftar' %}" class="m-0">{% csrf_token %}
+    <input type="hidden" name="next" value="{{ next }}">
+    <button class="btn btn-sm btn-link text-decoration-none p-0" type="submit" name="aksi" value="ganti_hp">Ubah Data / No. HP</button>
+   </form>
+  </div>
+ {% else %}
+  <form method="post" action="{% url 'hp_daftar' %}">{% csrf_token %}
+   <input type="hidden" name="next" value="{{ next }}">
+   <input class="form-control mb-2" type="text" name="nama_lengkap" placeholder="Nama lengkap sesuai KTP" value="{{ nama_val }}" required>
+   <input class="form-control mb-2" type="tel" name="no_hp" inputmode="tel" placeholder="No. WhatsApp aktif (cth. 081234567890)" value="{{ hp_lokal }}" required>
+   <input class="form-control mb-2" type="password" name="password1" placeholder="Buat kata sandi (min. 8 karakter)" required>
+   <input class="form-control mb-3" type="password" name="password2" placeholder="Ulangi kata sandi" required>
+   <button class="btn btn-lsp w-100" type="submit">Kirim Kode OTP via WhatsApp</button>
+  </form>
+ {% endif %}
+ <p class="sub mt-3 mb-0">Sudah punya akun? <a href="{% url 'account_login' %}">Masuk</a> atau <a href="{% url 'hp_masuk' %}">Masuk pakai OTP WhatsApp</a></p>
+</div></div></div>
+{% endblock %}

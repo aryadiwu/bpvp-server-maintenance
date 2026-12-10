@@ -1,10 +1,14 @@
 from django.urls import path
 
-from . import popup, views
+from . import otp_views, popup, views
 
 urlpatterns = [
     path("", views.beranda, name="beranda"),
     path("akun/popup/", popup.popup, name="popup"),
+    path("akun/hp/daftar/", otp_views.hp_daftar, name="hp_daftar"),
+    path("akun/hp/masuk/", otp_views.hp_masuk, name="hp_masuk"),
+    path("akun/hp/reset/", otp_views.hp_reset, name="hp_reset"),
+    path("wa-gateway/", otp_views.wa_gateway, name="wa_gateway"),
     path("akun/popup-selesai/", popup.popup_selesai, name="popup_selesai"),
     path("asesi/", views.asesi_beranda, name="asesi_beranda"),
     path("asesi/profil/", views.asesi_profil, name="asesi_profil"),

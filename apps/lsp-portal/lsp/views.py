@@ -76,8 +76,13 @@ def asesi_beranda(request):
 @peran_wajib("asesi")
 def asesi_profil(request):
     prof = _profil(request)
-    form = ProfilForm(request.POST or None, instance=prof, initial={} if prof else {
-        "nama_lengkap": request.user.get_full_name()})
+    init = {}
+    if not prof:
+        init["nama_lengkap"] = request.user.get_full_name()
+        hp = getattr(request.user, "akun_hp", None)
+        if hp:
+            init["telepon"] = hp.tampil_lokal()
+    form = ProfilForm(request.POST or None, instance=prof, initial=init)
     if prof:
         form.fields["setuju"].initial = True
     if request.method == "POST" and form.is_valid():
