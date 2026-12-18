@@ -38,6 +38,11 @@ if command -v rclone >/dev/null 2>&1 && rclone listremotes 2>/dev/null | grep -q
   rclone copy "$DEST" "vpsbackup:vps-backups/$STAMP" --quiet
 fi
 
+# 6a. Off-site sync ke Google Drive via gog CLI (non-fatal)
+if [ -x /usr/local/sbin/lsp-backup-offsite.sh ]; then
+  /usr/local/sbin/lsp-backup-offsite.sh "$DEST" >> /var/log/lsp-backup-daily.log 2>&1 || true
+fi
+
 # 6b. Sync sanitized configs & app source to GitHub (non-fatal)
 if [ -x /root/.openclaw/workspace/bpvp-server-maintenance/scripts/sync-configs-to-git.sh ]; then
   /root/.openclaw/workspace/bpvp-server-maintenance/scripts/sync-configs-to-git.sh >> /var/log/lsp-backup-daily.log 2>&1 || true
