@@ -70,6 +70,12 @@ add_action('wp_head', function () {
         $url = home_url(add_query_arg([], $GLOBALS['wp']->request ?? ''));
     }
 
+    if ((is_home() || is_archive()) && !is_paged()) {
+        echo '<link rel="canonical" href="' . esc_url($url) . '">' . "\n";
+    } elseif ((is_home() || is_archive()) && is_paged()) {
+        $paged_url = get_pagenum_link(max(1, (int) get_query_var('paged')));
+        echo '<link rel="canonical" href="' . esc_url($paged_url) . '">' . "\n";
+    }
     echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
     echo '<meta property="og:locale" content="id_ID">' . "\n";
     echo '<meta property="og:type" content="' . esc_attr($type) . '">' . "\n";
@@ -92,8 +98,12 @@ add_action('wp_head', function () {
             '@context' => 'https://schema.org',
             '@type' => 'Organization',
             'name' => 'LSP P2 BPVP Belitung',
+            'alternateName' => 'LSP BPVP Belitung',
             'url' => home_url('/'),
             'logo' => $default_img,
+            'sameAs' => [
+                'https://www.instagram.com/lspp2bpvpbelitung/',
+            ],
             'telephone' => '(0719) 9305160',
             'email' => 'lspp2bpvpbelitung@gmail.com',
             'address' => [
@@ -106,6 +116,78 @@ add_action('wp_head', function () {
             ],
         ];
         echo '<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+        $website_ld = [
+            '@context' => 'https://schema.org',
+            '@type' => 'WebSite',
+            '@id' => home_url('/#website'),
+            'name' => 'LSP BPVP Belitung',
+            'alternateName' => ['LSP P2 BPVP Belitung', 'LSP-P2 BPVP Belitung'],
+            'url' => home_url('/'),
+            'inLanguage' => 'id-ID',
+        ];
+        echo '<script type="application/ld+json">' . wp_json_encode($website_ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+    } else {
+        $crumbs = [
+            [
+                '@type' => 'ListItem',
+                'position' => 1,
+                'name' => 'Beranda',
+                'item' => home_url('/'),
+            ],
+        ];
+        if (is_single()) {
+            $berita_url = get_permalink(get_option('page_for_posts')) ?: home_url('/berita/');
+            $crumbs[] = [
+                '@type' => 'ListItem',
+                'position' => 2,
+                'name' => 'Berita',
+                'item' => $berita_url,
+            ];
+            $crumbs[] = [
+                '@type' => 'ListItem',
+                'position' => 3,
+                'name' => wp_strip_all_tags(get_the_title()),
+                'item' => $url,
+            ];
+            $post_obj = get_queried_object();
+            $article_ld = [
+                '@context' => 'https://schema.org',
+                '@type' => 'NewsArticle',
+                'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
+                'headline' => wp_strip_all_tags(get_the_title($post_obj)),
+                'description' => $desc,
+                'image' => [$img],
+                'datePublished' => get_the_date('c', $post_obj),
+                'dateModified' => get_the_modified_date('c', $post_obj),
+                'inLanguage' => 'id-ID',
+                'author' => [
+                    '@type' => 'Organization',
+                    'name' => 'LSP P2 BPVP Belitung',
+                    'url' => home_url('/'),
+                ],
+                'publisher' => [
+                    '@type' => 'Organization',
+                    'name' => 'LSP P2 BPVP Belitung',
+                    'logo' => ['@type' => 'ImageObject', 'url' => $default_img],
+                ],
+            ];
+            echo '<script type="application/ld+json">' . wp_json_encode($article_ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+        } elseif (is_home() || is_page() || is_archive()) {
+            $crumbs[] = [
+                '@type' => 'ListItem',
+                'position' => 2,
+                'name' => is_home() ? 'Berita' : wp_strip_all_tags(single_post_title('', false) ?: get_the_archive_title()),
+                'item' => $url,
+            ];
+        }
+        if (count($crumbs) > 1) {
+            $bc_ld = [
+                '@context' => 'https://schema.org',
+                '@type' => 'BreadcrumbList',
+                'itemListElement' => $crumbs,
+            ];
+            echo '<script type="application/ld+json">' . wp_json_encode($bc_ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+        }
     }
     if (is_page('faq')) {
         $faq_ld = [
@@ -135,5 +217,22 @@ add_action('wp_head', function () {
             ],
         ];
         echo '<script type="application/ld+json">' . wp_json_encode($faq_ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+    }
+}, 5);
+
+// Nonaktifkan sitemap user agar username WordPress tidak diekspos ke bot.
+add_filter('wp_sitemaps_add_provider', function ($provider, $name) {
+    if ($name === 'users') {
+        return false;
+    }
+    return $provider;
+}, 10, 2);
+
+add_action('template_redirect', function () {
+    if (get_query_var('sitemap') === 'users') {
+        global $wp_query;
+        $wp_query->set_404();
+        status_header(404);
+        nocache_headers();
     }
 }, 5);
