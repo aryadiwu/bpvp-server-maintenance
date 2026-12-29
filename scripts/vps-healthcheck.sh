@@ -26,6 +26,37 @@ if [ "${USE_PCT:-0}" -ge 85 ]; then
   ISSUES+=("disk / usage=${USE_PCT}%")
 fi
 
+
+# 3b. Check Portal HTTP, 9router API, and WA Gateway state
+PORTAL_CODE="$(curl -s -o /dev/null -w '%{http_code}' --max-time 6 -H 'Host: portal.lsp.bpvpbelitung.my.id' http://127.0.0.1:18830/api/statistik.json || echo 000)"
+if [ "$PORTAL_CODE" != "200" ]; then
+  ISSUES+=("portal HTTP=$PORTAL_CODE")
+fi
+ROUTER_CODE="$(curl -s -o /dev/null -w '%{http_code}' --max-time 5 http://127.0.0.1:20128/ || echo 000)"
+if [ "$ROUTER_CODE" = "000" ]; then
+  ISSUES+=("9router unreachable")
+fi
+WA_STATE_ERR="$(python3 -c '
+import base64, json, urllib.request
+env = {}
+for l in open("/opt/rocky-web/portal/.env"):
+    if "=" in l and not l.strip().startswith("#"):
+        k, v = l.strip().split("=", 1)
+        env[k] = v.strip().strip("\"\x27")
+tok = base64.b64encode(f"{env.get(\"WA_GATEWAY_USER\",\"\")}:{env.get(\"WA_GATEWAY_PASS\",\"\")}".encode()).decode()
+req = urllib.request.Request("http://127.0.0.1:18840/app/devices", headers={"Authorization": "Basic " + tok})
+try:
+    d = json.loads(urllib.request.urlopen(req, timeout=6).read())
+    devs = d.get("results", [])
+    if not devs or not any(bool(x.get("jid")) or str(x.get("state","")).lower() in ("logged_in","connected") for x in devs):
+        print("WA_DISCONNECTED")
+except Exception as e:
+    print("WA_ERR")
+' 2>/dev/null || true)"
+if [ -n "$WA_STATE_ERR" ]; then
+  ISSUES+=("$WA_STATE_ERR")
+fi
+
 # 4. Log result; on issue, consult n8n -> Arrau OpenClaw and send Telegram alert
 STAMP="$(date -Is)"
 if [ "${#ISSUES[@]}" -eq 0 ]; then
